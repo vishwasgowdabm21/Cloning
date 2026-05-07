@@ -1,0 +1,56 @@
+{
+  "topic": "Your Documentary Topic",
+  "enabled_agents": [
+    "web_scraper",
+    "youtube",
+    "image"
+  ],
+  "enabled_analysis": [
+    "vision",
+    "editing_brain",
+    "analyst",
+    "script_writer"
+  ],
+  "timeout_seconds": 900,
+  "youtube_creator_seeds": [
+    "https://www.youtube.com/@JohnnyHarris"
+  ],
+  "youtube_videos": [
+    "https://www.youtube.com/watch?v=dKfkJSNiSco"
+  ],
+  "youtube_resolve_profiles_from_videos": true,
+  "youtube_analyze_creators": true,
+  "max_videos_per_channel": 25,
+  "editing_title": "Documentary Draft",
+  "editing_script_path": "../notes/script.txt",
+  "editing_public_dir": "../mobster-video/public",
+  "editing_assets_dirs": [
+    "../mobster-video/public/images",
+    "../mobster-video/public/cutouts"
+  ],
+  "editing_audio_path": "../mobster-video/public/audio/narration.mp3",
+  "editing_manifest_out": "../mobster-video/public/manifests/generated_manifest.json",
+  "editing_plan_report_out": "output/production/editing_brain_plan.json",
+  "editing_target_seconds": 0,
+  "editing_max_scenes": 20,
+  "editing_asset_vision_annotate": true,
+  "editing_asset_vision_limit": 20,
+  "editing_enabled_style_packs": [
+    "editorial-documentary",
+    "hybrid-social-explainer",
+    "bold-motion-explainer"
+  ],
+  "editing_default_show_style": "editorial-documentary",
+  "editing_caption_strategy": "editorial-word-by-word",
+  "editing_asset_diversity_threshold": 0.35,
+  "editing_review_video_path": "../mobster-video/out/scrapbook.mp4",
+  "editing_review_report_out": "output/production/editing_brain_review.json",
+  "editing_review_sample_every_sec": 6,
+  "editing_review_max_frames": 24,
+  "editing_review_readability_floor": 70,
+  "editing_review_clutter_tolerance": "medium",
+  "vision_model": "meta/llama-3.2-90b-vision-instruct",
+  "script_research_model": "deepseek-ai/deepseek-v3.2",
+  "script_reasoning_model": "qwen/qwq-32b",
+  "script_creative_model": "meta/llama-3.3-70b-instruct"
+}

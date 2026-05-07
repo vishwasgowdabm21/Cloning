@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serendipity — Where Did Your Paths Cross?</title>
+  <meta name="description" content="Find out where your lives intersected before you met.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- ===== AUTH SCREEN ===== -->
+    <section id="screen-auth" class="screen active">
+      <div class="auth-container">
+        <div class="logo-glow"></div>
+        <h1 class="brand">Serendipity</h1>
+        <p class="tagline">Where did your paths cross<br>before you knew each other?</p>
+        <div class="auth-card">
+          <button id="btn-google-login" class="btn btn-google" onclick="loginWithGoogle()">
+            <svg width="20" height="20" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            Sign in with Google
+          </button>
+          <p class="auth-note">We only access your name and email.<br>No photo library access required.</p>
+        </div>
+
+        <div class="data-sources">
+          <p class="sources-title">Discover crossings from</p>
+          <div class="source-pills">
+            <span class="pill pill-uber">Uber</span>
+            <span class="pill pill-photos">Photos</span>
+            <span class="pill pill-zomato">Zomato</span>
+            <span class="pill pill-swiggy">Swiggy</span>
+            <span class="pill pill-bms">BookMyShow</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ROOM SCREEN ===== -->
+    <section id="screen-room" class="screen">
+      <div class="room-container">
+        <div class="user-badge" id="user-badge">
+          <img id="user-avatar" src="" alt="Avatar" class="avatar">
+          <span id="user-name"></span>
+        </div>
+
+        <h2 class="section-title">Create or Join a Room</h2>
+
+        <div class="room-cards">
+          <!-- Create Room -->
+          <div class="room-card">
+            <h3>Create Room</h3>
+            <p>Start a new room and share the code with your partner.</p>
+            <div class="form-group">
+              <label for="first-met-date">When did you first meet?</label>
+              <input type="date" id="first-met-date" class="input" />
+            </div>
+            <button id="btn-create-room" class="btn btn-primary" onclick="createRoom()">Create Room</button>
+          </div>
+
+          <!-- Join Room -->
+          <div class="room-card">
+            <h3>Join Room</h3>
+            <p>Enter the 6-character code from your partner.</p>
+            <div class="form-group">
+              <label for="room-code-input">Room Code</label>
+              <input type="text" id="room-code-input" class="input input-code" maxlength="6" placeholder="ABCDEF" />
+            </div>
+            <button id="btn-join-room" class="btn btn-secondary" onclick="joinRoom()">Join Room</button>
+          </div>
+        </div>
+
+        <!-- Room Created Success -->
+        <div id="room-created" class="room-created hidden">
+          <div class="code-display">
+            <span class="code-label">Share this code with your partner</span>
+            <div class="code-value" id="room-code-display">------</div>
+            <button class="btn btn-small" onclick="copyCode()">Copy Code</button>
+          </div>
+          <div class="waiting-indicator">
+            <div class="pulse-dot"></div>
+            <span>Waiting for partner to join...</span>
+          </div>
+          <button class="btn btn-primary" id="btn-proceed-upload" onclick="goToUpload()" style="display:none">
+            Partner joined! Proceed to upload →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== UPLOAD SCREEN ===== -->
+    <section id="screen-upload" class="screen">
+      <div class="upload-container">
+        <h2 class="section-title">Upload Your Location Data</h2>
+        <p class="subtitle">Your raw location data is processed in memory and never stored. Only crossing events are saved.</p>
+
+        <div class="upload-tabs">
+          <button class="tab active" data-tab="uber" onclick="switchTab('uber')">🚗 Uber Trips</button>
+          <button class="tab" data-tab="photos" onclick="switchTab('photos')">📷 Photos</button>
+          <button class="tab" data-tab="takeout" onclick="switchTab('takeout')">📦 Google Takeout</button>
+          <button class="tab" data-tab="csv" onclick="switchTab('csv')">📊 CSV / JSON</button>
+        </div>
+
+        <!-- Uber Upload -->
+        <div class="tab-content active" id="tab-uber">
+          <div class="upload-zone" id="dropzone-uber" ondrop="handleDrop(event, 'uber')" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)">
+            <div class="upload-icon">🚗</div>
+            <p class="upload-text">Drop your Uber trip data here</p>
+            <p class="upload-hint">Go to <strong>privacy.uber.com</strong> → Download your data → Upload the trips CSV/JSON file</p>
+            <input type="file" id="file-uber" accept=".csv,.json" onchange="handleFileSelect(event, 'uber')" hidden>
+            <button class="btn btn-outline" onclick="document.getElementById('file-uber').click()">Browse Files</button>
+          </div>
+        </div>
+
+        <!-- Photos Upload -->
+        <div class="tab-content" id="tab-photos">
+          <div class="upload-zone" id="dropzone-photos" ondrop="handleDrop(event, 'photos')" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)">
+            <div class="upload-icon">📷</div>
+            <p class="upload-text">Drop photos here</p>
+            <p class="upload-hint">Select photos from your camera roll. We extract GPS data from EXIF metadata.</p>
+            <input type="file" id="file-photos" accept="image/jpeg,image/png,image/heic,image/heif" multiple onchange="handleFileSelect(event, 'photos')" hidden>
+            <button class="btn btn-outline" onclick="document.getElementById('file-photos').click()">Browse Photos</button>
+          </div>
+        </div>
+
+        <!-- Google Takeout Upload -->
+        <div class="tab-content" id="tab-takeout">
+          <div class="upload-zone" id="dropzone-takeout" ondrop="handleDrop(event, 'takeout')" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)">
+            <div class="upload-icon">📦</div>
+            <p class="upload-text">Drop your Google Takeout ZIP here</p>
+            <p class="upload-hint">Go to <strong>takeout.google.com</strong> → Select Google Photos → Export → Upload the ZIP</p>
+            <input type="file" id="file-takeout" accept=".zip" onchange="handleFileSelect(event, 'takeout')" hidden>
+            <button class="btn btn-outline" onclick="document.getElementById('file-takeout').click()">Browse Files</button>
+          </div>
+        </div>
+
+        <!-- CSV / JSON Upload -->
+        <div class="tab-content" id="tab-csv">
+          <div class="upload-zone" id="dropzone-csv" ondrop="handleDrop(event, 'csv')" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)">
+            <div class="upload-icon">📊</div>
+            <p class="upload-text">Drop CSV or JSON files here</p>
+            <p class="upload-hint">
+              Accepts Zomato, Swiggy, BookMyShow exports, or any CSV with columns:<br>
+              <code>latitude, longitude, date</code> or <code>place_name, date</code>
+            </p>
+            <input type="file" id="file-csv" accept=".csv,.json" onchange="handleFileSelect(event, 'csv')" hidden>
+            <button class="btn btn-outline" onclick="document.getElementById('file-csv').click()">Browse Files</button>
+          </div>
+        </div>
+
+        <!-- Upload Progress -->
+        <div id="upload-progress" class="progress-container hidden">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <p class="progress-text" id="progress-text">Processing...</p>
+          <div class="progress-stats" id="progress-stats"></div>
+        </div>
+
+        <!-- Partner Status -->
+        <div id="partner-status" class="partner-status">
+          <div class="status-indicator" id="partner-indicator">
+            <div class="status-dot"></div>
+            <span id="partner-status-text">Partner hasn't uploaded yet</span>
+          </div>
+        </div>
+
+        <button id="btn-find-crossings" class="btn btn-primary btn-large hidden" onclick="findCrossings()">
+          ✨ Find Where Your Paths Crossed
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== RESULTS SCREEN ===== -->
+    <section id="screen-results" class="screen">
+      <div class="results-container">
+        <h2 class="results-title">
+          <span class="results-emoji">✨</span>
+          Your paths crossed
+          <span id="crossing-count" class="crossing-count">0</span>
+          times
+        </h2>
+
+        <div id="results-map" class="results-map"></div>
+
+        <div id="crossings-list" class="crossings-list">
+          <!-- Crossing cards rendered here -->
+        </div>
+
+        <div id="locked-section" class="locked-section hidden">
+          <div class="locked-card">
+            <span class="lock-icon">🔒</span>
+            <p class="locked-text">
+              <span id="locked-count">0</span> more crossings discovered
+            </p>
+            <p class="locked-sub">Unlock all crossings for ₹299</p>
+            <button class="btn btn-premium">Unlock Full Story</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

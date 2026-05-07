@@ -1,0 +1,303 @@
+{
+  "summary": {
+    "subreddits_scanned": [
+      "remotion",
+      "motiondesign",
+      "FigmaDesign",
+      "videoediting",
+      "editors",
+      "n8n"
+    ],
+    "signals_found": 5,
+    "repos_studied": 12,
+    "top_tags": [
+      [
+        "general",
+        2
+      ],
+      [
+        "asset curation",
+        2
+      ],
+      [
+        "workflow UI",
+        1
+      ],
+      [
+        "figma handoff",
+        1
+      ]
+    ]
+  },
+  "signals": [
+    {
+      "id": "reddit-motiondesign-1rr4mtf",
+      "source": "reddit",
+      "subreddit": "motiondesign",
+      "title": "\ud835\ude7b\ud835\ude74\ud835\ude83 \ud835\ude7c\ud835\ude74 \ud835\ude7e\ud835\ude84\ud835\ude83! ~\ud835\udff8~",
+      "summary": "",
+      "url": "https://www.reddit.com/r/MotionDesign/comments/1rr4mtf/\ud835\ude7b\ud835\ude74\ud835\ude83_\ud835\ude7c\ud835\ude74_\ud835\ude7e\ud835\ude84\ud835\ude83_\ud835\udff8/",
+      "score": 521,
+      "comments": 14,
+      "created_utc": 1773259299,
+      "repo_hits": [],
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "reddit-n8n-1rq486u",
+      "source": "reddit",
+      "subreddit": "n8n",
+      "title": "I made $500 on my first n8n paid project, building an AI WhatsApp Automation for a local business. Here\u2019s a breakdown of what I built.",
+      "summary": "A while ago, I connected with a small bookstore owner who had a very simple but exhausting problem: their entire customer service and ordering system was running manually through WhatsApp.\n\nHe was running ads on Facebook and Instagram.  \nCustomers were constantly messaging them f\u2026",
+      "url": "https://www.reddit.com/r/n8n/comments/1rq486u/i_made_500_on_my_first_n8n_paid_project_building/",
+      "score": 438,
+      "comments": 131,
+      "created_utc": 1773165629,
+      "repo_hits": [],
+      "tags": [
+        "workflow UI",
+        "asset curation"
+      ]
+    },
+    {
+      "id": "reddit-editors-1rp6yez",
+      "source": "reddit",
+      "subreddit": "editors",
+      "title": "Corridor Key: You NEED to watch the Corridor Crew's video on their new open source greenscreen using neural network training data!",
+      "summary": "Corridor made a new keying software that used neural network learned on a simulated set of digitally rendered images to teach it what foreground and background are. This is seriously going to be a game changer. My system can't run it right now and I would have to rent a system an\u2026",
+      "url": "https://www.reddit.com/r/editors/comments/1rp6yez/corridor_key_you_need_to_watch_the_corridor_crews/",
+      "score": 165,
+      "comments": 108,
+      "created_utc": 1773078003,
+      "repo_hits": [
+        "edenaion/EZ-CorridorKey",
+        "nikopueringer/CorridorKey"
+      ],
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "id": "reddit-FigmaDesign-1rrhzyj",
+      "source": "reddit",
+      "subreddit": "FigmaDesign",
+      "title": "What exactly is Figma MCP?",
+      "summary": "I\u2019ve been seeing a lot of discussion recently about **Figma MCP**, especially in relation to AI tools and how designers might start doing more of the work that developers usually handle.\n\nSome people are even saying that developers might face lower demand in the future because de\u2026",
+      "url": "https://www.reddit.com/r/FigmaDesign/comments/1rrhzyj/what_exactly_is_figma_mcp/",
+      "score": 146,
+      "comments": 52,
+      "created_utc": 1773292625,
+      "repo_hits": [],
+      "tags": [
+        "figma handoff"
+      ]
+    },
+    {
+      "id": "reddit-videoediting-1rpm5um",
+      "source": "reddit",
+      "subreddit": "videoediting",
+      "title": "how did they create this look?",
+      "summary": "how did they create this low res footage look? it looks to be shot on a high quality camera then turned into this style. anything helps!\n\nSoftware: davinci or final cut pro",
+      "url": "https://www.reddit.com/r/VideoEditing/comments/1rpm5um/how_did_they_create_this_look/",
+      "score": 6,
+      "comments": 6,
+      "created_utc": 1773113509,
+      "repo_hits": [],
+      "tags": [
+        "asset curation"
+      ]
+    }
+  ],
+  "repos": [
+    {
+      "id": "repo-BintzGavin-helios",
+      "slug": "BintzGavin/helios",
+      "name": "GitHub - BintzGavin/helios: Programmatic video creation with web technologies you already know. CSS animations just work.",
+      "description": "Programmatic video creation with web technologies you already know. CSS animations just work. - BintzGavin/helios",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/BintzGavin/helios"
+    },
+    {
+      "id": "repo-HaikuTeam-animator",
+      "slug": "HaikuTeam/animator",
+      "name": "GitHub - HaikuTeam/animator: Design tool for creating Lottie animations and interactive web components",
+      "description": "Design tool for creating Lottie animations and interactive web components - HaikuTeam/animator",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/HaikuTeam/animator"
+    },
+    {
+      "id": "repo-apple-ml-keyframer",
+      "slug": "apple/ml-keyframer",
+      "name": "GitHub - apple/ml-keyframer: Keyframer: Empowering Animation Design Using Large Language Models",
+      "description": "Keyframer: Empowering Animation Design Using Large Language Models - apple/ml-keyframer",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/apple/ml-keyframer"
+    },
+    {
+      "id": "repo-designcombo-react-video-editor",
+      "slug": "designcombo/react-video-editor",
+      "name": "GitHub - designcombo/react-video-editor: Online react video editor using remotion. Capcut and canva clone.",
+      "description": "Online react video editor using remotion. Capcut and canva clone. - designcombo/react-video-editor",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/designcombo/react-video-editor"
+    },
+    {
+      "id": "repo-devforth-scriptimate",
+      "slug": "devforth/scriptimate",
+      "name": "GitHub - devforth/scriptimate: OpenSource SVG animation tool: Animate qualitative SVG files (e.g. exported from Figma or any other vector image editor) with simple scripting language and compile them into WEBM/MP4/GIF",
+      "description": "OpenSource SVG animation tool: Animate qualitative SVG files (e.g. exported from Figma or any other vector image editor) with simple scripting language and compile them into WEBM/MP4/GIF - devforth...",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/devforth/scriptimate"
+    },
+    {
+      "id": "repo-edenaion-EZ-CorridorKey",
+      "slug": "edenaion/EZ-CorridorKey",
+      "name": "GitHub - edenaion/EZ-CorridorKey: Perfect Green Screen Keys made EZ!",
+      "description": "Perfect Green Screen Keys made EZ! Contribute to edenaion/EZ-CorridorKey development by creating an account on GitHub.",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/edenaion/EZ-CorridorKey"
+    },
+    {
+      "id": "repo-mariohamann-figma-export-assets",
+      "slug": "mariohamann/figma-export-assets",
+      "name": "GitHub - mariohamann/figma-export-assets: Uses the Figma REST API to export assets (icons, images) into your project",
+      "description": "Uses the Figma REST API to export assets (icons, images) into your project - mariohamann/figma-export-assets",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/mariohamann/figma-export-assets"
+    },
+    {
+      "id": "repo-n8n-io-n8n",
+      "slug": "n8n-io/n8n",
+      "name": "GitHub - n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. - n8n-io/n8n",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "id": "repo-nikopueringer-CorridorKey",
+      "slug": "nikopueringer/CorridorKey",
+      "name": "GitHub - nikopueringer/CorridorKey: Perfect Green Screen Keys",
+      "description": "Perfect Green Screen Keys. Contribute to nikopueringer/CorridorKey development by creating an account on GitHub.",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/nikopueringer/CorridorKey"
+    },
+    {
+      "id": "repo-reactvideoeditor-free-react-video-editor",
+      "slug": "reactvideoeditor/free-react-video-editor",
+      "name": "GitHub - reactvideoeditor/free-react-video-editor: Free Open Source React Video Editor",
+      "description": "Free Open Source React Video Editor . Contribute to reactvideoeditor/free-react-video-editor development by creating an account on GitHub.",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/reactvideoeditor/free-react-video-editor"
+    },
+    {
+      "id": "repo-reactvideoeditor-remotion-templates",
+      "slug": "reactvideoeditor/remotion-templates",
+      "name": "GitHub - reactvideoeditor/remotion-templates: Free Remotion Effects & Animations",
+      "description": "Free Remotion Effects & Animations. Contribute to reactvideoeditor/remotion-templates development by creating an account on GitHub.",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/reactvideoeditor/remotion-templates"
+    },
+    {
+      "id": "repo-remotion-dev-remotion",
+      "slug": "remotion-dev/remotion",
+      "name": "GitHub - remotion-dev/remotion: \ud83c\udfa5      Make videos programmatically with React",
+      "description": "\ud83c\udfa5      Make videos programmatically with React. Contribute to remotion-dev/remotion development by creating an account on GitHub.",
+      "stars": 0,
+      "forks": 0,
+      "language": "n/a",
+      "updated_at": "",
+      "topics": [],
+      "url": "https://github.com/remotion-dev/remotion"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-run-graph",
+      "title": "Promote runs and steps to first-class objects",
+      "reason": "Community threads cluster around queues, job status, and batch orchestration rather than one-shot render commands.",
+      "action": "Track every run as a graph with step status, timestamps, and artifacts. Surface that graph directly in the UI.",
+      "evidence": "0 queue-heavy signals across Reddit scans."
+    },
+    {
+      "id": "rec-cloud-render",
+      "title": "Keep render workers separate from the control plane",
+      "reason": "Remotion operators favor a server/render-worker split; the renderer should stay stateless and parameterized.",
+      "action": "Use the dashboard as a control plane and Cloud Run Jobs as workers. Pass render parameters as env/config, not hardcoded project values.",
+      "evidence": "Matches the Cloud Run Job path plus Remotion server-render patterns."
+    },
+    {
+      "id": "rec-visual-workflow",
+      "title": "Make the workflow visible like n8n, not hidden in logs",
+      "reason": "Workflow UI keeps showing up in both automation and creator tooling conversations because it reduces orchestration anxiety.",
+      "action": "Expose agent stages, live execution state, and outputs in a graph view instead of only cards and logs.",
+      "evidence": "1 workflow-oriented signals; curated repo set includes BintzGavin/helios, HaikuTeam/animator, apple/ml-keyframer, designcombo/react-video-editor, devforth/scriptimate, edenaion/EZ-CorridorKey, mariohamann/figma-export-assets, n8n-io/n8n, nikopueringer/CorridorKey, reactvideoeditor/free-react-video-editor, reactvideoeditor/remotion-templates, remotion-dev/remotion."
+    },
+    {
+      "id": "rec-dual-render-lane",
+      "title": "Treat Helios as an experimental lane, not the only lane",
+      "reason": "Helios-style browser-native motion is compelling, but Remotion remains the stable production backbone for parameterized compositions.",
+      "action": "Keep a stable Remotion lane for deterministic renders and a Helios lane for high-motion experiments.",
+      "evidence": "Supported by the live repo split: Remotion projects plus the Helios V2 prototype."
+    },
+    {
+      "id": "rec-design-handoff",
+      "title": "Turn design references into code-ready motion tokens",
+      "reason": "Figma and motion-design communities converge on reusable type scales, spacing systems, and motion presets rather than ad hoc one-off scenes.",
+      "action": "Store scene-level style hints such as font family, caption treatment, texture, and motion preset alongside the edit manifest so the renderer can stay expressive and consistent.",
+      "evidence": "1 design-handoff signals and 0 motion-design signals across scans."
+    },
+    {
+      "id": "rec-vision-curation",
+      "title": "Score images on editorial usefulness, not just download success",
+      "reason": "Open-source editor communities repeatedly separate asset ingestion from asset curation; the useful layer is ranking, not scraping.",
+      "action": "Attach structured vision metadata to every downloaded image and rank assets per scene using tags, clutter, text density, and documentary value.",
+      "evidence": "2 asset-curation signals plus the repo's existing NIM vision layer."
+    }
+  ]
+}

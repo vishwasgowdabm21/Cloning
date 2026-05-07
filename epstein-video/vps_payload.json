@@ -1,0 +1,3 @@
+{
+    "cmd": "cd /app/data && curl -sO http://100.107.39.82:8080/epstein-video.tar.gz && tar -xzf epstein-video.tar.gz && cd epstein-video && npm install && nohup npx remotion render src/index.ts EpsteinPsychologyVideo out/epstein_documentary_final.mp4 --concurrency=12 > render.log 2>&1 < /dev/null & echo 'DONE WORKER PIPELINE'"
+}

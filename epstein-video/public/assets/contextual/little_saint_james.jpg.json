@@ -1,0 +1,49 @@
+{
+  "slug": "little_saint_james",
+  "query": "Little Saint James U.S. Virgin Islands",
+  "kind": "place",
+  "role": "background",
+  "match": [
+    "island",
+    "caribbean",
+    "open water",
+    "shore",
+    "swim"
+  ],
+  "max_uses": 3,
+  "notes": "",
+  "avoid": [],
+  "provider": "wikimedia",
+  "title": "File:USVI Map of area LSJ - Aerial view of the St James Islands with Great St James and Little St James clearly marked captured from a drone shot.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/USVI_Map_of_area_LSJ_-_Aerial_view_of_the_St_James_Islands_with_Great_St_James_and_Little_St_James_clearly_marked_captured_from_a_drone_shot.jpg/1920px-USVI_Map_of_area_LSJ_-_Aerial_view_of_the_St_James_Islands_with_Great_St_James_and_Little_St_James_clearly_marked_captured_from_a_drone_shot.jpg",
+  "landing_url": "https://commons.wikimedia.org/wiki/File:USVI_Map_of_area_LSJ_-_Aerial_view_of_the_St_James_Islands_with_Great_St_James_and_Little_St_James_clearly_marked_captured_from_a_drone_shot.jpg",
+  "license": "wikimedia-commons",
+  "attribution": "File:USVI Map of area LSJ - Aerial view of the St James Islands with Great St James and Little St James clearly marked captured from a drone shot.jpg",
+  "file_name": "little_saint_james.jpg",
+  "pre_score": 59.14,
+  "final_score": 99.14,
+  "quality": {
+    "status": "ok",
+    "role": "background",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_gwtl9pz4/little_saint_james_5.jpg",
+      "width": 1920,
+      "height": 1345,
+      "aspect_ratio": 1.4275,
+      "file_size_bytes": 412663,
+      "mean_luma": 41.11,
+      "gray_variance": 916.99,
+      "edge_mean": 10.81,
+      "edge_variance": 1099.04
+    },
+    "failures": [],
+    "warnings": []
+  },
+  "vision_review": {},
+  "selection_reason": {
+    "pre_score": 59.14,
+    "duplicate_penalty": 0.0,
+    "quality_status": "ok",
+    "vision_score_adjustment": 0.0
+  }
+}

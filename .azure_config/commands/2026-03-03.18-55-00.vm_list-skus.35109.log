@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 35109 | 2026-03-03 18:55:00,815 | INFO | az_command_data_logger | command args: vm list-skus --location {} --size {} --output {}
+CMD-LOG-LINE-BEGIN 35109 | 2026-03-03 19:07:46,273 | INFO | az_command_data_logger | exit code: 0

@@ -1,0 +1,52 @@
+{
+  "slug": "palm_beach_estate",
+  "query": "Palm Beach estate exterior",
+  "kind": "place",
+  "role": "background",
+  "match": [
+    "palm beach",
+    "property in ohio",
+    "mansion",
+    "townhouse",
+    "estate"
+  ],
+  "max_uses": 1,
+  "notes": "",
+  "avoid": [],
+  "provider": "wikimedia",
+  "title": "File:Herbert Hoover Dike major rehabilitation, Glades, Hendry, Martin, Okeechobee and Palm Beach Counties- Environmental assessment and finding of no significant impact - USACE-p16021coll7-12127.pdf",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Herbert_Hoover_Dike_major_rehabilitation%2C_Glades%2C_Hendry%2C_Martin%2C_Okeechobee_and_Palm_Beach_Counties-_Environmental_assessment_and_finding_of_no_significant_impact_-_USACE-p16021coll7-12127.pdf/page1-960px-thumbnail.pdf.jpg",
+  "landing_url": "https://commons.wikimedia.org/wiki/File:Herbert_Hoover_Dike_major_rehabilitation,_Glades,_Hendry,_Martin,_Okeechobee_and_Palm_Beach_Counties-_Environmental_assessment_and_finding_of_no_significant_impact_-_USACE-p16021coll7-12127.pdf",
+  "license": "wikimedia-commons",
+  "attribution": "File:Herbert Hoover Dike major rehabilitation, Glades, Hendry, Martin, Okeechobee and Palm Beach Counties- Environmental assessment and finding of no significant impact - USACE-p16021coll7-12127.pdf",
+  "file_name": "palm_beach_estate.jpg",
+  "pre_score": 46.86,
+  "final_score": -73.14,
+  "quality": {
+    "status": "failed",
+    "role": "background",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_q6ly1mw8/palm_beach_estate_4.jpg",
+      "width": 960,
+      "height": 1242,
+      "aspect_ratio": 0.7729,
+      "file_size_bytes": 145175,
+      "mean_luma": 207.87,
+      "gray_variance": 5520.34,
+      "edge_mean": 13.23,
+      "edge_variance": 2119.39
+    },
+    "failures": [
+      "width 960px is below 1280px",
+      "asset is portrait-oriented (960x1242) for a landscape role"
+    ],
+    "warnings": []
+  },
+  "vision_review": {},
+  "selection_reason": {
+    "pre_score": 46.86,
+    "duplicate_penalty": 0.0,
+    "quality_status": "failed",
+    "vision_score_adjustment": 0.0
+  }
+}

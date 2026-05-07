@@ -1,0 +1,76 @@
+[
+  {
+    "phrase": "He needed the pilot",
+    "type": "Gallery",
+    "props": {
+      "images": "reddit"
+    },
+    "timestamp_sec": 63.16
+  },
+  {
+    "phrase": "laboratory in Connecticut",
+    "type": "Image",
+    "props": {
+      "src": "vintage_lab_panel.png"
+    },
+    "timestamp_sec": 100.76
+  },
+  {
+    "phrase": "It's 2011. Jeffrey Epstein's Manhattan",
+    "type": "Image",
+    "props": {
+      "src": "manhattan_townhouse_night.png"
+    },
+    "timestamp_sec": 297.06
+  },
+  {
+    "phrase": "quit their job to run a website",
+    "type": "TextCard",
+    "props": {
+      "text": "FULL TIME. NO SALARY."
+    },
+    "timestamp_sec": 591.62
+  },
+  {
+    "phrase": "Both Bill Clinton and Donald Trump",
+    "type": "Parallax",
+    "props": {
+      "fg1": "clinton_cutout.png",
+      "fg2": "trump_cutout.png",
+      "bg": "flight_logs.png"
+    },
+    "timestamp_sec": 687.28
+  },
+  {
+    "phrase": "Hannah Arendt",
+    "type": "Image",
+    "props": {
+      "src": "hannah_arendt_vintage.png"
+    },
+    "timestamp_sec": 745.16
+  },
+  {
+    "phrase": "the banality of evil",
+    "type": "TextCard",
+    "props": {
+      "text": "THE BANALITY OF EVIL"
+    },
+    "timestamp_sec": 786.6
+  },
+  {
+    "phrase": "One visible no changed",
+    "type": "Image",
+    "props": {
+      "src": "empty_dinner_chair.png"
+    },
+    "timestamp_sec": 852.98
+  },
+  {
+    "phrase": "What are you continuing right now",
+    "type": "TextCard",
+    "props": {
+      "text": "WHAT ARE YOU CONTINUING RIGHT NOW?"
+    },
+    "timestamp_sec": 936.36
+  }
+]

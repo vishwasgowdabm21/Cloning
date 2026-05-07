@@ -1,0 +1,5 @@
+CMD-LOG-LINE-BEGIN 66431 | 2026-03-03 19:51:44,809 | INFO | az_command_data_logger | command args: storage account create --name {} --resource-group {} --location {} --sku {} --kind {} --allow-blob-public-access {}
+CMD-LOG-LINE-BEGIN 66431 | 2026-03-03 19:51:47,018 | ERROR | az_command_data_logger | (SubscriptionNotFound) Subscription ec7f512c-8019-484e-ae11-fe20b4fd135a was not found.
+Code: SubscriptionNotFound
+Message: Subscription ec7f512c-8019-484e-ae11-fe20b4fd135a was not found.
+CMD-LOG-LINE-BEGIN 66431 | 2026-03-03 19:51:47,018 | INFO | az_command_data_logger | exit code: 3

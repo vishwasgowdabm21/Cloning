@@ -1,0 +1,808 @@
+[
+  {
+    "timestamp_sec": 0.1,
+    "time": 0.1,
+    "type": "TextCard",
+    "props": {
+      "text": "200 PEOPLE",
+      "subtext": "The Psychology of Looking Away"
+    }
+  },
+  {
+    "timestamp_sec": 6.1,
+    "type": "RedditDocument",
+    "props": {
+      "src": "af60713706.png"
+    }
+  },
+  {
+    "timestamp_sec": 12.424060957530315,
+    "type": "RedditDocument",
+    "props": {
+      "src": "e3e5407eee.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 18.712229058598194,
+    "type": "RedditDocument",
+    "props": {
+      "src": "968480627b.png"
+    }
+  },
+  {
+    "timestamp_sec": 26.0,
+    "time": 26.0,
+    "type": "TextCard",
+    "props": {
+      "text": "WHAT WAS WRONG WITH THE 200?"
+    }
+  },
+  {
+    "timestamp_sec": 32.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "653492babe.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 40.94295550257023,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c31efbc7dc.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 48.337619603194966,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5a455493c2.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 56.57032249426534,
+    "type": "RedditDocument",
+    "props": {
+      "src": "f82b131cb6.png"
+    }
+  },
+  {
+    "timestamp_sec": 63.78873595914661,
+    "type": "RedditDocument",
+    "props": {
+      "src": "2aaab0ef76.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 71.63278255875689,
+    "type": "RedditDocument",
+    "props": {
+      "src": "d4e9d06c07.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 79.95753392194388,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3dad3bb4a4.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 87.08263618009155,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0082eb13db.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 95.99284785899448,
+    "type": "RedditDocument",
+    "props": {
+      "src": "4c0940d19e.png"
+    }
+  },
+  {
+    "timestamp_sec": 104.41727808696703,
+    "type": "RedditDocument",
+    "props": {
+      "src": "9f8c02f400.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 111.99837501683915,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a48343f219.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 119.39397139800457,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c617ade9be.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 127.2403657291925,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c03a390b4e.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 135.0987419411002,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5dd3bf9531.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 143.1811761293292,
+    "type": "RedditDocument",
+    "props": {
+      "src": "b01f966009.png"
+    }
+  },
+  {
+    "timestamp_sec": 150.85917835384706,
+    "type": "RedditDocument",
+    "props": {
+      "src": "016051362d.png"
+    }
+  },
+  {
+    "timestamp_sec": 160.0,
+    "time": 160.0,
+    "type": "Image",
+    "props": {
+      "src": "milgram_experiment.png"
+    }
+  },
+  {
+    "timestamp_sec": 166.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1569bcb863.png"
+    }
+  },
+  {
+    "timestamp_sec": 174.7321040683452,
+    "type": "RedditDocument",
+    "props": {
+      "src": "6b38f06a5b.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 182.22004943944643,
+    "type": "RedditDocument",
+    "props": {
+      "src": "19a7aa145b.png"
+    }
+  },
+  {
+    "timestamp_sec": 189.0142918450484,
+    "type": "RedditDocument",
+    "props": {
+      "src": "257f935bb3.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 197.50807729541458,
+    "type": "RedditDocument",
+    "props": {
+      "src": "38d0b85f3f.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 205.10042067265934,
+    "type": "RedditDocument",
+    "props": {
+      "src": "976dda81c5.png"
+    }
+  },
+  {
+    "timestamp_sec": 213.9,
+    "time": 213.9,
+    "type": "TextCard",
+    "props": {
+      "text": "65%",
+      "color": "red"
+    }
+  },
+  {
+    "timestamp_sec": 219.9,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5f66d6d75a.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 227.41222080224924,
+    "type": "RedditDocument",
+    "props": {
+      "src": "36c01dc94c.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 233.91359604710996,
+    "type": "RedditDocument",
+    "props": {
+      "src": "cb37484fbf.png"
+    }
+  },
+  {
+    "timestamp_sec": 242.71008557189174,
+    "type": "RedditDocument",
+    "props": {
+      "src": "896ba3c0a6.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 250.7480450146766,
+    "type": "RedditDocument",
+    "props": {
+      "src": "756549cf36.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 257.14106623498594,
+    "type": "RedditDocument",
+    "props": {
+      "src": "80c737963f.png"
+    }
+  },
+  {
+    "timestamp_sec": 265.39674720372466,
+    "type": "RedditDocument",
+    "props": {
+      "src": "6d8eeb8a5b.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 275.6,
+    "time": 275.6,
+    "type": "TextCard",
+    "props": {
+      "text": "65% -> 10%"
+    }
+  },
+  {
+    "timestamp_sec": 281.6,
+    "type": "RedditDocument",
+    "props": {
+      "src": "ec02b60daa.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 288.80059394066336,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7a4d612ed8.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 298.7,
+    "time": 298.7,
+    "type": "Image",
+    "props": {
+      "src": "manhattan_townhouse_night.png"
+    }
+  },
+  {
+    "timestamp_sec": 304.7,
+    "type": "RedditDocument",
+    "props": {
+      "src": "2ad1c60f6c.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 310.78367020598876,
+    "type": "RedditDocument",
+    "props": {
+      "src": "2e74860261.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 317.39648398961197,
+    "type": "RedditDocument",
+    "props": {
+      "src": "aac16f1b1c.png"
+    }
+  },
+  {
+    "timestamp_sec": 325.0929818166534,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7bf5ff744b.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 332.887021965798,
+    "type": "RedditDocument",
+    "props": {
+      "src": "27de8a6a6b.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 339.9948162948081,
+    "type": "RedditDocument",
+    "props": {
+      "src": "6d57d8f621.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 346.7032497222936,
+    "type": "RedditDocument",
+    "props": {
+      "src": "499f8fba0c.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 354.24758813489603,
+    "type": "RedditDocument",
+    "props": {
+      "src": "26662f6586.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 362.21655357154793,
+    "type": "RedditDocument",
+    "props": {
+      "src": "bf4e9bd61d.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 370.06541470736795,
+    "type": "RedditDocument",
+    "props": {
+      "src": "33ea88e62a.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 376.5495131495124,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0e610960cc.png"
+    }
+  },
+  {
+    "timestamp_sec": 383.6804538010469,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a8a8851752.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 389.73508782555876,
+    "type": "RedditDocument",
+    "props": {
+      "src": "67a9df83c8.png"
+    }
+  },
+  {
+    "timestamp_sec": 398.18483412120474,
+    "type": "RedditDocument",
+    "props": {
+      "src": "8649c662b4.png"
+    }
+  },
+  {
+    "timestamp_sec": 407.00375432568444,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1bd501b177.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 419.9,
+    "time": 419.9,
+    "type": "RedditDocument",
+    "props": {
+      "src": "af60713706.png"
+    }
+  },
+  {
+    "timestamp_sec": 425.9,
+    "type": "RedditDocument",
+    "props": {
+      "src": "fa1a58185f.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 433.15002370493164,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7806c0c685.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 441.3443881617139,
+    "type": "RedditDocument",
+    "props": {
+      "src": "afb813f454.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 449.9683532548757,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0f63319a97.png"
+    }
+  },
+  {
+    "timestamp_sec": 456.4842139217066,
+    "type": "RedditDocument",
+    "props": {
+      "src": "d902f84577.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 462.7478981598481,
+    "type": "RedditDocument",
+    "props": {
+      "src": "f264d4726a.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 471.6540546917835,
+    "type": "RedditDocument",
+    "props": {
+      "src": "67069a5e08.png"
+    }
+  },
+  {
+    "timestamp_sec": 478.57910400863534,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c7ece063bb.png"
+    }
+  },
+  {
+    "timestamp_sec": 487.52097439034947,
+    "type": "RedditDocument",
+    "props": {
+      "src": "fbc0a6afdd.png"
+    }
+  },
+  {
+    "timestamp_sec": 494.36218406924166,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c6a0e8688e.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 500.63830864011584,
+    "type": "RedditDocument",
+    "props": {
+      "src": "aa058c106e.png"
+    }
+  },
+  {
+    "timestamp_sec": 508.14585907161086,
+    "type": "RedditDocument",
+    "props": {
+      "src": "efe145dded.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 515.9728155047355,
+    "type": "RedditDocument",
+    "props": {
+      "src": "b07f6970ca.png"
+    }
+  },
+  {
+    "timestamp_sec": 523.2027170108802,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0bc74d1eda.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 531.4030654219703,
+    "type": "RedditDocument",
+    "props": {
+      "src": "54af3f5a09.png"
+    }
+  },
+  {
+    "timestamp_sec": 538.340177477392,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c428f57aa6.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 545.3266980719002,
+    "type": "RedditDocument",
+    "props": {
+      "src": "603a653702.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 552.1948725752952,
+    "type": "RedditDocument",
+    "props": {
+      "src": "16718d7a83.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 560.119080164094,
+    "type": "RedditDocument",
+    "props": {
+      "src": "33b6b69f03.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 568.3136185168067,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3408d3eac9.png"
+    }
+  },
+  {
+    "timestamp_sec": 575.8797539520283,
+    "type": "RedditDocument",
+    "props": {
+      "src": "4d97349ce4.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 583.7770284875751,
+    "type": "RedditDocument",
+    "props": {
+      "src": "9ab19792e9.png"
+    }
+  },
+  {
+    "timestamp_sec": 591.6,
+    "time": 591.6,
+    "type": "TextCard",
+    "props": {
+      "text": "FULL TIME. NO SALARY."
+    }
+  },
+  {
+    "timestamp_sec": 597.6,
+    "type": "RedditDocument",
+    "props": {
+      "src": "d8041fb519.png"
+    }
+  },
+  {
+    "timestamp_sec": 604.0588772880126,
+    "type": "RedditDocument",
+    "props": {
+      "src": "eaf59731f4.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 612.1666932433747,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0ad221a0a2.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 622.8,
+    "time": 622.8,
+    "type": "TextCard",
+    "props": {
+      "text": "25 PEOPLE"
+    }
+  },
+  {
+    "timestamp_sec": 628.8,
+    "type": "RedditDocument",
+    "props": {
+      "src": "d8a8a3822e.png"
+    }
+  },
+  {
+    "timestamp_sec": 637.0027784554322,
+    "type": "RedditDocument",
+    "props": {
+      "src": "48c3437307.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 645.0191486789188,
+    "type": "RedditDocument",
+    "props": {
+      "src": "10796d45dc.png"
+    }
+  },
+  {
+    "timestamp_sec": 651.7238062898997,
+    "type": "RedditDocument",
+    "props": {
+      "src": "9b3bd2b37a.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 659.0597128229319,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1ccf9fb2bb.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 666.9407500924276,
+    "type": "RedditDocument",
+    "props": {
+      "src": "d428263859.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 673.9426666501607,
+    "type": "RedditDocument",
+    "props": {
+      "src": "639fdf7a90.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 680.7442518632131,
+    "type": "RedditDocument",
+    "props": {
+      "src": "55520d4886.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 687.7,
+    "time": 687.7,
+    "type": "RedditDocument",
+    "props": {
+      "src": "968480627b.png"
+    }
+  },
+  {
+    "timestamp_sec": 693.7,
+    "type": "RedditDocument",
+    "props": {
+      "src": "978a9420b4.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 701.4047762368732,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7bc80c4b84.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 708.395445736828,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a28433877a.png"
+    }
+  },
+  {
+    "timestamp_sec": 715.1972067928876,
+    "type": "RedditDocument",
+    "props": {
+      "src": "19d69e7895.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 721.6406572097898,
+    "type": "RedditDocument",
+    "props": {
+      "src": "c6f8ccd14b.png"
+    }
+  },
+  {
+    "timestamp_sec": 728.2254937340654,
+    "type": "RedditDocument",
+    "props": {
+      "src": "fb445fbcf2.png"
+    }
+  },
+  {
+    "timestamp_sec": 737.0102796226518,
+    "type": "RedditDocument",
+    "props": {
+      "src": "cfa58e788d.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 745.1,
+    "time": 745.1,
+    "type": "Image",
+    "props": {
+      "src": "hannah_arendt_vintage.png"
+    }
+  },
+  {
+    "timestamp_sec": 751.1,
+    "type": "RedditDocument",
+    "props": {
+      "src": "bbe2e1f26d.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 759.326940913693,
+    "type": "RedditDocument",
+    "props": {
+      "src": "4de4423ef9.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 766.5450724534046,
+    "type": "RedditDocument",
+    "props": {
+      "src": "94c7129072.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 774.2371605527409,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1af80c5b6e.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 781.587693016867,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a04aaa7cca.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 788.6364636432639,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0409a85ab9.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 794.9429980801705,
+    "type": "RedditDocument",
+    "props": {
+      "src": "74f96d3277.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 803.0955305744255,
+    "type": "RedditDocument",
+    "props": {
+      "src": "240de7194a.png"
+    }
+  },
+  {
+    "timestamp_sec": 809.4157378152729,
+    "type": "RedditDocument",
+    "props": {
+      "src": "caf8a7677b.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 816.5183874860065,
+    "type": "RedditDocument",
+    "props": {
+      "src": "9185bada4d.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 824.1768846428093,
+    "type": "RedditDocument",
+    "props": {
+      "src": "f3c314d3f1.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 869.8,
+    "time": 869.8,
+    "type": "Image",
+    "props": {
+      "src": "empty_dinner_chair.png"
+    }
+  },
+  {
+    "timestamp_sec": 936.3,
+    "time": 936.3,
+    "type": "TextCard",
+    "props": {
+      "text": "WHAT ARE YOU CONTINUING RIGHT NOW?"
+    }
+  }
+]

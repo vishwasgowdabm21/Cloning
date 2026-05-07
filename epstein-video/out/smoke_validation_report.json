@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "failures": [],
+  "input_checks": {
+    "cue_count": 84,
+    "segment_count": 165,
+    "first_cue_sec": 0.1,
+    "last_segment_end_sec": 712.72,
+    "missing_assets": []
+  },
+  "video_checks": {
+    "duration_sec": 20.1,
+    "min_duration_sec": 15.0,
+    "frame_samples": [
+      {
+        "timestamp_sec": 0.5,
+        "mean_luma": 2.31,
+        "variance": 428.11
+      },
+      {
+        "timestamp_sec": 5.0,
+        "mean_luma": 113.77,
+        "variance": 5465.47
+      },
+      {
+        "timestamp_sec": 6.63,
+        "mean_luma": 117.54,
+        "variance": 5514.79
+      },
+      {
+        "timestamp_sec": 13.26,
+        "mean_luma": 85.16,
+        "variance": 4694.64
+      },
+      {
+        "timestamp_sec": 19.1,
+        "mean_luma": 65.71,
+        "variance": 5779.59
+      }
+    ]
+  }
+}

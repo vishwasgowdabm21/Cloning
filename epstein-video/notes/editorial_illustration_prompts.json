@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "fbi_hangup",
+    "asset": "editorial/fbi_hangup.png",
+    "headline": "FBI Hangs Up on Maria Farmer",
+    "subtext": "Maria Farmer's call to the FBI in 1996",
+    "kicker": "Institutional Failure",
+    "match_phrases": [
+      "FBI hung up on her",
+      "Maria Farmer's call"
+    ],
+    "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. A woman on the phone, looking shocked and disappointed, with a FBI logo in the background No text."
+  },
+  {
+    "slug": "learned_helplessness",
+    "asset": "editorial/learned_helplessness.png",
+    "headline": "Learned Helplessness Experiment",
+    "subtext": "Martin Seligman's experiment with dogs",
+    "kicker": "Psychological Concept",
+    "match_phrases": [
+      "learned helplessness",
+      "Seligman's experiment"
+    ],
+    "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. A dog in a cage, with a low wall and electric shocks, looking helpless and scared No text."
+  },
+  {
+    "slug": "caribbean_escape_night",
+    "asset": "editorial/caribbean_escape_night.png",
+    "headline": "She tried the water.",
+    "subtext": "A restrained, non-graphic opening illustration for attempted escape.",
+    "kicker": "Narrated Reconstruction",
+    "match_phrases": [
+      "15-year-old girl in the caribbean",
+      "caribbean at night"
+    ],
+    "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. Calm Caribbean shoreline at dusk, distant lone teenage silhouette near the water, moonlit sea, respectful distance, isolation and uncertainty, documentary reconstruction, no facial detail, no text."
+  }
+]

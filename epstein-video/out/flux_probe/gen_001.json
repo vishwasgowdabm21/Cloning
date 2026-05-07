@@ -1,0 +1,8 @@
+{
+  "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia, island shoreline at night, no text",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-schnell",
+  "width": 1344,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 4.0
+}

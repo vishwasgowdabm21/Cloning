@@ -1,0 +1,25 @@
+# Research Agents — Dependencies
+# Core
+python-dotenv>=1.0
+rich>=13.0
+requests>=2.31
+
+# Reddit
+praw>=7.7
+
+# Web Scraping
+playwright>=1.40
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# Images
+aiohttp>=3.9
+Pillow>=10.0
+rembg>=2.0
+
+# YouTube
+scrapetube>=2.5
+youtube-transcript-api>=0.6
+
+# NVIDIA NIM (OpenAI-compatible)
+openai>=1.10

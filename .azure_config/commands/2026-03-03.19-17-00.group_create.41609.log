@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 41609 | 2026-03-03 19:17:00,853 | INFO | az_command_data_logger | command args: group create --name {} --location {}
+CMD-LOG-LINE-BEGIN 41609 | 2026-03-03 19:17:07,196 | INFO | az_command_data_logger | exit code: 0

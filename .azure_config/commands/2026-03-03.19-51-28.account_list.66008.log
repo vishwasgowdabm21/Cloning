@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 66008 | 2026-03-03 19:51:28,894 | INFO | az_command_data_logger | command args: account list --output {}
+CMD-LOG-LINE-BEGIN 66008 | 2026-03-03 19:51:28,904 | INFO | az_command_data_logger | exit code: 0

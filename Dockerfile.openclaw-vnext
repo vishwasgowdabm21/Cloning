@@ -1,0 +1,74 @@
+# OpenClaw vNext for Cloud Run with Kimi bridge bootstrap.
+
+FROM node:22-slim
+
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    curl \
+    git \
+    python3 \
+    ca-certificates \
+    nginx \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN npm install -g openclaw@2026.3.2
+
+ENV OPENCLAW_STATE_DIR=/root/.openclaw
+ENV NODE_OPTIONS="--max-old-space-size=1536"
+
+RUN mkdir -p \
+    /root/.openclaw/workspace \
+    /root/.openclaw/workspace-chief-of-staff \
+    /root/.openclaw/workspace-strategy-lead \
+    /root/.openclaw/workspace-critical-thinking \
+    /root/.openclaw/workspace-voice-lab \
+    /root/.openclaw/workspace-longform-writer \
+    /root/.openclaw/workspace-script-writer \
+    /root/.openclaw/workspace-humor-sketch \
+    /root/.openclaw/workspace-idea-brainstorm \
+    /root/.openclaw/workspace-concept-stress-test \
+    /root/.openclaw/workspace-pm-consulting \
+    /root/.openclaw/workspace-pm-media \
+    /root/.openclaw/workspace-packaging-distribution \
+    /opt/kimi
+
+RUN curl -fsSL https://cdn.kimi.com/kimi-claw/install.sh -o /opt/kimi/install.sh && \
+    chmod +x /opt/kimi/install.sh
+
+COPY openclaw_gcp.json /root/.openclaw/openclaw.json
+COPY akkimem/claude/memories.json /root/.openclaw/memories.json
+COPY openclaw_runtime/bojack_bridge.py /opt/clawbot/bojack_bridge.py
+COPY openclaw_runtime/BOOT.md /opt/clawbot/BOOT.md
+RUN for dir in \
+    /root/.openclaw/workspace \
+    /root/.openclaw/workspace-chief-of-staff \
+    /root/.openclaw/workspace-strategy-lead \
+    /root/.openclaw/workspace-critical-thinking \
+    /root/.openclaw/workspace-voice-lab \
+    /root/.openclaw/workspace-longform-writer \
+    /root/.openclaw/workspace-script-writer \
+    /root/.openclaw/workspace-humor-sketch \
+    /root/.openclaw/workspace-idea-brainstorm \
+    /root/.openclaw/workspace-concept-stress-test \
+    /root/.openclaw/workspace-pm-consulting \
+    /root/.openclaw/workspace-pm-media \
+    /root/.openclaw/workspace-packaging-distribution; do \
+      mkdir -p "$dir/bojack"; \
+      cp /opt/clawbot/bojack_bridge.py "$dir/bojack/bojack_bridge.py"; \
+      cp /opt/clawbot/BOOT.md "$dir/BOOT.md"; \
+      chmod +x "$dir/bojack/bojack_bridge.py"; \
+    done
+RUN OPENCLAW_BIN=openclaw \
+    OPENCLAW_CONFIG_PATH=/root/.openclaw/openclaw.json \
+    TARGET_DIR=/root/.openclaw/extensions/kimi-claw \
+    bash /opt/kimi/install.sh --skip-search-plugin
+
+COPY start_openclaw_vnext.sh /start.sh
+RUN chmod +x /start.sh
+
+EXPOSE 8080
+
+HEALTHCHECK --interval=15s --timeout=5s --start-period=30s --retries=3 \
+    CMD curl -fsS http://127.0.0.1:8080/healthz || exit 1
+
+CMD ["/bin/bash", "/start.sh"]

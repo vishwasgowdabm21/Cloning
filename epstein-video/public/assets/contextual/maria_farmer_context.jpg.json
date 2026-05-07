@@ -1,0 +1,52 @@
+{
+  "slug": "maria_farmer_context",
+  "query": "artist telephone distress",
+  "kind": "mood-scene",
+  "role": "background",
+  "match": [
+    "maria farmer",
+    "called the fbi",
+    "hang up the phone",
+    "hung up on her"
+  ],
+  "max_uses": 1,
+  "notes": "",
+  "avoid": [],
+  "provider": "wikimedia",
+  "title": "File:The education of an artist (IA educationofartis00hind).pdf",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/The_education_of_an_artist_%28IA_educationofartis00hind%29.pdf/page1-500px-The_education_of_an_artist_%28IA_educationofartis00hind%29.pdf.jpg",
+  "landing_url": "https://commons.wikimedia.org/wiki/File:The_education_of_an_artist_(IA_educationofartis00hind).pdf",
+  "license": "wikimedia-commons",
+  "attribution": "File:The education of an artist (IA educationofartis00hind).pdf",
+  "file_name": "maria_farmer_context.jpg",
+  "pre_score": 34.65,
+  "final_score": -85.35,
+  "quality": {
+    "status": "failed",
+    "role": "background",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_9z0nepe0/maria_farmer_context_8.jpg",
+      "width": 500,
+      "height": 825,
+      "aspect_ratio": 0.6061,
+      "file_size_bytes": 129486,
+      "mean_luma": 44.67,
+      "gray_variance": 269.92,
+      "edge_mean": 38.21,
+      "edge_variance": 3698.19
+    },
+    "failures": [
+      "width 500px is below 1280px",
+      "short edge 500px is below 700px",
+      "asset is portrait-oriented (500x825) for a landscape role"
+    ],
+    "warnings": []
+  },
+  "vision_review": {},
+  "selection_reason": {
+    "pre_score": 34.65,
+    "duplicate_penalty": 0.0,
+    "quality_status": "failed",
+    "vision_score_adjustment": 0.0
+  }
+}

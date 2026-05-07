@@ -1,0 +1,48 @@
+{
+  "slug": "fbi_headquarters",
+  "query": "FBI headquarters building",
+  "kind": "institution",
+  "role": "background",
+  "match": [
+    "FBI",
+    "Federal Bureau of Investigation"
+  ],
+  "max_uses": 1,
+  "notes": "Real image of FBI headquarters",
+  "avoid": [],
+  "provider": "wikimedia",
+  "title": "File:FBI Headquarters Selection Press Conference (53325176599).jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/FBI_Headquarters_Selection_Press_Conference_%2853325176599%29.jpg",
+  "landing_url": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_Selection_Press_Conference_(53325176599).jpg",
+  "license": "wikimedia-commons",
+  "attribution": "File:FBI Headquarters Selection Press Conference (53325176599).jpg",
+  "file_name": "fbi_headquarters.jpg",
+  "pre_score": 62.14,
+  "final_score": 102.14,
+  "quality": {
+    "status": "ok",
+    "role": "background",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_t9n_7th3/fbi_headquarters_2.jpg",
+      "width": 6048,
+      "height": 4024,
+      "aspect_ratio": 1.503,
+      "file_size_bytes": 26177884,
+      "mean_luma": 84.37,
+      "gray_variance": 3975.28,
+      "edge_mean": 9.76,
+      "edge_variance": 339.32
+    },
+    "failures": [],
+    "warnings": []
+  },
+  "vision_review": {
+    "notes": "vision review failed: Error code: 400 - {'error': {'message': 'Please make sure your payload is below 26214400 bytes in size. If larger assets are required please refer to our Assets API.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_image_format'}}"
+  },
+  "selection_reason": {
+    "pre_score": 62.14,
+    "duplicate_penalty": 0.0,
+    "quality_status": "ok",
+    "vision_score_adjustment": 0.0
+  }
+}

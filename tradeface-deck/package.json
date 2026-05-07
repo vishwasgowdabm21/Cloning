@@ -1,0 +1,12 @@
+{
+    "name": "tradeface-deck",
+    "version": "1.0.0",
+    "description": "Tradeface Creative Concepts Deck Generator",
+    "main": "create_deck.js",
+    "scripts": {
+        "build": "node create_deck.js"
+    },
+    "dependencies": {
+        "pptxgenjs": "^3.12.0"
+    }
+}

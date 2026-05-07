@@ -1,0 +1,715 @@
+[
+  {
+    "timestamp_sec": 0.0,
+    "type": "ContextImage",
+    "props": {
+      "src": "little_saint_james.jpg",
+      "role": "background",
+      "provider": "wikimedia"
+    }
+  },
+  {
+    "timestamp_sec": 0.1,
+    "type": "TextCard",
+    "props": {
+      "text": "THEY KNEW.",
+      "subtext": "A study in complicity"
+    }
+  },
+  {
+    "timestamp_sec": 4.66,
+    "type": "ContextImage",
+    "props": {
+      "src": "little_saint_james.jpg",
+      "role": "background",
+      "provider": "wikimedia"
+    }
+  },
+  {
+    "timestamp_sec": 4.66,
+    "type": "Image",
+    "props": {
+      "src": "editorial/caribbean_escape_night.png",
+      "kicker": "Narrated Reconstruction",
+      "headline": "She tried the water.",
+      "subtext": "A restrained, non-graphic opening illustration for attempted escape."
+    }
+  },
+  {
+    "timestamp_sec": 11.34,
+    "type": "ContextImage",
+    "props": {
+      "src": "little_saint_james.jpg",
+      "role": "background",
+      "provider": "wikimedia"
+    }
+  },
+  {
+    "timestamp_sec": 20.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0082eb13db.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 28.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0409a85ab9.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 37.7,
+    "type": "TextCard",
+    "props": {
+      "text": "THE WRONG QUESTION",
+      "subtext": "It assumes staying was a choice."
+    }
+  },
+  {
+    "timestamp_sec": 46.32,
+    "type": "TextCard",
+    "props": {
+      "text": "NOT A CHOICE",
+      "subtext": "Captivity changes the brain."
+    }
+  },
+  {
+    "timestamp_sec": 52.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0a38e1b101.png"
+    }
+  },
+  {
+    "timestamp_sec": 60.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0ad221a0a2.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 67.0,
+    "type": "ContextImage",
+    "props": {
+      "src": "jeffrey_epstein.png",
+      "role": "portrait",
+      "provider": "wikimedia"
+    }
+  },
+  {
+    "timestamp_sec": 67.0,
+    "type": "PortraitCard",
+    "props": {
+      "src": "jeffrey_epstein.png",
+      "assetType": "contextual",
+      "name": "Jeffrey Epstein",
+      "detail": "Financier and convicted sex offender",
+      "years": "1953-2019",
+      "label": "Perpetrator"
+    }
+  },
+  {
+    "timestamp_sec": 76.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0d50172c16.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 84.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0d5425f795.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 92.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "0e610960cc.png"
+    }
+  },
+  {
+    "timestamp_sec": 100.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "11ed181167.png"
+    }
+  },
+  {
+    "timestamp_sec": 110.96,
+    "type": "TextCard",
+    "props": {
+      "text": "LEARNED HELPLESSNESS",
+      "subtext": "The door is open, but they do not see it."
+    }
+  },
+  {
+    "timestamp_sec": 110.96,
+    "type": "ContextImage",
+    "props": {
+      "src": "learned_helplessness.png",
+      "role": "document",
+      "provider": "openverse"
+    }
+  },
+  {
+    "timestamp_sec": 110.96,
+    "type": "PortraitCard",
+    "props": {
+      "src": "martin_seligman.jpg",
+      "assetType": "contextual",
+      "name": "Martin Seligman",
+      "detail": "Psychologist",
+      "years": "1942-",
+      "label": "Research Context"
+    }
+  },
+  {
+    "timestamp_sec": 118.18,
+    "type": "ContextImage",
+    "props": {
+      "src": "learned_helplessness.png",
+      "role": "document",
+      "provider": "openverse"
+    }
+  },
+  {
+    "timestamp_sec": 124.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1569bcb863.png"
+    }
+  },
+  {
+    "timestamp_sec": 132.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "16718d7a83.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 140.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "19d69e7895.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 148.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1a7996e4b0.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 156.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1af80c5b6e.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 164.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1bd501b177.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 172.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1ccf9fb2bb.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 180.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "1cf7e32291.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 188.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "2002a6882d.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 196.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "240de7194a.png"
+    }
+  },
+  {
+    "timestamp_sec": 204.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "274a534cca.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 212.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "27726d7029.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 222.62,
+    "type": "ContextImage",
+    "props": {
+      "src": "fbi_headquarters.jpg",
+      "role": "background",
+      "provider": "wikimedia"
+    }
+  },
+  {
+    "timestamp_sec": 228.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "27de8a6a6b.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 236.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "27f1187da0.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 244.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "28a2082d89.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 252.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "28acfaeec0.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 260.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "2aaab0ef76.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 268.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "31b3e65fbb.png"
+    }
+  },
+  {
+    "timestamp_sec": 278.98,
+    "type": "TextCard",
+    "props": {
+      "text": "THE FBI HUNG UP.",
+      "subtext": "She told them everything."
+    }
+  },
+  {
+    "timestamp_sec": 278.98,
+    "type": "Image",
+    "props": {
+      "src": "editorial/fbi_hangup.png",
+      "kicker": "Institutional Failure",
+      "headline": "FBI Hangs Up on Maria Farmer",
+      "subtext": "Maria Farmer's call to the FBI in 1996"
+    }
+  },
+  {
+    "timestamp_sec": 284.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "33b6b69f03.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 292.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "33ea88e62a.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 300.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "33f2a8d352.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 308.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3408d3eac9.png"
+    }
+  },
+  {
+    "timestamp_sec": 316.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "34b72f1ec2.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 324.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "366df3a519.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 332.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "36c01dc94c.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 340.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3b245ef405.png"
+    }
+  },
+  {
+    "timestamp_sec": 348.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3c734d2e77.png"
+    }
+  },
+  {
+    "timestamp_sec": 356.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3dad3bb4a4.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 364.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "3eaa588fcf.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 372.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "414700f69d.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 380.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "465c1bb1f7.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 388.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "48c3437307.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 396.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "490ba1598c.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 404.24,
+    "type": "QuoteCard",
+    "props": {
+      "quote": "I stopped fighting back. I realized very early on, he was going to do what he was going to do.",
+      "source": "Shantay Davies, one of Epstein's victims",
+      "context": "Describing her experience with tonic immobility",
+      "label": "Victim Testimony"
+    }
+  },
+  {
+    "timestamp_sec": 412.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "499f8fba0c.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 420.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "4b2353731a.png"
+    }
+  },
+  {
+    "timestamp_sec": 428.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "4b49748cc1.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 436.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "4da5f1ce92.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 444.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "54af3f5a09.png"
+    }
+  },
+  {
+    "timestamp_sec": 452.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "55520d4886.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 460.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "593542d983.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 468.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5a2d5978cb.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 476.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5a455493c2.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 484.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5dd3bf9531.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 492.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5f66d6d75a.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 500.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "5fbd8f9e10.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 508.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "6153cc647b.png"
+    }
+  },
+  {
+    "timestamp_sec": 516.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "63a9c408e1.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 524.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "67281d8386.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 532.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "6b38f06a5b.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 540.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "6eacf604e4.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 549.78,
+    "type": "QuoteCard",
+    "props": {
+      "quote": "That was effectively done to build the trauma bond, and it worked.",
+      "source": "Sarah Ransom, one of Epstein's victims",
+      "context": "Describing her experience with trauma bonding",
+      "label": "Victim Testimony"
+    }
+  },
+  {
+    "timestamp_sec": 556.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7077138203.png"
+    }
+  },
+  {
+    "timestamp_sec": 564.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "74f96d3277.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 572.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "756549cf36.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 580.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7806c0c685.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 588.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7a4d612ed8.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 596.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "7bf5ff744b.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 604.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "800b5998f6.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 612.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "80c737963f.png"
+    }
+  },
+  {
+    "timestamp_sec": 620.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "8649c662b4.png"
+    }
+  },
+  {
+    "timestamp_sec": 628.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "885e10f805.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 636.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "896ba3c0a6.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 644.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "89b23bd4eb.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 652.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "8feff6e6ff.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 660.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "94a0a3efa6.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 668.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "978a9420b4.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 676.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "9b3bd2b37a.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 684.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "9fdb2c2a4b.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 692.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a04aaa7cca.jpg"
+    }
+  },
+  {
+    "timestamp_sec": 700.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a48343f219.jpeg"
+    }
+  },
+  {
+    "timestamp_sec": 708.0,
+    "type": "RedditDocument",
+    "props": {
+      "src": "a8a8851752.jpeg"
+    }
+  }
+]

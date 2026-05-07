@@ -1,0 +1,159 @@
+Project 'cogent-genre-488914-u2' lacks an 'environment' tag. Please create or add a tag with key 'environment' and a value like 'Production', 'Development', 'Test', or 'Staging'. Add an 'environment' tag using `gcloud resource-manager tags bindings create`. See https://cloud.google.com/resource-manager/docs/creating-managing-projects#designate_project_environments_with_tags for details.
+Updated property [core/project].
+🚀 Building GLOBAL Control Tower Image...
+Creating temporary archive of 9 file(s) totalling 18.3 KiB before compression.
+Uploading tarball of [.] to [gs://cogent-genre-488914-u2_cloudbuild/source/1772546951.845974-7cba0312a0714ecfb864712357dd5589.tgz]
+Created [https://cloudbuild.googleapis.com/v1/projects/cogent-genre-488914-u2/locations/global/builds/d3a65ea4-9a11-4071-b3e5-2b1e4ae31a26].
+Logs are available at [ https://console.cloud.google.com/cloud-build/builds/d3a65ea4-9a11-4071-b3e5-2b1e4ae31a26?project=1020828055223 ].
+Waiting for build to complete. Polling interval: 1 second(s).
+------------------------------ REMOTE BUILD OUTPUT -------------------------------
+starting build "d3a65ea4-9a11-4071-b3e5-2b1e4ae31a26"
+
+FETCHSOURCE
+Fetching storage object: gs://cogent-genre-488914-u2_cloudbuild/source/1772546951.845974-7cba0312a0714ecfb864712357dd5589.tgz#1772546953660202
+Copying gs://cogent-genre-488914-u2_cloudbuild/source/1772546951.845974-7cba0312a0714ecfb864712357dd5589.tgz#1772546953660202...
+/ [0 files][    0.0 B/  6.5 KiB]                                                / [1 files][  6.5 KiB/  6.5 KiB]                                                
+Operation completed over 1 objects/6.5 KiB.                                      
+BUILD
+Already have image (with digest): gcr.io/cloud-builders/gcb-internal
+Sending build context to Docker daemon  28.67kB
+Step 1/8 : FROM python:3.9-slim
+3.9-slim: Pulling from library/python
+38513bd72563: Pulling fs layer
+b3ec39b36ae8: Pulling fs layer
+fc7443084902: Pulling fs layer
+ea56f685404a: Pulling fs layer
+fc7443084902: Verifying Checksum
+fc7443084902: Download complete
+ea56f685404a: Verifying Checksum
+ea56f685404a: Download complete
+b3ec39b36ae8: Verifying Checksum
+b3ec39b36ae8: Download complete
+38513bd72563: Verifying Checksum
+38513bd72563: Download complete
+38513bd72563: Pull complete
+b3ec39b36ae8: Pull complete
+fc7443084902: Pull complete
+ea56f685404a: Pull complete
+Digest: sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b
+Status: Downloaded newer image for python:3.9-slim
+ ---> 085da638e1b8
+Step 2/8 : WORKDIR /app
+ ---> Running in eae848bdc0e4
+Removing intermediate container eae848bdc0e4
+ ---> 8a51854a3b62
+Step 3/8 : COPY requirements_dashboard.txt .
+ ---> a1e9d4af8578
+Step 4/8 : RUN pip install --no-cache-dir -r requirements_dashboard.txt
+ ---> Running in 82ef999d222c
+Collecting fastapi
+  Downloading fastapi-0.128.8-py3-none-any.whl (103 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 103.6/103.6 kB 8.2 MB/s eta 0:00:00
+Collecting uvicorn
+  Downloading uvicorn-0.39.0-py3-none-any.whl (68 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68.5/68.5 kB 182.4 MB/s eta 0:00:00
+Collecting starlette
+  Downloading starlette-0.49.3-py3-none-any.whl (74 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 74.3/74.3 kB 183.6 MB/s eta 0:00:00
+Collecting pydantic
+  Downloading pydantic-2.12.5-py3-none-any.whl (463 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 463.6/463.6 kB 53.5 MB/s eta 0:00:00
+Collecting requests
+  Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.7/64.7 kB 166.6 MB/s eta 0:00:00
+Collecting python-multipart
+  Downloading python_multipart-0.0.20-py3-none-any.whl (24 kB)
+Collecting annotated-doc>=0.0.2
+  Downloading annotated_doc-0.0.4-py3-none-any.whl (5.3 kB)
+Collecting typing-inspection>=0.4.2
+  Downloading typing_inspection-0.4.2-py3-none-any.whl (14 kB)
+Collecting typing-extensions>=4.8.0
+  Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.6/44.6 kB 155.3 MB/s eta 0:00:00
+Collecting h11>=0.8
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting click>=7.0
+  Downloading click-8.1.8-py3-none-any.whl (98 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.2/98.2 kB 149.6 MB/s eta 0:00:00
+Collecting anyio<5,>=3.6.2
+  Downloading anyio-4.12.1-py3-none-any.whl (113 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 113.6/113.6 kB 109.5 MB/s eta 0:00:00
+Collecting annotated-types>=0.6.0
+  Downloading annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.41.5
+  Downloading pydantic_core-2.41.5-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 126.1 MB/s eta 0:00:00
+Collecting urllib3<3,>=1.21.1
+  Downloading urllib3-2.6.3-py3-none-any.whl (131 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 131.6/131.6 kB 165.4 MB/s eta 0:00:00
+Collecting certifi>=2017.4.17
+  Downloading certifi-2026.2.25-py3-none-any.whl (153 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 153.7/153.7 kB 208.4 MB/s eta 0:00:00
+Collecting idna<4,>=2.5
+  Downloading idna-3.11-py3-none-any.whl (71 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71.0/71.0 kB 163.4 MB/s eta 0:00:00
+Collecting charset_normalizer<4,>=2
+  Downloading charset_normalizer-3.4.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (153 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 154.0/154.0 kB 176.7 MB/s eta 0:00:00
+Collecting exceptiongroup>=1.0.2
+  Downloading exceptiongroup-1.3.1-py3-none-any.whl (16 kB)
+Installing collected packages: urllib3, typing-extensions, python-multipart, idna, h11, click, charset_normalizer, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, requests, pydantic-core, exceptiongroup, pydantic, anyio, starlette, fastapi
+Successfully installed annotated-doc-0.0.4 annotated-types-0.7.0 anyio-4.12.1 certifi-2026.2.25 charset_normalizer-3.4.4 click-8.1.8 exceptiongroup-1.3.1 fastapi-0.128.8 h11-0.16.0 idna-3.11 pydantic-2.12.5 pydantic-core-2.41.5 python-multipart-0.0.20 requests-2.32.5 starlette-0.49.3 typing-extensions-4.15.0 typing-inspection-0.4.2 urllib3-2.6.3 uvicorn-0.39.0
+[91mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[0m[91m
+[notice] A new release of pip is available: 23.0.1 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
+[0mRemoving intermediate container 82ef999d222c
+ ---> d65609af75c5
+Step 5/8 : COPY dashboard/ ./dashboard/
+ ---> 9f286042d2b9
+Step 6/8 : RUN mkdir -p dashboard/data
+ ---> Running in 6e631efc5d89
+Removing intermediate container 6e631efc5d89
+ ---> 79038050097d
+Step 7/8 : ENV PORT 8080
+ ---> Running in a7d4e70cac5a
+Removing intermediate container a7d4e70cac5a
+ ---> 7a62c3bdf2b8
+Step 8/8 : CMD ["python", "dashboard/server.py"]
+ ---> Running in 5af4c2be15a8
+Removing intermediate container 5af4c2be15a8
+ ---> 800a3985becc
+Successfully built 800a3985becc
+Successfully tagged gcr.io/cogent-genre-488914-u2/claw-dashboard:latest
+PUSH
+Pushing gcr.io/cogent-genre-488914-u2/claw-dashboard
+The push refers to repository [gcr.io/cogent-genre-488914-u2/claw-dashboard]
+077dbd189fd4: Preparing
+5c9212c3c62b: Preparing
+d7b75ac06450: Preparing
+62e09d6fe481: Preparing
+c8f6b54339a8: Preparing
+298992e09a03: Preparing
+4f237755fbae: Preparing
+d7c97cb6f1fe: Preparing
+4f237755fbae: Layer already exists
+298992e09a03: Layer already exists
+d7c97cb6f1fe: Layer already exists
+c8f6b54339a8: Layer already exists
+d7b75ac06450: Pushed
+077dbd189fd4: Pushed
+62e09d6fe481: Pushed
+5c9212c3c62b: Pushed
+latest: digest: sha256:c8a48ef5b6e1351d864bed48685e29280f4c7c320bc5b274f5837c7f0abed413 size: 1992
+DONE
+----------------------------------------------------------------------------------
+ID                                    CREATE_TIME                DURATION  SOURCE                                                                                                IMAGES                                                  STATUS
+d3a65ea4-9a11-4071-b3e5-2b1e4ae31a26  2026-03-03T14:09:15+00:00  33S       gs://cogent-genre-488914-u2_cloudbuild/source/1772546951.845974-7cba0312a0714ecfb864712357dd5589.tgz  gcr.io/cogent-genre-488914-u2/claw-dashboard (+1 more)  SUCCESS
+🌐 Deploying Global URL...
+Deploying container to Cloud Run service [[1mclaw-dashboard[m] in project [[1mcogent-genre-488914-u2[m] region [[1mus-central1[m]
+Deploying...
+Setting IAM Policy........................................warning
+Creating Revision......................................................................................................................................................................................................................................................done
+Routing traffic.....done
+Completed with warnings:
+  Setting IAM policy failed, try "gcloud beta run services add-iam-policy-binding --region=us-central1 --member=allUsers --role=roles/run.invoker claw-dashboard"
+Service [[1mclaw-dashboard[m] revision [[1mclaw-dashboard-00004-fwh[m] has been deployed and is serving [1m100[m percent of traffic.
+Service URL: [1mhttps://claw-dashboard-1020828055223.us-central1.run.app[m
+✅ GLOBAL ACCESS GRANTED.
+Your Control Tower is now live on the public internet!

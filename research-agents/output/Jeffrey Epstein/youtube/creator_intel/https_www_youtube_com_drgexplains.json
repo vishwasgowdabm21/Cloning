@@ -1,0 +1,837 @@
+{
+  "creator": "https://www.youtube.com/@drgexplains",
+  "videos_analyzed": 27,
+  "transcript_count": 27,
+  "avg_title_length": 71.5,
+  "question_title_ratio": 0.15,
+  "number_title_ratio": 0.04,
+  "colon_title_ratio": 0.89,
+  "all_caps_title_ratio": 0.0,
+  "avg_transcript_words": 4495.0,
+  "top_title_words": [
+    [
+      "analysis",
+      27
+    ],
+    [
+      "epstein",
+      26
+    ],
+    [
+      "forensic",
+      19
+    ],
+    [
+      "expert",
+      19
+    ],
+    [
+      "files",
+      16
+    ],
+    [
+      "new",
+      12
+    ],
+    [
+      "the",
+      9
+    ],
+    [
+      "body",
+      9
+    ],
+    [
+      "language",
+      9
+    ],
+    [
+      "cover",
+      5
+    ],
+    [
+      "prison",
+      4
+    ],
+    [
+      "epstein's",
+      4
+    ],
+    [
+      "trump",
+      4
+    ],
+    [
+      "about",
+      4
+    ],
+    [
+      "and",
+      4
+    ],
+    [
+      "proof",
+      3
+    ],
+    [
+      "clinton",
+      3
+    ],
+    [
+      "girls",
+      2
+    ],
+    [
+      "found",
+      2
+    ],
+    [
+      "emails",
+      2
+    ]
+  ],
+  "top_title_phrases": [
+    [
+      "forensic expert",
+      19
+    ],
+    [
+      "expert analysis",
+      19
+    ],
+    [
+      "forensic expert analysis",
+      19
+    ],
+    [
+      "epstein files",
+      15
+    ],
+    [
+      "new epstein",
+      9
+    ],
+    [
+      "body language",
+      9
+    ],
+    [
+      "language analysis",
+      8
+    ],
+    [
+      "body language analysis",
+      8
+    ],
+    [
+      "new epstein files",
+      7
+    ],
+    [
+      "the epstein",
+      5
+    ],
+    [
+      "the epstein files",
+      5
+    ],
+    [
+      "prison cover",
+      4
+    ],
+    [
+      "cover forensic",
+      4
+    ],
+    [
+      "cover forensic expert",
+      4
+    ],
+    [
+      "epstein prison",
+      3
+    ],
+    [
+      "epstein prison cover",
+      3
+    ],
+    [
+      "prison cover forensic",
+      3
+    ],
+    [
+      "files trump",
+      2
+    ],
+    [
+      "epstein files trump",
+      2
+    ],
+    [
+      "proof epstein",
+      2
+    ]
+  ],
+  "top_description_tokens": [
+    [
+      "https",
+      48
+    ],
+    [
+      "channel",
+      43
+    ],
+    [
+      "this",
+      34
+    ],
+    [
+      "join",
+      33
+    ],
+    [
+      "access",
+      29
+    ],
+    [
+      "perks",
+      22
+    ],
+    [
+      "youtube",
+      18
+    ],
+    [
+      "ucomjr",
+      16
+    ],
+    [
+      "data",
+      14
+    ],
+    [
+      "your",
+      13
+    ],
+    [
+      "sponsor",
+      13
+    ],
+    [
+      "free",
+      12
+    ],
+    [
+      "aura",
+      11
+    ],
+    [
+      "trial",
+      11
+    ],
+    [
+      "been",
+      11
+    ],
+    [
+      "exposed",
+      11
+    ],
+    [
+      "jvos",
+      8
+    ],
+    [
+      "jvoshlzbuoqyocxwg",
+      8
+    ],
+    [
+      "body",
+      8
+    ],
+    [
+      "language",
+      8
+    ]
+  ],
+  "top_tags": [],
+  "sample_hooks": [
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be doing another deep dive into the Epstein files. Before we get started with this, couple o",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be analyzing Epstein's inner circle. Before we get started with this, couple of quick things",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be doing a forensic analysis of all of the unredacted Epste files that mention President Tru",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be doing more forensic analysis of Jeffrey Epstein during his last days in prison. Before we",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be doing more forensic analysis of the Epstein files. Before we get started with this, coupl",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be analyzing more of the Epstein files. Before we get started with this, couple of quick thi",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be analyzing the behavior and body language of Hillary Clinton. Before we get started with t",
+    "Hey everybody, Dr. G here. I'm a clinical and forensic psychologist as well as a body language expert. And today we're going to be analyzing the behavior and body language of former President Bill Clinton. Before we get "
+  ],
+  "videos": [
+    {
+      "type": "youtube_transcript",
+      "video_id": "UOU9zNouZEY",
+      "title": "New Epstein Prison Cover Up Bombshell: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=UOU9zNouZEY",
+      "description": "Get your Plaud AI note taker — this is one of those tools I didn’t realize I needed until I started using it. The Plaud Note Pro keeps track of everything for me so I can stay focused on...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "8 days ago",
+      "views": "120,923 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 23942,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Prison Cover Up Bombshell Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing another\ndeep dive into the Epstein files. Before\nwe get started with this, couple of\nquick things. One, I wanted to make sure\nyou know this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, I do\nwant to remind you to ",
+      "transcript_word_count": 4401,
+      "_timestamp": "2026-04-08T17:06:50.073550",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "_2gdPH81trw",
+      "title": "Epstein's Inner Circle EXPOSED: Forensic Expert Analysis of the Evidence",
+      "url": "https://youtube.com/watch?v=_2gdPH81trw",
+      "description": "Go to my sponsor https://venice.ai/drg to enjoy private, uncensored Al. Using my link will get you 20% off a pro plan.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCO...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "11 days ago",
+      "views": "136,096 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 21884,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Epstein's Inner Circle EXPOSED Forensic Expert Analysis of the Evidence.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing\nEpstein's inner circle. Before we get\nstarted with this, couple of quick\nthings. One, I wanted to make sure you\nknow this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, I do\nwant to remind you to like and subsc",
+      "transcript_word_count": 3999,
+      "_timestamp": "2026-04-08T17:06:54.278417",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "TEZl2UbYaEg",
+      "title": "The Epstein Files Trump Unredacted: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=TEZl2UbYaEg",
+      "description": "Go to https://ground.news/drg for a better way to stay informed. Subscribe for 40% off unlimited access to world-wide coverage through my link.\n\nJoin this channel to get access to perks:\nhttps://ww...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "2 weeks ago",
+      "views": "189,520 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 26084,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Epstein Files Trump Unredacted Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing a forensic\nanalysis of all of the unredacted Epste\nfiles that mention President Trump.\nBefore we get started with this, couple\nof quick things. One, I wanted to make\nsure you know this is not a\npsychological evaluation of any kind.\nThese are just my opinions. In ",
+      "transcript_word_count": 4678,
+      "_timestamp": "2026-04-08T17:06:58.479351",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "gMkLcomdTD4",
+      "title": "New Wild Proof of Epstein Prison Cover Up: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=gMkLcomdTD4",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "3 weeks ago",
+      "views": "336,860 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 27949,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Wild Proof of Epstein Prison Cover Up Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing more\nforensic analysis of Jeffrey Epstein\nduring his last days in prison. Before\nwe get started with this, couple of\nquick things. One, I wanted to make sure\nyou know this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to t",
+      "transcript_word_count": 5218,
+      "_timestamp": "2026-04-08T17:07:02.631634",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "apbWNRuBl6c",
+      "title": "New Epstein Files: Ambulances, Wexner, & Missing Girls Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=apbWNRuBl6c",
+      "description": "Grab your free seat to the 2-Day AI Mastermind at\nhttps://link.outskill.com/drg \n\n100% Discount limited to the first 1000 people, Dive deep into AI and Learn Automations, Build AI Agents, Make...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "3 weeks ago",
+      "views": "228,115 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 18686,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Files Ambulances, Wexner, & Missing Girls Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing more\nforensic analysis of the Epstein files.\nBefore we get started with this, couple\nof quick things. One, I wanted to make\nsure you know this is not a\npsychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to remind you ",
+      "transcript_word_count": 3420,
+      "_timestamp": "2026-04-08T17:07:06.606379",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "IOuCHAv0XZo",
+      "title": "The Strange List Found in Epstein's Final Emails: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=IOuCHAv0XZo",
+      "description": "Go to https://ground.news/drg for a better way to stay informed. Subscribe for 40% off unlimited access to world-wide coverage through my link.\n\nJoin this channel to get access to perks:\nhttps://ww...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "4 weeks ago",
+      "views": "234,159 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 18882,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Strange List Found in Epstein's Final Emails Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing more\nof the Epstein files. Before we get\nstarted with this, couple of quick\nthings. One, I wanted to make sure you\nknow this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, I do\nwant to remind you to like and su",
+      "transcript_word_count": 3432,
+      "_timestamp": "2026-04-08T17:07:10.645161",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "knzAzSpHfBE",
+      "title": "Hillary Clinton's Furious Epstein Deposition: Body Language Analysis",
+      "url": "https://youtube.com/watch?v=knzAzSpHfBE",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "235,242 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 20498,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Hillary Clinton's Furious Epstein Deposition Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of Hillary\nClinton. Before we get started with\nthis, couple of quick things. One, I\nwanted to make sure you know this is not\na psychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to r",
+      "transcript_word_count": 3761,
+      "_timestamp": "2026-04-08T17:07:14.352045",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "W3zUal04GD8",
+      "title": "Did Bill Clinton LIE ABOUT EPSTEIN Under Oath? Body Language Analysis",
+      "url": "https://youtube.com/watch?v=W3zUal04GD8",
+      "description": "Go to my sponsor https://venice.ai/drg to enjoy private, uncensored Al. Using my link will get you 20% off a pro plan.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCO...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "550,745 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 23426,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Did Bill Clinton LIE ABOUT EPSTEIN Under Oath Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of former\nPresident Bill Clinton. Before we get\nstarted with this, couple of quick\nthings. One, I wanted to make sure you\nknow this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, ",
+      "transcript_word_count": 4347,
+      "_timestamp": "2026-04-08T17:07:18.320975",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "4YtMXcz5Eec",
+      "title": "Did Hillary Clinton Know Jeffrey Epstein? Body Language Analysis",
+      "url": "https://youtube.com/watch?v=4YtMXcz5Eec",
+      "description": "Stop leaving yourself vulnerable to data breaches. Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "273,638 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 19245,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Did Hillary Clinton Know Jeffrey Epstein Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of Hillary\nClinton. Before we get started with\nthis, couple of quick things. One, I\nwanted to make sure you know this is not\na psychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to r",
+      "transcript_word_count": 3487,
+      "_timestamp": "2026-04-08T17:07:22.231271",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "woKdDTqPg-k",
+      "title": "New Epstein Files Buried Bodies, Royals, and Epstein's Submarine: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=woKdDTqPg-k",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "386,459 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 26426,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Files Buried Bodies, Royals, and Epstein's Submarine Forensic Expert.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing another\ndeep dive into the Epstein files. Before\nwe get started with this, couple of\nquick things. One, I wanted to make sure\nyou know this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, I do\nwant to remind you to ",
+      "transcript_word_count": 4818,
+      "_timestamp": "2026-04-08T17:07:26.073349",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "nRiQQscAfvk",
+      "title": "Shocking New Proof of Epstein Prison Cover Up: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=nRiQQscAfvk",
+      "description": "Go to https://ground.news/drg for a better way to stay informed. Subscribe for 40% off unlimited access to world-wide coverage through my link.\n\nJoin this channel to get access to perks:\nhttps://ww...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "432,558 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 24436,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Shocking New Proof of Epstein Prison Cover Up Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing new\ninformation on Jeffrey Epstein's Last\nNight in Prison. Before we get started\nwith this, couple of quick things. One,\nI wanted to make sure you know this is\nnot a psychological evaluation of any\nkind. These are just my opinions. In\naddition to that, I do w",
+      "transcript_word_count": 4607,
+      "_timestamp": "2026-04-08T17:07:29.996398",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "_V1_zg9l-_I",
+      "title": "The Epstein Files Just Keep Getting Crazier: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=_V1_zg9l-_I",
+      "description": "Stop leaving yourself vulnerable to data breaches. Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "753,163 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 27217,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Epstein Files Just Keep Getting Crazier Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing more\ncraziness from the Epstein files. Before\nwe get started with this, couple of\nquick things. One, I wanted to make sure\nyou know this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, I do\nwant to remind you to",
+      "transcript_word_count": 5016,
+      "_timestamp": "2026-04-08T17:07:33.928982",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "wrsf5y6YsL0",
+      "title": "New Epstein Files Expose Prison Cover Up: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=wrsf5y6YsL0",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "860,770 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 26959,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Files Expose Prison Cover Up Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing\nJeffrey Epstein's final hours in prison\nas well as evidence of a cover up.\nBefore we get started with this, couple\nof quick things. One, I wanted to make\nsure you know this is not a\npsychological evaluation of any kind.\nThese are just my opinions. In addition",
+      "transcript_word_count": 5013,
+      "_timestamp": "2026-04-08T17:07:37.430221",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "w75a4A_BnpI",
+      "title": "New Epstein Files: Agent Epstein, Sulfuric Acid, and Redactions Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=w75a4A_BnpI",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "745,074 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 18418,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Files Agent Epstein, Sulfuric Acid, and Redactions Forensic Expert A.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing more\nforensic analysis of the Epstein files.\nBefore we get started, a couple of quick\nthings. One, I wanted to make sure you\nknow this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, I do\nwant to remind you to like ",
+      "transcript_word_count": 3313,
+      "_timestamp": "2026-04-08T17:07:41.112276",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "tIFKfHiyVz4",
+      "title": "Pam Bondi's Explosive Epstein Files Hearing: Body Language Analysis",
+      "url": "https://youtube.com/watch?v=tIFKfHiyVz4",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "720,023 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 22682,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Pam Bondi's Explosive Epstein Files Hearing Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of US\nAttorney General Pam Bondi. Before we\nget started with this, couple of quick\nthings. One, I wanted to make sure you\nknow this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In addition to that, ",
+      "transcript_word_count": 4151,
+      "_timestamp": "2026-04-08T17:07:44.804308",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "PAtefHFEQQs",
+      "title": "Jeffrey Epstein Grilled About Being a Predator: Body Language Analysis",
+      "url": "https://youtube.com/watch?v=PAtefHFEQQs",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "761,455 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 20189,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Jeffrey Epstein Grilled About Being a Predator Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of Jeffrey\nEpstein during a 2010 deposition. Before\nwe get started with this, couple of\nquick things. One, I wanted to make sure\nyou know this is not a psychological\nevaluation of any kind. These are just\nmy opinions. In additio",
+      "transcript_word_count": 3756,
+      "_timestamp": "2026-04-08T17:07:48.546518",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "qSKeLdtBY-4",
+      "title": "Is Epstein Alive? New Epstein Escape Plan Files Found! Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=qSKeLdtBY-4",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "1 month ago",
+      "views": "1,151,917 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 24782,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Is Epstein Alive New Epstein Escape Plan Files Found! Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing\nwhether or not Jeffrey Epstein could\nstill be alive. Before we get started\nwith this, couple of quick things. One,\nI wanted to make sure you know this is\nnot a psychological evaluation of any\nkind. These are just my opinions. In\naddition to that, I do want to",
+      "transcript_word_count": 4788,
+      "_timestamp": "2026-04-08T17:07:53.712989",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "_LW6b-UbMuE",
+      "title": "The Epstein Files Just Got Weirder: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=_LW6b-UbMuE",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "2 months ago",
+      "views": "1,270,250 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 25954,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Epstein Files Just Got Weirder Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing more\nforensic analysis of the Epstein files.\nBefore we get started with this, couple\nof quick things. I want to wanted to\nmake sure you know this is not a\npsychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to remind y",
+      "transcript_word_count": 4820,
+      "_timestamp": "2026-04-08T17:07:57.234083",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "P-YtIE3dKO4",
+      "title": "The Most Shocking New Epstein Files: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=P-YtIE3dKO4",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "2 months ago",
+      "views": "925,400 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 29546,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Most Shocking New Epstein Files Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\ncraziest and most shocking Epstein files\nI found so far. Before we get started\nwith this, couple of quick things. One,\nI wanted to make sure you know this is\nnot a psychological evaluation of any\nkind. These are just my opinions. In\naddition to that, I do",
+      "transcript_word_count": 5438,
+      "_timestamp": "2026-04-08T17:08:00.567781",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "v-2WCc3-YwQ",
+      "title": "New Epstein Files: Last Known Interview Body Language Analysis",
+      "url": "https://youtube.com/watch?v=v-2WCc3-YwQ",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "2 months ago",
+      "views": "1,049,837 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 20370,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Files Last Known Interview Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of Jeffrey\nEpstein. Before we get started with\nthis, couple of quick things. One, I\nwanted to make sure you know this is not\na psychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to r",
+      "transcript_word_count": 3877,
+      "_timestamp": "2026-04-08T17:08:04.038426",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "nqJshXqslEM",
+      "title": "The Epstein Files New Proof of a Cover Up: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=nqJshXqslEM",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "3 months ago",
+      "views": "685,136 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 32823,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Epstein Files New Proof of a Cover Up Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert, but\ntoday we're not going to be analyzing\nbody language. Today we're going to be\ndoing a forensic analysis of Jeffrey\nEpstein's death and showing proof of a\ncover-up. Before we get started with\nthis, a couple of quick things. One, I\nwanted to make sure you know this is not\na psychological evaluat",
+      "transcript_word_count": 6002,
+      "_timestamp": "2026-04-08T17:08:07.640456",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "AYQNRzlCDxs",
+      "title": "The Worst and Weirdest Epstein Files: Forensic Expert Analysis & Body Language",
+      "url": "https://youtube.com/watch?v=AYQNRzlCDxs",
+      "description": "Go to https://ground.news/drg for a better way to stay informed. Subscribe for 40% off unlimited access to world-wide coverage through my link.\n\nJoin this channel to get access to perks:\nhttps://ww...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "3 months ago",
+      "views": "1,937,099 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 36261,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Worst and Weirdest Epstein Files Forensic Expert Analysis & Body Language.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be doing a forensic\nanalysis of the worst of the Epstein\nfiles. Before we get started, a couple\nof quick things. One, I wanted to make\nsure you know this is not a\npsychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to remind yo",
+      "transcript_word_count": 6597,
+      "_timestamp": "2026-04-08T17:08:11.150951",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "tr8QDIPsvqs",
+      "title": "New Epstein Files Disturbing Island Photos: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=tr8QDIPsvqs",
+      "description": "Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOs...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "4 months ago",
+      "views": "345,509 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 21218,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/New Epstein Files Disturbing Island Photos Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert, but\ntoday we're not going to be analyzing\nbody language. Today we're going to be\ndoing a forensic analysis of Epstein\nIsland. Before we get started with this,\ncouple of quick things. One, I wanted to\nmake sure you know this is not a formal\npsychological evaluation of any kind.\nThese are just my o",
+      "transcript_word_count": 3882,
+      "_timestamp": "2026-04-08T17:08:15.301981",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "6Zy_yp0pLMA",
+      "title": "20k Epstein Files Biggest Bombshells About Trump, Clinton, Andrew: Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=6Zy_yp0pLMA",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "4 months ago",
+      "views": "1,258,554 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 37715,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/20k Epstein Files Biggest Bombshells About Trump, Clinton, Andrew Forensic Exper.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. But\ntoday, we're not going to be analyzing\nbody language. Today, we're going to be\ndoing a forensic analysis of the 20,000\nplus emails and text messages from the\nEpstein files. Before we get started\nwith this, couple of quick things. One,\nI wanted to make sure you know this is\nnot a psychological",
+      "transcript_word_count": 6846,
+      "_timestamp": "2026-04-08T17:08:18.955292",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "me8P5Tfueos",
+      "title": "The Epstein Files: Trump vs Marjorie Taylor Greene Body Language Analysis",
+      "url": "https://youtube.com/watch?v=me8P5Tfueos",
+      "description": "Stop leaving yourself vulnerable to data breaches. Go to my sponsor https://aura.com/drg to get a 14-day free trial and see if any of your data has been exposed\n\nJoin this channel to get access...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "4 months ago",
+      "views": "83,568 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 19474,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/The Epstein Files Trump vs Marjorie Taylor Greene Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of both\nPresident Trump as well as Georgia\nCongresswoman Marjgery Taylor Green.\nBefore we get started with this, couple\nof quick things. One, I wanted to make\nsure you know this is not a\npsychological evaluation of any kind.\nThe",
+      "transcript_word_count": 3585,
+      "_timestamp": "2026-04-08T17:08:22.772386",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "Nm6pTlQEhfk",
+      "title": "Epstein's Trump Emails: Girls? Leverage? Blackmail? Forensic Expert Analysis",
+      "url": "https://youtube.com/watch?v=Nm6pTlQEhfk",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this episode,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "4 months ago",
+      "views": "159,660 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 18949,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Epstein's Trump Emails Girls Leverage Blackmail Forensic Expert Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. But\ntoday, we're not going to be talking\nabout body language. Today, we're going\nto be doing a forensic analysis of\nemails sent by Jeffrey Epstein talking\nabout President Trump. Before we get\nstarted with this, couple of quick\nthings. One, I wanted to make sure you\nknow this is not a psychologica",
+      "transcript_word_count": 3483,
+      "_timestamp": "2026-04-08T17:08:26.278149",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "g62irDKDkPc",
+      "title": "Prince Andrew's Lies About Epstein and Virginia Giuffre: Body Language Analysis",
+      "url": "https://youtube.com/watch?v=g62irDKDkPc",
+      "description": "Join this channel to get access to perks:\nhttps://www.youtube.com/channel/UCOmjR-JVOshlZbUoQYOCxWg/join\n\nDr. G's Body Language Course:\nhttps://www.drgexplains.com/offers/CEnNLKFa\n\nIn this video,...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/@drgexplains",
+      "published": "5 months ago",
+      "views": "846,984 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 24292,
+      "file": "/Users/akshaye/Documents/Claw Bot/research-agents/output/Jeffrey Epstein/youtube/Prince Andrew's Lies About Epstein and Virginia Giuffre Body Language Analysis.txt",
+      "method": "yt-dlp",
+      "preview": "Hey everybody, Dr. G here. I'm a\nclinical and forensic psychologist as\nwell as a body language expert. And\ntoday we're going to be analyzing the\nbehavior and body language of Prince\nAndrew. Before we get started, a couple\nof quick things. One, I wanted to make\nsure you know this is not a\npsychological evaluation of any kind.\nThese are just my opinions. In addition\nto that, I do want to remind you ",
+      "transcript_word_count": 4629,
+      "_timestamp": "2026-04-08T17:08:29.537734",
+      "_agent": "youtube"
+    }
+  ]
+}

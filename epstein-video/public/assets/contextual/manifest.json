@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "fbi_headquarters",
+    "query": "FBI headquarters building",
+    "kind": "institution",
+    "role": "background",
+    "match": [
+      "FBI",
+      "Federal Bureau of Investigation"
+    ],
+    "max_uses": 1,
+    "notes": "Real image of FBI headquarters",
+    "avoid": [],
+    "provider": "wikimedia",
+    "title": "File:FBI Headquarters Selection Press Conference (53325176599).jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/FBI_Headquarters_Selection_Press_Conference_%2853325176599%29.jpg",
+    "landing_url": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_Selection_Press_Conference_(53325176599).jpg",
+    "license": "wikimedia-commons",
+    "attribution": "File:FBI Headquarters Selection Press Conference (53325176599).jpg",
+    "file_name": "fbi_headquarters.jpg",
+    "pre_score": 62.14,
+    "final_score": 102.14,
+    "quality": {
+      "status": "ok",
+      "role": "background",
+      "metrics": {
+        "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_t9n_7th3/fbi_headquarters_2.jpg",
+        "width": 6048,
+        "height": 4024,
+        "aspect_ratio": 1.503,
+        "file_size_bytes": 26177884,
+        "mean_luma": 84.37,
+        "gray_variance": 3975.28,
+        "edge_mean": 9.76,
+        "edge_variance": 339.32
+      },
+      "failures": [],
+      "warnings": []
+    },
+    "vision_review": {
+      "notes": "vision review failed: Error code: 400 - {'error': {'message': 'Please make sure your payload is below 26214400 bytes in size. If larger assets are required please refer to our Assets API.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_image_format'}}"
+    },
+    "selection_reason": {
+      "pre_score": 62.14,
+      "duplicate_penalty": 0.0,
+      "quality_status": "ok",
+      "vision_score_adjustment": 0.0
+    }
+  },
+  {
+    "slug": "jeffrey_epstein",
+    "query": "Jeffrey Epstein",
+    "kind": "person",
+    "role": "portrait",
+    "match": [
+      "epstein"
+    ],
+    "max_uses": 1,
+    "notes": "",
+    "avoid": [],
+    "provider": "wikimedia",
+    "title": "File:Mugshot of Jeffrey Epstein, front view, July 8 2019.png",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mugshot_of_Jeffrey_Epstein%2C_front_view%2C_July_8_2019.png/960px-Mugshot_of_Jeffrey_Epstein%2C_front_view%2C_July_8_2019.png",
+    "landing_url": "https://commons.wikimedia.org/wiki/File:Mugshot_of_Jeffrey_Epstein,_front_view,_July_8_2019.png",
+    "license": "wikimedia-commons",
+    "attribution": "File:Mugshot of Jeffrey Epstein, front view, July 8 2019.png",
+    "file_name": "jeffrey_epstein.png",
+    "pre_score": 60.36,
+    "final_score": 100.36,
+    "quality": {
+      "status": "ok",
+      "role": "portrait",
+      "metrics": {
+        "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_tfdbj77n/jeffrey_epstein_1.png",
+        "width": 960,
+        "height": 1242,
+        "aspect_ratio": 0.7729,
+        "file_size_bytes": 122852,
+        "mean_luma": 245.32,
+        "gray_variance": 1284.27,
+        "edge_mean": 7.93,
+        "edge_variance": 1480.59
+      },
+      "failures": [],
+      "warnings": []
+    },
+    "vision_review": {
+      "notes": "**Image Selection Response**\n\n* **usable**: true\n* **subject**: Jeffrey Epstein\n* **match_strength**: strong\n* **documentary_fit**: 100\n* **text_heavy**: low\n* **poster_scan_risk**: low\n* **low_trust_risk**: low\n* **generic_stock_risk**: low\n* **notes**: This is a mugshot of Jeffrey Epstein, taken on July 8, 2019. It is a direct and credible image of the individual, making it highly relevant for t",
+      "score_adjustment": 0.0
+    },
+    "selection_reason": {
+      "pre_score": 60.36,
+      "duplicate_penalty": 0.0,
+      "quality_status": "ok",
+      "vision_score_adjustment": 0.0
+    }
+  },
+  {
+    "slug": "learned_helplessness",
+    "query": "learned helplessness experiment",
+    "kind": "concept",
+    "role": "document",
+    "match": [
+      "learned helplessness",
+      "inescapable trauma",
+      "escape fails",
+      "dogs",
+      "cage",
+      "shocks"
+    ],
+    "max_uses": 2,
+    "notes": "",
+    "avoid": [],
+    "provider": "openverse",
+    "title": "Shuttle Box Dog Orange",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Shuttle_Box_Dog_Orange.png",
+    "landing_url": "https://commons.wikimedia.org/w/index.php?curid=77570421",
+    "license": "by",
+    "attribution": "\"Shuttle Box Dog Orange\" by Rose M. Spielman, PhD is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+    "file_name": "learned_helplessness.png",
+    "pre_score": 49.09,
+    "final_score": 89.09,
+    "quality": {
+      "status": "ok",
+      "role": "document",
+      "metrics": {
+        "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_m5akjlz9/learned_helplessness_3.png",
+        "width": 1084,
+        "height": 730,
+        "aspect_ratio": 1.4849,
+        "file_size_bytes": 576312,
+        "mean_luma": 203.68,
+        "gray_variance": 3303.68,
+        "edge_mean": 11.33,
+        "edge_variance": 1624.98
+      },
+      "failures": [],
+      "warnings": []
+    },
+    "vision_review": {
+      "notes": "**Image Analysis**\n\n* **usable**: true\n* **subject**: The image depicts a dog in a shuttle box, which is a device used to study learned helplessness. The dog is shown attempting to escape from the box by jumping over a barrier, but it is unclear whether the dog is successful or not.\n* **match_strength**: strong\n* **documentary_fit**: 90\n* **text_heavy**: low\n* **poster_scan_risk**: low\n* **low_tru",
+      "score_adjustment": 0.0
+    },
+    "selection_reason": {
+      "pre_score": 49.09,
+      "duplicate_penalty": 0.0,
+      "quality_status": "ok",
+      "vision_score_adjustment": 0.0
+    }
+  },
+  {
+    "slug": "little_saint_james",
+    "query": "Little Saint James U.S. Virgin Islands",
+    "kind": "place",
+    "role": "background",
+    "match": [
+      "island",
+      "caribbean",
+      "open water",
+      "shore",
+      "swim"
+    ],
+    "max_uses": 3,
+    "notes": "",
+    "avoid": [],
+    "provider": "wikimedia",
+    "title": "File:USVI Map of area LSJ - Aerial view of the St James Islands with Great St James and Little St James clearly marked captured from a drone shot.jpg",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/USVI_Map_of_area_LSJ_-_Aerial_view_of_the_St_James_Islands_with_Great_St_James_and_Little_St_James_clearly_marked_captured_from_a_drone_shot.jpg/1920px-USVI_Map_of_area_LSJ_-_Aerial_view_of_the_St_James_Islands_with_Great_St_James_and_Little_St_James_clearly_marked_captured_from_a_drone_shot.jpg",
+    "landing_url": "https://commons.wikimedia.org/wiki/File:USVI_Map_of_area_LSJ_-_Aerial_view_of_the_St_James_Islands_with_Great_St_James_and_Little_St_James_clearly_marked_captured_from_a_drone_shot.jpg",
+    "license": "wikimedia-commons",
+    "attribution": "File:USVI Map of area LSJ - Aerial view of the St James Islands with Great St James and Little St James clearly marked captured from a drone shot.jpg",
+    "file_name": "little_saint_james.jpg",
+    "pre_score": 59.14,
+    "final_score": 99.14,
+    "quality": {
+      "status": "ok",
+      "role": "background",
+      "metrics": {
+        "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_gwtl9pz4/little_saint_james_5.jpg",
+        "width": 1920,
+        "height": 1345,
+        "aspect_ratio": 1.4275,
+        "file_size_bytes": 412663,
+        "mean_luma": 41.11,
+        "gray_variance": 916.99,
+        "edge_mean": 10.81,
+        "edge_variance": 1099.04
+      },
+      "failures": [],
+      "warnings": []
+    },
+    "vision_review": {},
+    "selection_reason": {
+      "pre_score": 59.14,
+      "duplicate_penalty": 0.0,
+      "quality_status": "ok",
+      "vision_score_adjustment": 0.0
+    }
+  }
+]

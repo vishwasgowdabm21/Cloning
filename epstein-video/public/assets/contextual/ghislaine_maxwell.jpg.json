@@ -1,0 +1,52 @@
+{
+  "slug": "ghislaine_maxwell",
+  "query": "Ghislaine Maxwell",
+  "kind": "person",
+  "role": "portrait",
+  "match": [
+    "maxwell",
+    "ghislaine"
+  ],
+  "max_uses": 1,
+  "notes": "",
+  "avoid": [],
+  "provider": "wikimedia",
+  "title": "File:Ghislaine Maxwell (cropped).jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ghislaine_Maxwell_%28cropped%29.jpg/500px-Ghislaine_Maxwell_%28cropped%29.jpg",
+  "landing_url": "https://commons.wikimedia.org/wiki/File:Ghislaine_Maxwell_(cropped).jpg",
+  "license": "wikimedia-commons",
+  "attribution": "File:Ghislaine Maxwell (cropped).jpg",
+  "file_name": "ghislaine_maxwell.jpg",
+  "pre_score": 62.12,
+  "final_score": -57.88,
+  "quality": {
+    "status": "failed",
+    "role": "portrait",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_ywjd2xgs/ghislaine_maxwell_1.jpg",
+      "width": 500,
+      "height": 683,
+      "aspect_ratio": 0.7321,
+      "file_size_bytes": 54928,
+      "mean_luma": 77.82,
+      "gray_variance": 3239.72,
+      "edge_mean": 10.53,
+      "edge_variance": 760.62
+    },
+    "failures": [
+      "width 500px is below 720px",
+      "height 683px is below 720px",
+      "short edge 500px is below 650px"
+    ],
+    "warnings": [
+      "file size 54928 bytes is below 70000"
+    ]
+  },
+  "vision_review": {},
+  "selection_reason": {
+    "pre_score": 62.12,
+    "duplicate_penalty": 0.0,
+    "quality_status": "failed",
+    "vision_score_adjustment": 0.0
+  }
+}

@@ -1,0 +1,81 @@
+/Users/akshaye/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Project 'cogent-genre-488914-u2' lacks an 'environment' tag. Please create or add a tag with key 'environment' and a value like 'Production', 'Development', 'Test', or 'Staging'. Add an 'environment' tag using `gcloud resource-manager tags bindings create`. See https://cloud.google.com/resource-manager/docs/creating-managing-projects#designate_project_environments_with_tags for details.
+Updated property [core/project].
+🚀 Building ClawBot Image in Google Cloud Build...
+ERROR: (gcloud.builds.submit) unrecognized arguments:
+  --dockerfile (did you mean '--ignore-file'?)
+  .
+  To search the help text of gcloud commands, run:
+  gcloud help -- SEARCH_TERMS
+🌐 Deploying to Serverless Cloud Run...
+The following APIs are not enabled on project [cogent-genre-488914-u2]:
+        run.googleapis.com
+
+Do you want enable these APIs to continue (this will take a few minutes)? (Y/n)?  
+Enabling APIs on project [cogent-genre-488914-u2]...
+Operation "operations/acf.p2-1020828055223-c34f6f4f-f0c3-40f6-b414-dce0cbeccddf" finished successfully.
+Deploying container to Cloud Run service [[1mclawbot-brain[m] in project [[1mcogent-genre-488914-u2[m] region [[1mus-central1[m]
+Deploying new service...
+Setting IAM Policy........................................................................warning
+Creating Revision....................failed
+Deployment failed
+  Setting IAM policy failed, try "gcloud beta run services add-iam-policy-binding --region=us-central1 --member=allUsers --role=roles/run.invoker clawbot-brain"
+ERROR: (gcloud.run.deploy) Image 'gcr.io/cogent-genre-488914-u2/clawbot-brain' not found.
+✅ Deployment complete! Your ClawBot Brain is now running 24/7 on Google Cloud.
+Traceback (most recent call last):
+  File "/Users/akshaye/Documents/Claw Bot/research-agents/run_deep_reddit.py", line 494, in <module>
+    asyncio.run(main())
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 642, in run_until_complete
+    return future.result()
+  File "/Users/akshaye/Documents/Claw Bot/research-agents/run_deep_reddit.py", line 120, in main
+    browser = await p.chromium.launch(headless=True)
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/async_api/_generated.py", line 14547, in launch
+    await self._impl_obj.launch(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_browser_type.py", line 97, in launch
+    await self._channel.send(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: EPERM: operation not permitted, mkdtemp '/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/playwright-artifacts-eIKsHK'
+Traceback (most recent call last):
+  File "/Users/akshaye/Documents/Claw Bot/research-agents/run_deep_reddit.py", line 494, in <module>
+    asyncio.run(main())
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 642, in run_until_complete
+    return future.result()
+  File "/Users/akshaye/Documents/Claw Bot/research-agents/run_deep_reddit.py", line 120, in main
+    browser = await p.chromium.launch(headless=True)
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/async_api/_generated.py", line 14547, in launch
+    await self._impl_obj.launch(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_browser_type.py", line 97, in launch
+    await self._channel.send(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: EPERM: operation not permitted, mkdtemp '/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/playwright-artifacts-g82ZXE'
+Traceback (most recent call last):
+  File "/Users/akshaye/Documents/Claw Bot/research-agents/run_deep_reddit.py", line 494, in <module>
+    asyncio.run(main())
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 642, in run_until_complete
+    return future.result()
+  File "/Users/akshaye/Documents/Claw Bot/research-agents/run_deep_reddit.py", line 120, in main
+    browser = await p.chromium.launch(headless=True)
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/async_api/_generated.py", line 14547, in launch
+    await self._impl_obj.launch(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_browser_type.py", line 97, in launch
+    await self._channel.send(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+  File "/Users/akshaye/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: EPERM: operation not permitted, mkdtemp '/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/playwright-artifacts-FGW6V8'
+🚀 Executing GCP Brain Sync...
+🚀 Executing Deep Research Scrape...

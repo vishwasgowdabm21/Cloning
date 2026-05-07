@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 34791 | 2026-03-03 18:54:48,391 | INFO | az_command_data_logger | command args: account show
+CMD-LOG-LINE-BEGIN 34791 | 2026-03-03 18:54:48,398 | INFO | az_command_data_logger | exit code: 0

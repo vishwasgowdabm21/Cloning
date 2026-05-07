@@ -1,0 +1,62 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: Name Map beta
+        - generic [ref=e8]:
+          - heading "startup naming for people who hate startup naming" [level=1] [ref=e9]
+          - paragraph [ref=e10]: Type what you're building. I'll read between the lines, throw out the embarrassing stuff, and only show names whose .com is available right now.
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - text: what are you building?
+          - textbox "what are you building?" [ref=e13]:
+            - /placeholder: "Something like: we help burnt-out founders stop living in six tabs and three half-finished docs."
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - text: who is this for when they're stressed?
+            - textbox "who is this for when they're stressed?" [ref=e16]:
+              - /placeholder: "Optional, but useful. Example: warehouse managers trying not to lose inventory and their minds."
+          - generic [ref=e17]:
+            - text: what should make you cringe?
+            - textbox "what should make you cringe?" [ref=e18]:
+              - /placeholder: "Words, vibes, suffixes. Example: no x at the end, no flow, no fake AI slop."
+        - generic [ref=e19]:
+          - generic [ref=e20]: pick a flavor
+          - generic [ref=e21]:
+            - button "sharp clean, snappy, founder-brain" [ref=e22]:
+              - generic [ref=e23]: sharp
+              - generic [ref=e24]: clean, snappy, founder-brain
+            - button "weird quirky but still buyable" [ref=e25]:
+              - generic [ref=e26]: weird
+              - generic [ref=e27]: quirky but still buyable
+            - button "trusted grown-up and expensive" [ref=e28]:
+              - generic [ref=e29]: trusted
+              - generic [ref=e30]: grown-up and expensive
+            - button "premium soft-spoken, polished, calm" [ref=e31]:
+              - generic [ref=e32]: premium
+              - generic [ref=e33]: soft-spoken, polished, calm
+            - button "online fast, clever, slightly chaotic" [ref=e34]:
+              - generic [ref=e35]: online
+              - generic [ref=e36]: fast, clever, slightly chaotic
+            - button "surprise me read the room and pick a lane" [ref=e37]:
+              - generic [ref=e38]: surprise me
+              - generic [ref=e39]: read the room and pick a lane
+        - generic [ref=e40]:
+          - button "find me a name" [ref=e41]
+          - button "use an example" [ref=e42]
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "quick starts" [level=2] [ref=e46]
+          - text: steal one
+        - generic [ref=e47]:
+          - button "ops tool We help warehouse teams stop managing inventory through panic and spreadsheets." [ref=e48]:
+            - generic [ref=e49]: ops tool
+            - generic [ref=e50]: We help warehouse teams stop managing inventory through panic and spreadsheets.
+          - button "consumer app We made a little app that helps anxious people leave the house and do real-world errands." [ref=e51]:
+            - generic [ref=e52]: consumer app
+            - generic [ref=e53]: We made a little app that helps anxious people leave the house and do real-world errands.
+      - generic [ref=e54]:
+        - generic [ref=e55]: tiny promise
+        - paragraph [ref=e56]: No login. No jargon exam. No “synergexly” nonsense.
+  - generic [ref=e58]: Your names will land here once we have enough signal to do something smarter than word soup.

@@ -1,0 +1,5 @@
+steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['build', '-f', 'Dockerfile.factory-worker', '-t', 'gcr.io/$PROJECT_ID/claw-factory-worker', '.']
+images: ['gcr.io/$PROJECT_ID/claw-factory-worker']
+timeout: 2400s

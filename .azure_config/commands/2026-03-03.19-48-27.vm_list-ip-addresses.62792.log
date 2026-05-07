@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 62792 | 2026-03-03 19:48:27,690 | INFO | az_command_data_logger | command args: vm list-ip-addresses -g {} -n {} --output {}
+CMD-LOG-LINE-BEGIN 62792 | 2026-03-03 19:48:31,167 | INFO | az_command_data_logger | exit code: 0

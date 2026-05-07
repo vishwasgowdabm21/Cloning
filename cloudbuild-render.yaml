@@ -1,0 +1,8 @@
+steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['build', '-f', 'Dockerfile.render', '-t', 'gcr.io/$PROJECT_ID/${_IMAGE_NAME}:${_IMAGE_TAG}', '.']
+images: ['gcr.io/$PROJECT_ID/${_IMAGE_NAME}:${_IMAGE_TAG}']
+timeout: 1800s
+substitutions:
+  _IMAGE_NAME: 'iran-renderer'
+  _IMAGE_TAG: 'latest'

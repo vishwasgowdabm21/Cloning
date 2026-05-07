@@ -1,0 +1,10 @@
+google-auth
+google-cloud-storage
+openai>=1.10
+Pillow>=10.0
+python-dotenv>=1.0
+requests>=2.31
+rich>=13.0
+scrapetube>=2.5
+youtube-transcript-api>=0.6
+yt-dlp>=2026.3.3

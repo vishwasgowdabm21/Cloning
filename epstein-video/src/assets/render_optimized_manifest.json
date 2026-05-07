@@ -1,0 +1,758 @@
+{
+  "ContextImage:little_saint_james.jpg": {
+    "focus": "assets/render/main/contextual/little_saint_james.jpg",
+    "background": "assets/render/bg/contextual/little_saint_james.jpg",
+    "width": 1920,
+    "height": 1345,
+    "sourceBytes": 412663,
+    "optimizedBytes": 372004,
+    "backgroundBytes": 27500
+  },
+  "Image:editorial/caribbean_escape_night.png": {
+    "focus": "assets/render/main/generated/caribbean_escape_night.jpg",
+    "background": "assets/render/bg/generated/caribbean_escape_night.jpg",
+    "width": 1344,
+    "height": 768,
+    "sourceBytes": 179687,
+    "optimizedBytes": 147805,
+    "backgroundBytes": 23669
+  },
+  "RedditDocument:0082eb13db.jpg": {
+    "focus": "assets/render/main/reddit/0082eb13db.jpg",
+    "background": "assets/render/bg/reddit/0082eb13db.jpg",
+    "width": 4032,
+    "height": 3024,
+    "sourceBytes": 2799831,
+    "optimizedBytes": 574761,
+    "backgroundBytes": 31526
+  },
+  "RedditDocument:0409a85ab9.jpg": {
+    "focus": "assets/render/main/reddit/0409a85ab9.jpg",
+    "background": "assets/render/bg/reddit/0409a85ab9.jpg",
+    "width": 1125,
+    "height": 985,
+    "sourceBytes": 91068,
+    "optimizedBytes": 100649,
+    "backgroundBytes": 34915
+  },
+  "RedditDocument:0a38e1b101.png": {
+    "focus": "assets/render/main/reddit/0a38e1b101.jpg",
+    "background": "assets/render/bg/reddit/0a38e1b101.jpg",
+    "width": 2048,
+    "height": 1361,
+    "sourceBytes": 2555428,
+    "optimizedBytes": 260926,
+    "backgroundBytes": 48536
+  },
+  "RedditDocument:0ad221a0a2.jpg": {
+    "focus": "assets/render/main/reddit/0ad221a0a2.jpg",
+    "background": "assets/render/bg/reddit/0ad221a0a2.jpg",
+    "width": 960,
+    "height": 660,
+    "sourceBytes": 48051,
+    "optimizedBytes": 43576,
+    "backgroundBytes": 34425
+  },
+  "ContextImage:jeffrey_epstein.png": {
+    "focus": "assets/render/main/contextual/jeffrey_epstein.jpg",
+    "background": "assets/render/bg/contextual/jeffrey_epstein.jpg",
+    "width": 960,
+    "height": 1242,
+    "sourceBytes": 122852,
+    "optimizedBytes": 68696,
+    "backgroundBytes": 17767
+  },
+  "RedditDocument:0d50172c16.jpeg": {
+    "focus": "assets/render/main/reddit/0d50172c16.jpg",
+    "background": "assets/render/bg/reddit/0d50172c16.jpg",
+    "width": 1170,
+    "height": 1510,
+    "sourceBytes": 314578,
+    "optimizedBytes": 188162,
+    "backgroundBytes": 49522
+  },
+  "RedditDocument:0d5425f795.jpg": {
+    "focus": "assets/render/main/reddit/0d5425f795.jpg",
+    "background": "assets/render/bg/reddit/0d5425f795.jpg",
+    "width": 2048,
+    "height": 1365,
+    "sourceBytes": 421358,
+    "optimizedBytes": 465529,
+    "backgroundBytes": 56575
+  },
+  "RedditDocument:0e610960cc.png": {
+    "focus": "assets/render/main/reddit/0e610960cc.jpg",
+    "background": "assets/render/bg/reddit/0e610960cc.jpg",
+    "width": 1246,
+    "height": 622,
+    "sourceBytes": 1229576,
+    "optimizedBytes": 156088,
+    "backgroundBytes": 62783
+  },
+  "RedditDocument:11ed181167.png": {
+    "focus": "assets/render/main/reddit/11ed181167.jpg",
+    "background": "assets/render/bg/reddit/11ed181167.jpg",
+    "width": 1338,
+    "height": 1783,
+    "sourceBytes": 97481,
+    "optimizedBytes": 104020,
+    "backgroundBytes": 41139
+  },
+  "ContextImage:learned_helplessness.png": {
+    "focus": "assets/render/main/contextual/learned_helplessness.jpg",
+    "background": "assets/render/bg/contextual/learned_helplessness.jpg",
+    "width": 1084,
+    "height": 730,
+    "sourceBytes": 576312,
+    "optimizedBytes": 89312,
+    "backgroundBytes": 39102
+  },
+  "RedditDocument:1569bcb863.png": {
+    "focus": "assets/render/main/reddit/1569bcb863.jpg",
+    "background": "assets/render/bg/reddit/1569bcb863.jpg",
+    "width": 1492,
+    "height": 606,
+    "sourceBytes": 120717,
+    "optimizedBytes": 90695,
+    "backgroundBytes": 23702
+  },
+  "RedditDocument:16718d7a83.jpg": {
+    "focus": "assets/render/main/reddit/16718d7a83.jpg",
+    "background": "assets/render/bg/reddit/16718d7a83.jpg",
+    "width": 1180,
+    "height": 663,
+    "sourceBytes": 113851,
+    "optimizedBytes": 103411,
+    "backgroundBytes": 39392
+  },
+  "RedditDocument:19d69e7895.jpeg": {
+    "focus": "assets/render/main/reddit/19d69e7895.jpg",
+    "background": "assets/render/bg/reddit/19d69e7895.jpg",
+    "width": 1080,
+    "height": 996,
+    "sourceBytes": 100602,
+    "optimizedBytes": 38756,
+    "backgroundBytes": 20929
+  },
+  "RedditDocument:1a7996e4b0.jpeg": {
+    "focus": "assets/render/main/reddit/1a7996e4b0.jpg",
+    "background": "assets/render/bg/reddit/1a7996e4b0.jpg",
+    "width": 1714,
+    "height": 1264,
+    "sourceBytes": 389673,
+    "optimizedBytes": 281740,
+    "backgroundBytes": 47068
+  },
+  "RedditDocument:1af80c5b6e.jpg": {
+    "focus": "assets/render/main/reddit/1af80c5b6e.jpg",
+    "background": "assets/render/bg/reddit/1af80c5b6e.jpg",
+    "width": 1043,
+    "height": 1973,
+    "sourceBytes": 483042,
+    "optimizedBytes": 257788,
+    "backgroundBytes": 35898
+  },
+  "RedditDocument:1bd501b177.jpg": {
+    "focus": "assets/render/main/reddit/1bd501b177.jpg",
+    "background": "assets/render/bg/reddit/1bd501b177.jpg",
+    "width": 927,
+    "height": 624,
+    "sourceBytes": 27624,
+    "optimizedBytes": 31750,
+    "backgroundBytes": 31335
+  },
+  "RedditDocument:1ccf9fb2bb.jpeg": {
+    "focus": "assets/render/main/reddit/1ccf9fb2bb.jpg",
+    "background": "assets/render/bg/reddit/1ccf9fb2bb.jpg",
+    "width": 2796,
+    "height": 1290,
+    "sourceBytes": 203091,
+    "optimizedBytes": 75544,
+    "backgroundBytes": 23057
+  },
+  "RedditDocument:1cf7e32291.jpg": {
+    "focus": "assets/render/main/reddit/1cf7e32291.jpg",
+    "background": "assets/render/bg/reddit/1cf7e32291.jpg",
+    "width": 1024,
+    "height": 720,
+    "sourceBytes": 118166,
+    "optimizedBytes": 124531,
+    "backgroundBytes": 45690
+  },
+  "RedditDocument:2002a6882d.jpg": {
+    "focus": "assets/render/main/reddit/2002a6882d.jpg",
+    "background": "assets/render/bg/reddit/2002a6882d.jpg",
+    "width": 1800,
+    "height": 1362,
+    "sourceBytes": 448633,
+    "optimizedBytes": 335431,
+    "backgroundBytes": 48277
+  },
+  "RedditDocument:240de7194a.png": {
+    "focus": "assets/render/main/reddit/240de7194a.jpg",
+    "background": "assets/render/bg/reddit/240de7194a.jpg",
+    "width": 1600,
+    "height": 1980,
+    "sourceBytes": 946830,
+    "optimizedBytes": 313947,
+    "backgroundBytes": 39041
+  },
+  "RedditDocument:274a534cca.jpg": {
+    "focus": "assets/render/main/reddit/274a534cca.jpg",
+    "background": "assets/render/bg/reddit/274a534cca.jpg",
+    "width": 1200,
+    "height": 870,
+    "sourceBytes": 91134,
+    "optimizedBytes": 100890,
+    "backgroundBytes": 43112
+  },
+  "RedditDocument:27726d7029.jpeg": {
+    "focus": "assets/render/main/reddit/27726d7029.jpg",
+    "background": "assets/render/bg/reddit/27726d7029.jpg",
+    "width": 1114,
+    "height": 1520,
+    "sourceBytes": 278655,
+    "optimizedBytes": 168641,
+    "backgroundBytes": 33138
+  },
+  "ContextImage:fbi_headquarters.jpg": {
+    "focus": "assets/render/main/contextual/fbi_headquarters.jpg",
+    "background": "assets/render/bg/contextual/fbi_headquarters.jpg",
+    "width": 6048,
+    "height": 4024,
+    "sourceBytes": 26177884,
+    "optimizedBytes": 362439,
+    "backgroundBytes": 56577
+  },
+  "RedditDocument:27de8a6a6b.jpeg": {
+    "focus": "assets/render/main/reddit/27de8a6a6b.jpg",
+    "background": "assets/render/bg/reddit/27de8a6a6b.jpg",
+    "width": 1215,
+    "height": 887,
+    "sourceBytes": 272214,
+    "optimizedBytes": 146142,
+    "backgroundBytes": 31298
+  },
+  "RedditDocument:27f1187da0.jpg": {
+    "focus": "assets/render/main/reddit/27f1187da0.jpg",
+    "background": "assets/render/bg/reddit/27f1187da0.jpg",
+    "width": 1080,
+    "height": 720,
+    "sourceBytes": 136260,
+    "optimizedBytes": 51597,
+    "backgroundBytes": 15016
+  },
+  "RedditDocument:28a2082d89.jpg": {
+    "focus": "assets/render/main/reddit/28a2082d89.jpg",
+    "background": "assets/render/bg/reddit/28a2082d89.jpg",
+    "width": 935,
+    "height": 886,
+    "sourceBytes": 68621,
+    "optimizedBytes": 77567,
+    "backgroundBytes": 36693
+  },
+  "RedditDocument:28acfaeec0.jpeg": {
+    "focus": "assets/render/main/reddit/28acfaeec0.jpg",
+    "background": "assets/render/bg/reddit/28acfaeec0.jpg",
+    "width": 1080,
+    "height": 1350,
+    "sourceBytes": 305683,
+    "optimizedBytes": 184838,
+    "backgroundBytes": 51170
+  },
+  "RedditDocument:2aaab0ef76.jpeg": {
+    "focus": "assets/render/main/reddit/2aaab0ef76.jpg",
+    "background": "assets/render/bg/reddit/2aaab0ef76.jpg",
+    "width": 1080,
+    "height": 1875,
+    "sourceBytes": 270486,
+    "optimizedBytes": 95226,
+    "backgroundBytes": 23244
+  },
+  "RedditDocument:31b3e65fbb.png": {
+    "focus": "assets/render/main/reddit/31b3e65fbb.jpg",
+    "background": "assets/render/bg/reddit/31b3e65fbb.jpg",
+    "width": 930,
+    "height": 594,
+    "sourceBytes": 1294650,
+    "optimizedBytes": 133499,
+    "backgroundBytes": 50357
+  },
+  "Image:editorial/fbi_hangup.png": {
+    "focus": "assets/render/main/generated/fbi_hangup.jpg",
+    "background": "assets/render/bg/generated/fbi_hangup.jpg",
+    "width": 1344,
+    "height": 768,
+    "sourceBytes": 195333,
+    "optimizedBytes": 161545,
+    "backgroundBytes": 29569
+  },
+  "RedditDocument:33b6b69f03.jpg": {
+    "focus": "assets/render/main/reddit/33b6b69f03.jpg",
+    "background": "assets/render/bg/reddit/33b6b69f03.jpg",
+    "width": 962,
+    "height": 1058,
+    "sourceBytes": 108107,
+    "optimizedBytes": 122381,
+    "backgroundBytes": 41771
+  },
+  "RedditDocument:33ea88e62a.jpg": {
+    "focus": "assets/render/main/reddit/33ea88e62a.jpg",
+    "background": "assets/render/bg/reddit/33ea88e62a.jpg",
+    "width": 928,
+    "height": 626,
+    "sourceBytes": 78371,
+    "optimizedBytes": 88632,
+    "backgroundBytes": 41233
+  },
+  "RedditDocument:33f2a8d352.jpg": {
+    "focus": "assets/render/main/reddit/33f2a8d352.jpg",
+    "background": "assets/render/bg/reddit/33f2a8d352.jpg",
+    "width": 2448,
+    "height": 3264,
+    "sourceBytes": 1019740,
+    "optimizedBytes": 521319,
+    "backgroundBytes": 48165
+  },
+  "RedditDocument:3408d3eac9.png": {
+    "focus": "assets/render/main/reddit/3408d3eac9.jpg",
+    "background": "assets/render/bg/reddit/3408d3eac9.jpg",
+    "width": 1240,
+    "height": 1840,
+    "sourceBytes": 2024175,
+    "optimizedBytes": 247990,
+    "backgroundBytes": 49467
+  },
+  "RedditDocument:34b72f1ec2.jpg": {
+    "focus": "assets/render/main/reddit/34b72f1ec2.jpg",
+    "background": "assets/render/bg/reddit/34b72f1ec2.jpg",
+    "width": 1016,
+    "height": 1424,
+    "sourceBytes": 134395,
+    "optimizedBytes": 149227,
+    "backgroundBytes": 48639
+  },
+  "RedditDocument:366df3a519.jpg": {
+    "focus": "assets/render/main/reddit/366df3a519.jpg",
+    "background": "assets/render/bg/reddit/366df3a519.jpg",
+    "width": 2468,
+    "height": 1414,
+    "sourceBytes": 188885,
+    "optimizedBytes": 179423,
+    "backgroundBytes": 42829
+  },
+  "RedditDocument:36c01dc94c.jpg": {
+    "focus": "assets/render/main/reddit/36c01dc94c.jpg",
+    "background": "assets/render/bg/reddit/36c01dc94c.jpg",
+    "width": 5667,
+    "height": 8389,
+    "sourceBytes": 9224787,
+    "optimizedBytes": 254153,
+    "backgroundBytes": 42304
+  },
+  "RedditDocument:3b245ef405.png": {
+    "focus": "assets/render/main/reddit/3b245ef405.jpg",
+    "background": "assets/render/bg/reddit/3b245ef405.jpg",
+    "width": 1080,
+    "height": 2424,
+    "sourceBytes": 353278,
+    "optimizedBytes": 191419,
+    "backgroundBytes": 38248
+  },
+  "RedditDocument:3c734d2e77.png": {
+    "focus": "assets/render/main/reddit/3c734d2e77.jpg",
+    "background": "assets/render/bg/reddit/3c734d2e77.jpg",
+    "width": 2213,
+    "height": 1846,
+    "sourceBytes": 7780243,
+    "optimizedBytes": 815538,
+    "backgroundBytes": 41549
+  },
+  "RedditDocument:3dad3bb4a4.jpg": {
+    "focus": "assets/render/main/reddit/3dad3bb4a4.jpg",
+    "background": "assets/render/bg/reddit/3dad3bb4a4.jpg",
+    "width": 1470,
+    "height": 828,
+    "sourceBytes": 84259,
+    "optimizedBytes": 96423,
+    "backgroundBytes": 51363
+  },
+  "RedditDocument:3eaa588fcf.jpeg": {
+    "focus": "assets/render/main/reddit/3eaa588fcf.jpg",
+    "background": "assets/render/bg/reddit/3eaa588fcf.jpg",
+    "width": 1290,
+    "height": 2796,
+    "sourceBytes": 535284,
+    "optimizedBytes": 210259,
+    "backgroundBytes": 41012
+  },
+  "RedditDocument:414700f69d.jpg": {
+    "focus": "assets/render/main/reddit/414700f69d.jpg",
+    "background": "assets/render/bg/reddit/414700f69d.jpg",
+    "width": 2048,
+    "height": 1522,
+    "sourceBytes": 428977,
+    "optimizedBytes": 377927,
+    "backgroundBytes": 48512
+  },
+  "RedditDocument:465c1bb1f7.jpeg": {
+    "focus": "assets/render/main/reddit/465c1bb1f7.jpg",
+    "background": "assets/render/bg/reddit/465c1bb1f7.jpg",
+    "width": 2400,
+    "height": 1365,
+    "sourceBytes": 389450,
+    "optimizedBytes": 224706,
+    "backgroundBytes": 49241
+  },
+  "RedditDocument:48c3437307.jpeg": {
+    "focus": "assets/render/main/reddit/48c3437307.jpg",
+    "background": "assets/render/bg/reddit/48c3437307.jpg",
+    "width": 1070,
+    "height": 1070,
+    "sourceBytes": 161342,
+    "optimizedBytes": 94609,
+    "backgroundBytes": 35212
+  },
+  "RedditDocument:490ba1598c.jpeg": {
+    "focus": "assets/render/main/reddit/490ba1598c.jpg",
+    "background": "assets/render/bg/reddit/490ba1598c.jpg",
+    "width": 2360,
+    "height": 1151,
+    "sourceBytes": 331024,
+    "optimizedBytes": 174743,
+    "backgroundBytes": 47172
+  },
+  "RedditDocument:499f8fba0c.jpg": {
+    "focus": "assets/render/main/reddit/499f8fba0c.jpg",
+    "background": "assets/render/bg/reddit/499f8fba0c.jpg",
+    "width": 1366,
+    "height": 2048,
+    "sourceBytes": 1067416,
+    "optimizedBytes": 405643,
+    "backgroundBytes": 35635
+  },
+  "RedditDocument:4b2353731a.png": {
+    "focus": "assets/render/main/reddit/4b2353731a.jpg",
+    "background": "assets/render/bg/reddit/4b2353731a.jpg",
+    "width": 960,
+    "height": 1440,
+    "sourceBytes": 2595923,
+    "optimizedBytes": 331051,
+    "backgroundBytes": 41198
+  },
+  "RedditDocument:4b49748cc1.jpg": {
+    "focus": "assets/render/main/reddit/4b49748cc1.jpg",
+    "background": "assets/render/bg/reddit/4b49748cc1.jpg",
+    "width": 1024,
+    "height": 690,
+    "sourceBytes": 95225,
+    "optimizedBytes": 100210,
+    "backgroundBytes": 32555
+  },
+  "RedditDocument:4da5f1ce92.jpg": {
+    "focus": "assets/render/main/reddit/4da5f1ce92.jpg",
+    "background": "assets/render/bg/reddit/4da5f1ce92.jpg",
+    "width": 1020,
+    "height": 1897,
+    "sourceBytes": 168862,
+    "optimizedBytes": 177073,
+    "backgroundBytes": 41456
+  },
+  "RedditDocument:54af3f5a09.png": {
+    "focus": "assets/render/main/reddit/54af3f5a09.jpg",
+    "background": "assets/render/bg/reddit/54af3f5a09.jpg",
+    "width": 1058,
+    "height": 1390,
+    "sourceBytes": 337662,
+    "optimizedBytes": 109633,
+    "backgroundBytes": 32069
+  },
+  "RedditDocument:55520d4886.jpg": {
+    "focus": "assets/render/main/reddit/55520d4886.jpg",
+    "background": "assets/render/bg/reddit/55520d4886.jpg",
+    "width": 950,
+    "height": 1423,
+    "sourceBytes": 242658,
+    "optimizedBytes": 176288,
+    "backgroundBytes": 48525
+  },
+  "RedditDocument:593542d983.jpg": {
+    "focus": "assets/render/main/reddit/593542d983.jpg",
+    "background": "assets/render/bg/reddit/593542d983.jpg",
+    "width": 978,
+    "height": 652,
+    "sourceBytes": 295004,
+    "optimizedBytes": 144090,
+    "backgroundBytes": 56615
+  },
+  "RedditDocument:5a2d5978cb.jpg": {
+    "focus": "assets/render/main/reddit/5a2d5978cb.jpg",
+    "background": "assets/render/bg/reddit/5a2d5978cb.jpg",
+    "width": 4096,
+    "height": 3276,
+    "sourceBytes": 3771024,
+    "optimizedBytes": 302183,
+    "backgroundBytes": 56341
+  },
+  "RedditDocument:5a455493c2.jpeg": {
+    "focus": "assets/render/main/reddit/5a455493c2.jpg",
+    "background": "assets/render/bg/reddit/5a455493c2.jpg",
+    "width": 1080,
+    "height": 2400,
+    "sourceBytes": 819607,
+    "optimizedBytes": 221695,
+    "backgroundBytes": 31996
+  },
+  "RedditDocument:5dd3bf9531.jpg": {
+    "focus": "assets/render/main/reddit/5dd3bf9531.jpg",
+    "background": "assets/render/bg/reddit/5dd3bf9531.jpg",
+    "width": 1974,
+    "height": 1964,
+    "sourceBytes": 718250,
+    "optimizedBytes": 816728,
+    "backgroundBytes": 63773
+  },
+  "RedditDocument:5f66d6d75a.jpeg": {
+    "focus": "assets/render/main/reddit/5f66d6d75a.jpg",
+    "background": "assets/render/bg/reddit/5f66d6d75a.jpg",
+    "width": 1440,
+    "height": 1092,
+    "sourceBytes": 149547,
+    "optimizedBytes": 145453,
+    "backgroundBytes": 54598
+  },
+  "RedditDocument:5fbd8f9e10.jpg": {
+    "focus": "assets/render/main/reddit/5fbd8f9e10.jpg",
+    "background": "assets/render/bg/reddit/5fbd8f9e10.jpg",
+    "width": 1500,
+    "height": 1322,
+    "sourceBytes": 448498,
+    "optimizedBytes": 273221,
+    "backgroundBytes": 53964
+  },
+  "RedditDocument:6153cc647b.png": {
+    "focus": "assets/render/main/reddit/6153cc647b.jpg",
+    "background": "assets/render/bg/reddit/6153cc647b.jpg",
+    "width": 1022,
+    "height": 820,
+    "sourceBytes": 693104,
+    "optimizedBytes": 98650,
+    "backgroundBytes": 45017
+  },
+  "RedditDocument:63a9c408e1.jpg": {
+    "focus": "assets/render/main/reddit/63a9c408e1.jpg",
+    "background": "assets/render/bg/reddit/63a9c408e1.jpg",
+    "width": 1180,
+    "height": 664,
+    "sourceBytes": 180480,
+    "optimizedBytes": 160627,
+    "backgroundBytes": 44355
+  },
+  "RedditDocument:67281d8386.jpg": {
+    "focus": "assets/render/main/reddit/67281d8386.jpg",
+    "background": "assets/render/bg/reddit/67281d8386.jpg",
+    "width": 2800,
+    "height": 2800,
+    "sourceBytes": 589204,
+    "optimizedBytes": 447743,
+    "backgroundBytes": 46929
+  },
+  "RedditDocument:6b38f06a5b.jpeg": {
+    "focus": "assets/render/main/reddit/6b38f06a5b.jpg",
+    "background": "assets/render/bg/reddit/6b38f06a5b.jpg",
+    "width": 1408,
+    "height": 768,
+    "sourceBytes": 373295,
+    "optimizedBytes": 189380,
+    "backgroundBytes": 53907
+  },
+  "RedditDocument:6eacf604e4.jpeg": {
+    "focus": "assets/render/main/reddit/6eacf604e4.jpg",
+    "background": "assets/render/bg/reddit/6eacf604e4.jpg",
+    "width": 2439,
+    "height": 1136,
+    "sourceBytes": 242411,
+    "optimizedBytes": 116083,
+    "backgroundBytes": 33102
+  },
+  "RedditDocument:7077138203.png": {
+    "focus": "assets/render/main/reddit/7077138203.jpg",
+    "background": "assets/render/bg/reddit/7077138203.jpg",
+    "width": 1261,
+    "height": 1029,
+    "sourceBytes": 524503,
+    "optimizedBytes": 164060,
+    "backgroundBytes": 36952
+  },
+  "RedditDocument:74f96d3277.jpeg": {
+    "focus": "assets/render/main/reddit/74f96d3277.jpg",
+    "background": "assets/render/bg/reddit/74f96d3277.jpg",
+    "width": 1280,
+    "height": 2772,
+    "sourceBytes": 312242,
+    "optimizedBytes": 88886,
+    "backgroundBytes": 33988
+  },
+  "RedditDocument:756549cf36.jpeg": {
+    "focus": "assets/render/main/reddit/756549cf36.jpg",
+    "background": "assets/render/bg/reddit/756549cf36.jpg",
+    "width": 1206,
+    "height": 2622,
+    "sourceBytes": 282491,
+    "optimizedBytes": 109814,
+    "backgroundBytes": 20320
+  },
+  "RedditDocument:7806c0c685.jpeg": {
+    "focus": "assets/render/main/reddit/7806c0c685.jpg",
+    "background": "assets/render/bg/reddit/7806c0c685.jpg",
+    "width": 8160,
+    "height": 3768,
+    "sourceBytes": 10935186,
+    "optimizedBytes": 274923,
+    "backgroundBytes": 44191
+  },
+  "RedditDocument:7a4d612ed8.jpg": {
+    "focus": "assets/render/main/reddit/7a4d612ed8.jpg",
+    "background": "assets/render/bg/reddit/7a4d612ed8.jpg",
+    "width": 1242,
+    "height": 1963,
+    "sourceBytes": 218373,
+    "optimizedBytes": 259143,
+    "backgroundBytes": 40371
+  },
+  "RedditDocument:7bf5ff744b.jpg": {
+    "focus": "assets/render/main/reddit/7bf5ff744b.jpg",
+    "background": "assets/render/bg/reddit/7bf5ff744b.jpg",
+    "width": 2500,
+    "height": 1667,
+    "sourceBytes": 504540,
+    "optimizedBytes": 378154,
+    "backgroundBytes": 43178
+  },
+  "RedditDocument:800b5998f6.jpg": {
+    "focus": "assets/render/main/reddit/800b5998f6.jpg",
+    "background": "assets/render/bg/reddit/800b5998f6.jpg",
+    "width": 1976,
+    "height": 846,
+    "sourceBytes": 214418,
+    "optimizedBytes": 240647,
+    "backgroundBytes": 58297
+  },
+  "RedditDocument:80c737963f.png": {
+    "focus": "assets/render/main/reddit/80c737963f.jpg",
+    "background": "assets/render/bg/reddit/80c737963f.jpg",
+    "width": 1009,
+    "height": 576,
+    "sourceBytes": 598910,
+    "optimizedBytes": 57738,
+    "backgroundBytes": 45975
+  },
+  "RedditDocument:8649c662b4.png": {
+    "focus": "assets/render/main/reddit/8649c662b4.jpg",
+    "background": "assets/render/bg/reddit/8649c662b4.jpg",
+    "width": 1155,
+    "height": 1247,
+    "sourceBytes": 514379,
+    "optimizedBytes": 120917,
+    "backgroundBytes": 32227
+  },
+  "RedditDocument:885e10f805.jpg": {
+    "focus": "assets/render/main/reddit/885e10f805.jpg",
+    "background": "assets/render/bg/reddit/885e10f805.jpg",
+    "width": 1364,
+    "height": 2640,
+    "sourceBytes": 254620,
+    "optimizedBytes": 202624,
+    "backgroundBytes": 35101
+  },
+  "RedditDocument:896ba3c0a6.jpg": {
+    "focus": "assets/render/main/reddit/896ba3c0a6.jpg",
+    "background": "assets/render/bg/reddit/896ba3c0a6.jpg",
+    "width": 1824,
+    "height": 3572,
+    "sourceBytes": 397663,
+    "optimizedBytes": 257479,
+    "backgroundBytes": 35354
+  },
+  "RedditDocument:89b23bd4eb.jpeg": {
+    "focus": "assets/render/main/reddit/89b23bd4eb.jpg",
+    "background": "assets/render/bg/reddit/89b23bd4eb.jpg",
+    "width": 3024,
+    "height": 4032,
+    "sourceBytes": 2597461,
+    "optimizedBytes": 432343,
+    "backgroundBytes": 34074
+  },
+  "RedditDocument:8feff6e6ff.jpg": {
+    "focus": "assets/render/main/reddit/8feff6e6ff.jpg",
+    "background": "assets/render/bg/reddit/8feff6e6ff.jpg",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 244303,
+    "optimizedBytes": 278280,
+    "backgroundBytes": 38514
+  },
+  "RedditDocument:94a0a3efa6.jpeg": {
+    "focus": "assets/render/main/reddit/94a0a3efa6.jpg",
+    "background": "assets/render/bg/reddit/94a0a3efa6.jpg",
+    "width": 1920,
+    "height": 1200,
+    "sourceBytes": 142860,
+    "optimizedBytes": 132554,
+    "backgroundBytes": 31472
+  },
+  "RedditDocument:978a9420b4.jpg": {
+    "focus": "assets/render/main/reddit/978a9420b4.jpg",
+    "background": "assets/render/bg/reddit/978a9420b4.jpg",
+    "width": 1125,
+    "height": 1384,
+    "sourceBytes": 153269,
+    "optimizedBytes": 168898,
+    "backgroundBytes": 33112
+  },
+  "RedditDocument:9b3bd2b37a.jpg": {
+    "focus": "assets/render/main/reddit/9b3bd2b37a.jpg",
+    "background": "assets/render/bg/reddit/9b3bd2b37a.jpg",
+    "width": 1170,
+    "height": 2102,
+    "sourceBytes": 158662,
+    "optimizedBytes": 168379,
+    "backgroundBytes": 35399
+  },
+  "RedditDocument:9fdb2c2a4b.jpg": {
+    "focus": "assets/render/main/reddit/9fdb2c2a4b.jpg",
+    "background": "assets/render/bg/reddit/9fdb2c2a4b.jpg",
+    "width": 1242,
+    "height": 1108,
+    "sourceBytes": 100630,
+    "optimizedBytes": 102951,
+    "backgroundBytes": 25210
+  },
+  "RedditDocument:a04aaa7cca.jpg": {
+    "focus": "assets/render/main/reddit/a04aaa7cca.jpg",
+    "background": "assets/render/bg/reddit/a04aaa7cca.jpg",
+    "width": 1125,
+    "height": 779,
+    "sourceBytes": 89797,
+    "optimizedBytes": 100783,
+    "backgroundBytes": 46516
+  },
+  "RedditDocument:a48343f219.jpeg": {
+    "focus": "assets/render/main/reddit/a48343f219.jpg",
+    "background": "assets/render/bg/reddit/a48343f219.jpg",
+    "width": 1284,
+    "height": 1736,
+    "sourceBytes": 205643,
+    "optimizedBytes": 119492,
+    "backgroundBytes": 28332
+  },
+  "RedditDocument:a8a8851752.jpeg": {
+    "focus": "assets/render/main/reddit/a8a8851752.jpg",
+    "background": "assets/render/bg/reddit/a8a8851752.jpg",
+    "width": 1883,
+    "height": 1453,
+    "sourceBytes": 597977,
+    "optimizedBytes": 149856,
+    "backgroundBytes": 41754
+  }
+}

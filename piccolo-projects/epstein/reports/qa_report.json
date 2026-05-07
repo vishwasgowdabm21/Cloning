@@ -1,0 +1,27 @@
+{
+  "frame_notes": [
+    {
+      "frame": "f_0001.jpg",
+      "score": 70,
+      "issues": [],
+      "note": "{\n  \"score\": 80,\n  \"issues\": [\n    \"The text is not centered, which may affect the overall balance of the frame.\",\n    \"The use of a single color for both the title and subtitle may make it difficult to distinguish between them.\"\n  ],\n  \"note\": \"The simplicity of the design and the use of a bold font make the title stand out, but the lack of contrast between the title and subtitle may make it harder to read. The emotional impact is neutral, as the image does not evoke any strong emotions. The composition is clear, but the off-center placement of the text may detract from the overall clarity.\"\n}"
+    },
+    {
+      "frame": "f_0002.jpg",
+      "score": 70,
+      "issues": [],
+      "note": "{\n  \"score\": 80,\n  \"issues\": [\n    \"The text is not centered, which may affect the overall balance of the frame.\",\n    \"The use of a single font style and size for both titles may make it difficult to distinguish between them.\",\n    \"The lack of contrast between the text and the background may make it hard to read, especially for viewers with visual impairments.\"\n  ],\n  \"note\": \"Overall, the frame is well-designed, but some adjustments could be made to improve readability and visual hierarchy. The use of a bold font for the title '200 PEOPLE' effectively draws attention, while the smaller text below provides additional context. However, the lack of contrast between the text and the background may make it challenging for some viewers to read. Additionally, the text is not centered, which may affect the overall balance of the frame. To address these issues, consider using a different font style or size for the smaller text, increasing the contrast between the text and the background, and centering the text to improve balance.\"\n}"
+    },
+    {
+      "frame": "f_0003.jpg",
+      "score": 70,
+      "issues": [],
+      "note": "{\n  \"score\": 90,\n  \"issues\": [\n    \"The text 'THE PSYCHOLOGY OF LOOKING AWAY' is slightly too small and could be more prominent to enhance readability.\",\n    \"The visual hierarchy is clear, but the title '200 PEOPLE' could be more distinct from the subtitle to improve clarity.\"\n  ],\n  \"note\": \"Overall, the frame effectively conveys the theme of the documentary with a clear and impactful design. However, minor adjustments to text size and visual hierarchy would further enhance the viewer's experience.\"\n}"
+    }
+  ],
+  "summary": {
+    "overall_score": 70,
+    "major_issues": [],
+    "quick_fixes": []
+  }
+}

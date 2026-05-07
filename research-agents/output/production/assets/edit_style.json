@@ -1,0 +1,72 @@
+{
+    "theme": "dark_cinematic",
+    "global_settings": {
+        "font_family": "Helvetica Neue, Inter, sans-serif",
+        "background_color": "#050505",
+        "text_color_primary": "#F5F5F5",
+        "text_color_accent": "#D32F2F",
+        "film_grain_opacity": 0.15,
+        "vignette_intensity": 0.6
+    },
+    "sections": [
+        {
+            "name": "Introduction",
+            "timestamp_range": [
+                "00:00",
+                "02:00"
+            ],
+            "tone": "Chilling, Atmospheric",
+            "pacing": "Slow, sustained holds",
+            "transition_in": "fade_from_black",
+            "visual_style": "High contrast minimal text, slow zooms on dark ambient backgrounds. The silence must 'feel' heavy."
+        },
+        {
+            "name": "The Milgram Experiment",
+            "timestamp_range": [
+                "02:00",
+                "05:30"
+            ],
+            "tone": "Analytical but dark",
+            "pacing": "Methodical, deliberate",
+            "transition_in": "hard_cut",
+            "visual_style": "Vintage documentary aesthetic. Muted colors, grainy. Sudden harsh cuts for numbers like '65%'."
+        },
+        {
+            "name": "Manhattan Townhouse & Moral Disengagement",
+            "timestamp_range": [
+                "05:30",
+                "11:30"
+            ],
+            "tone": "Sophisticated but deceptive",
+            "pacing": "Steadily accelerating",
+            "transition_in": "cross_dissolve",
+            "visual_style": "Warm golden hues mixed with dark shadows (Chiaroscuro). Use the Parallax component here heavily to show the facade of the elite separating from the reality."
+        },
+        {
+            "name": "Reddit Investigation",
+            "timestamp_range": [
+                "11:30",
+                "16:30"
+            ],
+            "tone": "Gritty, urgent, internet-sleuth",
+            "pacing": "Fast, rhythmic",
+            "transition_in": "glitch_cut",
+            "visual_style": "Raw screenshots, Corkboards, sharp contrasts. The text cards ('FULL TIME. NO SALARY.') should punch onto the screen."
+        },
+        {
+            "name": "Banality of Evil & Conclusion",
+            "timestamp_range": [
+                "16:30",
+                "end"
+            ],
+            "tone": "Profound, solemn, intimate",
+            "pacing": "Extremely slow, deliberate pauses",
+            "transition_in": "slow_fade",
+            "visual_style": "Black and white portraiture, sparse visuals. The empty chair should hold for an uncomfortably long time. Final text card lingers until the track ends."
+        }
+    ],
+    "audio_treatment": {
+        "music_ducking": "Subtle ducking during speech, swell the music during pauses [PAUSE 2s].",
+        "sound_design": "Low frequency drones underneath the main track, very subtle high-tension string plucks on hard text cuts (e.g., 65%)."
+    }
+}

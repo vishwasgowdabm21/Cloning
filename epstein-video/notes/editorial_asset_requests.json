@@ -1,0 +1,118 @@
+[
+  {
+    "slug": "jeffrey_epstein",
+    "query": "Jeffrey Epstein portrait",
+    "kind": "person",
+    "role": "portrait",
+    "providers": [
+      "wikimedia",
+      "loc",
+      "openverse",
+      "artic"
+    ],
+    "match": [
+      "Jeffrey Epstein",
+      "Epstein"
+    ],
+    "max_uses": 1,
+    "notes": "Key figure in the story",
+    "avoid": []
+  },
+  {
+    "slug": "martin_seligman",
+    "query": "Martin Seligman portrait",
+    "kind": "person",
+    "role": "portrait",
+    "providers": [
+      "wikimedia",
+      "loc",
+      "openverse",
+      "artic"
+    ],
+    "match": [
+      "Martin Seligman",
+      "Seligman"
+    ],
+    "max_uses": 1,
+    "notes": "Researcher mentioned in the story",
+    "avoid": []
+  },
+  {
+    "slug": "maria_farmer",
+    "query": "Maria Farmer portrait",
+    "kind": "person",
+    "role": "portrait",
+    "providers": [
+      "wikimedia",
+      "loc",
+      "openverse",
+      "artic"
+    ],
+    "match": [
+      "Maria Farmer",
+      "Farmer"
+    ],
+    "max_uses": 1,
+    "notes": "Victim who called the FBI",
+    "avoid": []
+  },
+  {
+    "slug": "fbi_headquarters",
+    "query": "FBI headquarters building",
+    "kind": "institution",
+    "role": "background",
+    "providers": [
+      "wikimedia",
+      "loc",
+      "openverse",
+      "artic"
+    ],
+    "match": [
+      "FBI",
+      "Federal Bureau of Investigation"
+    ],
+    "max_uses": 1,
+    "notes": "Institution mentioned in the story",
+    "avoid": []
+  },
+  {
+    "slug": "caribbean_island",
+    "query": "Caribbean island landscape at night",
+    "kind": "place",
+    "role": "background",
+    "providers": [
+      "wikimedia",
+      "loc",
+      "openverse",
+      "artic"
+    ],
+    "match": [
+      "Caribbean island",
+      "island"
+    ],
+    "max_uses": 1,
+    "notes": "Setting for the story",
+    "avoid": []
+  },
+  {
+    "slug": "little_saint_james",
+    "query": "Little Saint James U.S. Virgin Islands",
+    "kind": "place",
+    "role": "background",
+    "providers": [
+      "openverse",
+      "wikimedia",
+      "loc",
+      "artic"
+    ],
+    "match": [
+      "little saint james",
+      "caribbean",
+      "island",
+      "open water"
+    ],
+    "max_uses": 3,
+    "notes": "Use only when the narration is about the island, water, or isolation.",
+    "avoid": []
+  }
+]

@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-03-15T10:00:49.311093+00:00",
+  "source": "nim",
+  "story_outline": "- 000.00-017.60: She was 15 years old when she tried to swim off the island. I want you to hold that image, a 15-year-old girl in the Caribbean at night, after being subjected to horrific abuse three times that day, deciding that drowning in open water was\n- 017.60-033.26: better than staying one more hour. She made it a few hundred yards before they found her. They brought her back, and she stayed for months. The question everyone asks, the one that gets shouted in common sections in whispered\n- 033.26-048.78: at dinner parties is, why didn't she just leave? And I think we've been asking the wrong question. Not because the answer is complicated, but because the question itself is a trap. It assumes that staying was a choice.\n- 049.46-066.78: It assumes that if we were in her position, we would have done something different. It assumes that the psychology of captivity is something that happens to other people. Weaker people, more broken people, people not like us. The real question is much harder.\n- 067.00-084.88: The real question is, how did Epstein build a machine that made leaving impossible? Not physically, but psychologically. And why does that same machine keep getting built again and again by predators who have\n- 084.88-102.18: read the same playbook? The girls who stayed weren't weak. They were targeted because they were strong, because they had dreams, because they were hungry for something better. Epstein didn't pray on the broken. He prayed on the hopeful.\n- 103.60-117.68: I want to take you somewhere unexpected. A laboratory in Pennsylvania in the 1970s. A researcher named Martin Seligman is studying something he would later call learned helplessness.\n- 118.18-131.34: He's working with dogs and the experiment is brutal in its simplicity. He puts dogs in a cage divided by a low wall. On one side, the floor delivers electric shocks.\n- 132.34-147.70: The dogs can easily jump to the other side to escape, but some of them don't. These dogs have been through a different experiment first. In that earlier phase, they were strapped in harnesses and shocked repeatedly with no way to escape.\n- 148.58-165.94: No matter what they did, the pain continued. Eventually, they stopped trying. They just lay there and took it. Now, in the new cage, where escape is possible, they still don't try. They've learned that their actions don't matter.\n- 166.74-183.58: The door is open, but they don't see it. They lie down and whimper while the shocks continue. Seligman was horrified. He didn't set out to break dogs. He was trying to understand depression. But what he found was something deeper.\n- 184.42-201.88: The psychology of inescapable trauma. Once the brain learns that resistance is futile, it stops resisting. Even when circumstances change. The dogs weren't choosing to stay. Their nervous systems had been rewired by experience.\n- 202.96-218.08: Learned helplessness isn't just about animals and cages. It's about human beings in impossible situations. It's about what happens to the brain when every attempt at escape fails. When every cry for help goes unanswered.\n- 218.32-232.98: When the people who should protect you hang up the phone. In 1996, a woman named Maria Farmer called the FBI. She was 26 years old and artist working for Jeffrey Epstein as an art scout.\n- 233.56-246.76: She had just been attacked by Epstein and Galane Maxwell at a property in Ohio. She had discovered that photos of her younger sisters, ages 12 and 16, had been stolen from her lockbox.\n- 247.56-260.48: She believed Epstein was selling them to what the complaint called potential buyers. Epstein had threatened to burn her house down if she told anyone. She called the New York Police Department first.\n- 261.06-278.24: They told her to call the FBI because the crime crossed state lines. She called the FBI. She told them everything. The child's sexual abuse material, the assault, the threats, the network of powerful men.\n- 278.98-295.22: The FBI hung up on her. I need you to sit with that for a moment. Not just that they failed to investigate, though that failure allowed Epstein to operate freely for another 10 years, victimizing hundreds more girls.\n- 296.12-312.92: But that they hung up on her. Mid-sense. The agent literally ended the call while she was still speaking. Maria Farmer's complaint, handwritten on FBI paperwork, dated September 3rd, 1996,\n- 313.84-331.38: was released to the public in December 2025. Nearly 30 years later. She wept when she saw it. One of the best days of my life, she said. I want everyone to know that I am shedding tears of joy for myself.\n- 332.16-348.64: But also tears of sorrow for all the other victims that the FBI failed. The document sat in a file while Epstein built his machine, while he recruited, while he groomed, while he flew girls to his island and took their\n- 348.64-363.18: assports and told them they would never escape. If the FBI had listened in 1996, if they had investigated, if they had stopped him then, we wouldn't be having this conversation.\n- 364.22-380.26: There would be no island, no flight logs, no questions about why victim stayed. The machine would never have been built, but they didn't. And the machine was built, and girls kept arriving.\n- 381.26-397.98: And the question everyone kept asking was, why didn't they just leave? There's another research study worth knowing about. This one is about humans, not dogs, and it's about something that happens in the brain during sexual assault.\n- 398.66-413.86: Something that between 41 and 52% of women experience, it's called tonic immobility. It's not a choice. It's not freezing up because you're scared. It's an autonomic nervous system response.\n- 414.72-430.16: The same category of reflex as you're knee-jirking when a doctor hits it with a hammer. When fighter flight are no longer options, the body has a third option. Shut down. The muscles go rigid, the body becomes numb.\n- 430.72-445.74: You can't move, you can't scream. You can't fight back. From the outside, it might look like compliance. From the inside, it's paralysis. Your brain is flooding with opioids in oxytocin.\n- 446.48-459.24: Chemicals designed to numpane and create attachment, while your hippocampus and amygdala struggle to process what's happening. Memory becomes fragmented, time becomes distorted.",
+  "requests": [
+    {
+      "slug": "jeffrey_epstein",
+      "query": "Jeffrey Epstein portrait",
+      "kind": "person",
+      "role": "portrait",
+      "providers": [
+        "wikimedia",
+        "loc",
+        "openverse",
+        "artic"
+      ],
+      "match": [
+        "Jeffrey Epstein",
+        "Epstein"
+      ],
+      "max_uses": 1,
+      "notes": "Key figure in the story",
+      "avoid": []
+    },
+    {
+      "slug": "martin_seligman",
+      "query": "Martin Seligman portrait",
+      "kind": "person",
+      "role": "portrait",
+      "providers": [
+        "wikimedia",
+        "loc",
+        "openverse",
+        "artic"
+      ],
+      "match": [
+        "Martin Seligman",
+        "Seligman"
+      ],
+      "max_uses": 1,
+      "notes": "Researcher mentioned in the story",
+      "avoid": []
+    },
+    {
+      "slug": "maria_farmer",
+      "query": "Maria Farmer portrait",
+      "kind": "person",
+      "role": "portrait",
+      "providers": [
+        "wikimedia",
+        "loc",
+        "openverse",
+        "artic"
+      ],
+      "match": [
+        "Maria Farmer",
+        "Farmer"
+      ],
+      "max_uses": 1,
+      "notes": "Victim who called the FBI",
+      "avoid": []
+    },
+    {
+      "slug": "fbi_headquarters",
+      "query": "FBI headquarters building",
+      "kind": "institution",
+      "role": "background",
+      "providers": [
+        "wikimedia",
+        "loc",
+        "openverse",
+        "artic"
+      ],
+      "match": [
+        "FBI",
+        "Federal Bureau of Investigation"
+      ],
+      "max_uses": 1,
+      "notes": "Institution mentioned in the story",
+      "avoid": []
+    },
+    {
+      "slug": "caribbean_island",
+      "query": "Caribbean island landscape at night",
+      "kind": "place",
+      "role": "background",
+      "providers": [
+        "wikimedia",
+        "loc",
+        "openverse",
+        "artic"
+      ],
+      "match": [
+        "Caribbean island",
+        "island"
+      ],
+      "max_uses": 1,
+      "notes": "Setting for the story",
+      "avoid": []
+    },
+    {
+      "slug": "little_saint_james",
+      "query": "Little Saint James U.S. Virgin Islands",
+      "kind": "place",
+      "role": "background",
+      "providers": [
+        "openverse",
+        "wikimedia",
+        "loc",
+        "artic"
+      ],
+      "match": [
+        "little saint james",
+        "caribbean",
+        "island",
+        "open water"
+      ],
+      "max_uses": 3,
+      "notes": "Use only when the narration is about the island, water, or isolation.",
+      "avoid": []
+    }
+  ],
+  "profile_cards": [
+    {
+      "slug": "martin_seligman",
+      "name": "Martin Seligman",
+      "detail": "Psychologist",
+      "years": "1942-",
+      "label": "Research Context",
+      "match_phrases": [
+        "Martin Seligman",
+        "Seligman"
+      ]
+    },
+    {
+      "slug": "maria_farmer",
+      "name": "Maria Farmer",
+      "detail": "Artist and victim",
+      "years": "",
+      "label": "Victim",
+      "match_phrases": [
+        "Maria Farmer",
+        "Farmer"
+      ]
+    },
+    {
+      "slug": "jeffrey_epstein",
+      "name": "Jeffrey Epstein",
+      "detail": "Financier and convicted sex offender",
+      "years": "1953-2019",
+      "label": "Perpetrator",
+      "match_phrases": [
+        "Jeffrey Epstein",
+        "Epstein"
+      ]
+    }
+  ],
+  "quote_cards": [
+    {
+      "quote": "I stopped fighting back. I realized very early on, he was going to do what he was going to do.",
+      "source": "Shantay Davies, one of Epstein's victims",
+      "context": "Describing her experience with tonic immobility",
+      "label": "Victim Testimony",
+      "match_phrases": [
+        "Shantay Davies",
+        "tonic immobility"
+      ]
+    },
+    {
+      "quote": "That was effectively done to build the trauma bond, and it worked.",
+      "source": "Sarah Ransom, one of Epstein's victims",
+      "context": "Describing her experience with trauma bonding",
+      "label": "Victim Testimony",
+      "match_phrases": [
+        "Sarah Ransom",
+        "trauma bonding"
+      ]
+    }
+  ],
+  "illustrated_moments": [
+    {
+      "slug": "fbi_hangup",
+      "asset": "editorial/fbi_hangup.png",
+      "headline": "FBI Hangs Up on Maria Farmer",
+      "subtext": "Maria Farmer's call to the FBI in 1996",
+      "kicker": "Institutional Failure",
+      "match_phrases": [
+        "FBI hung up on her",
+        "Maria Farmer's call"
+      ],
+      "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. A woman on the phone, looking shocked and disappointed, with a FBI logo in the background No text."
+    },
+    {
+      "slug": "learned_helplessness",
+      "asset": "editorial/learned_helplessness.png",
+      "headline": "Learned Helplessness Experiment",
+      "subtext": "Martin Seligman's experiment with dogs",
+      "kicker": "Psychological Concept",
+      "match_phrases": [
+        "learned helplessness",
+        "Seligman's experiment"
+      ],
+      "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. A dog in a cage, with a low wall and electric shocks, looking helpless and scared No text."
+    },
+    {
+      "slug": "caribbean_escape_night",
+      "asset": "editorial/caribbean_escape_night.png",
+      "headline": "She tried the water.",
+      "subtext": "A restrained, non-graphic opening illustration for attempted escape.",
+      "kicker": "Narrated Reconstruction",
+      "match_phrases": [
+        "15-year-old girl in the caribbean",
+        "caribbean at night"
+      ],
+      "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. Calm Caribbean shoreline at dusk, distant lone teenage silhouette near the water, moonlit sea, respectful distance, isolation and uncertainty, documentary reconstruction, no facial detail, no text."
+    }
+  ],
+  "editorial_notes": [
+    "Avoid using explicit or graphic images",
+    "Focus on the psychological and emotional aspects of the story",
+    "Use illustrations to convey complex concepts and emotions"
+  ],
+  "stats": {
+    "request_count": 6,
+    "profile_card_count": 3,
+    "quote_card_count": 2,
+    "illustration_count": 3
+  }
+}

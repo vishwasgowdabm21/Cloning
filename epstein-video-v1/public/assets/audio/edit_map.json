@@ -1,0 +1,126 @@
+[
+  {
+    "phrase": "200 people",
+    "type": "TextCard",
+    "props": {
+      "text": "200 PEOPLE"
+    },
+    "timestamp_sec": 0.1
+  },
+  {
+    "phrase": "pilot who flew the plane",
+    "type": "Gallery",
+    "props": {
+      "images": "reddit"
+    },
+    "timestamp_sec": 63.66
+  },
+  {
+    "phrase": "laboratory in connecticut",
+    "type": "Image",
+    "props": {
+      "src": "vintage_lab_panel.png"
+    },
+    "timestamp_sec": 100.76
+  },
+  {
+    "phrase": "65 percent",
+    "type": "TextCard",
+    "props": {
+      "text": "65%",
+      "color": "red"
+    },
+    "timestamp_sec": 213.92
+  },
+  {
+    "phrase": "65 to 10",
+    "type": "TextCard",
+    "props": {
+      "text": "65% -> 10%"
+    },
+    "timestamp_sec": 275.6
+  },
+  {
+    "phrase": "jeffrey epsteins manhattan",
+    "type": "Image",
+    "props": {
+      "src": "manhattan_townhouse_night.png"
+    },
+    "timestamp_sec": 298.7
+  },
+  {
+    "phrase": "less wexner",
+    "type": "Parallax",
+    "props": {
+      "fg": "wexner_cutout.png",
+      "bg": "ambient_boardroom.png"
+    },
+    "timestamp_sec": 419.94
+  },
+  {
+    "phrase": "jane does",
+    "type": "TextCard",
+    "props": {
+      "text": "JANE DOE"
+    },
+    "timestamp_sec": 455.92
+  },
+  {
+    "phrase": "quit their job to run a website",
+    "type": "TextCard",
+    "props": {
+      "text": "FULL TIME. NO SALARY."
+    },
+    "timestamp_sec": 591.62
+  },
+  {
+    "phrase": "25 people",
+    "type": "TextCard",
+    "props": {
+      "text": "25 PEOPLE"
+    },
+    "timestamp_sec": 622.82
+  },
+  {
+    "phrase": "bill clinton and donald trump",
+    "type": "Parallax",
+    "props": {
+      "fg1": "clinton_cutout.png",
+      "fg2": "trump_cutout.png",
+      "bg": "flight_logs.png"
+    },
+    "timestamp_sec": 687.74
+  },
+  {
+    "phrase": "hannah arendt",
+    "type": "Image",
+    "props": {
+      "src": "hannah_arendt_vintage.png"
+    },
+    "timestamp_sec": 745.16
+  },
+  {
+    "phrase": "the banality of evil",
+    "type": "TextCard",
+    "props": {
+      "text": "THE BANALITY OF EVIL"
+    },
+    "timestamp_sec": 786.6
+  },
+  {
+    "phrase": "put down their fork",
+    "type": "Image",
+    "props": {
+      "src": "empty_dinner_chair.png"
+    },
+    "timestamp_sec": 869.8
+  },
+  {
+    "phrase": "what are you continuing right now",
+    "type": "TextCard",
+    "props": {
+      "text": "WHAT ARE YOU CONTINUING RIGHT NOW?"
+    },
+    "timestamp_sec": 936.36
+  }
+]

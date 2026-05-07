@@ -1,0 +1,19 @@
+steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args:
+    - 'build'
+    - '-f'
+    - 'Dockerfile.clawbot'
+    - '-t'
+    - 'gcr.io/$PROJECT_ID/${_IMAGE_NAME}:${_IMAGE_TAG}'
+    - '.'
+  timeout: 2400s
+
+images:
+  - 'gcr.io/$PROJECT_ID/${_IMAGE_NAME}:${_IMAGE_TAG}'
+
+timeout: 2700s
+
+substitutions:
+  _IMAGE_NAME: 'clawbot-renderer'
+  _IMAGE_TAG: 'latest'

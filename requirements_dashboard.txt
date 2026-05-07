@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+starlette
+pydantic
+requests
+python-multipart
+google-auth
+google-cloud-storage

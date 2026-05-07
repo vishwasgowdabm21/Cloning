@@ -1,0 +1,8 @@
+{
+  "asset": "editorial/caribbean_escape_night.png",
+  "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. Calm Caribbean shoreline at dusk, distant lone teenage silhouette near the water, moonlit sea, respectful distance, isolation and uncertainty, documentary reconstruction, no facial detail, no text.",
+  "headline": "She tried the water.",
+  "subtext": "A restrained, non-graphic opening illustration for attempted escape.",
+  "kicker": "Narrated Reconstruction",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-schnell"
+}

@@ -1,0 +1,24 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+WORKDIR /app
+
+COPY requirements_factory_worker.txt .
+RUN pip install --no-cache-dir -r requirements_factory_worker.txt
+
+COPY claw_memory/ ./claw_memory/
+COPY factory/ ./factory/
+COPY research-agents/agents/ ./research-agents/agents/
+COPY research-agents/utils/ ./research-agents/utils/
+COPY research-agents/video_studio/ ./research-agents/video_studio/
+COPY research-agents/ingest_creator_intel.py ./research-agents/ingest_creator_intel.py
+COPY test_voice.mp3 ./test_voice.mp3
+COPY iran-video/preview_frames/ ./iran-video/preview_frames/
+
+RUN mkdir -p dashboard/data/creator_ingest research-agents/output
+
+ENV PYTHONPATH=/app:/app/research-agents
+
+ENTRYPOINT ["python", "factory/stage_runner.py"]

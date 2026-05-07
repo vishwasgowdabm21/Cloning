@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claw Bot | Second Brain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="ambient ambient-c"></div>
+    <div class="mesh mesh-a"></div>
+    <div class="mesh mesh-b"></div>
+
+    <div id="command-palette" class="command-palette hidden" aria-hidden="true">
+        <div class="command-backdrop" onclick="togglePalette(false)"></div>
+        <div class="command-dialog">
+            <div class="command-head">
+                <span class="micro-label">Command Palette</span>
+                <button class="ghost-button" type="button" onclick="togglePalette(false)">Close</button>
+            </div>
+            <input id="command-search" class="command-input" placeholder="Search commands, runs, creators">
+            <div id="command-grid" class="command-grid">
+                <button class="command-item" type="button" data-command="new run capture ignite"
+                    onclick="openDrawer('brief')">New Run</button>
+                <button class="command-item" type="button" data-command="feedback lesson memory"
+                    onclick="openDrawer('feedback')">Capture Lesson</button>
+                <button class="command-item" type="button" data-command="doctrine bible edit"
+                    onclick="openDrawer('bible')">Edit Doctrine</button>
+                <button class="command-item" type="button" data-command="factory cloud workflow orchestration"
+                    onclick="setView('factory')">Go To Factory</button>
+                <button class="command-item" type="button" data-command="scan reddit github remotion automation"
+                    onclick="runFactoryScan()">Scan Ecosystem</button>
+                <button class="command-item" type="button" data-command="render job cloud run gcp"
+                    onclick="triggerRenderJob()">Run Cloud Render</button>
+                <button class="command-item" type="button" data-command="studio workspace board"
+                    onclick="setView('studio')">Go To Studio</button>
+                <button class="command-item" type="button" data-command="doctrine creator taste"
+                    onclick="setView('doctrine')">Go To Doctrine</button>
+                <button class="command-item" type="button" data-command="memory logs lessons"
+                    onclick="setView('memory')">Go To Memory</button>
+                <button class="command-item" type="button" data-command="advance selected run next stage"
+                    onclick="advanceSelected()">Advance Selected</button>
+                <button class="command-item" type="button" data-command="copy writer context prompt"
+                    onclick="copyWriterContext()">Copy Writer Context</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="drawer-backdrop" class="drawer-backdrop hidden" onclick="closeDrawer()"></div>
+
+    <aside id="drawer-brief" class="drawer hidden">
+        <div class="drawer-head">
+            <div>
+                <div class="micro-label">New Run</div>
+                <h2 class="drawer-title">Capture an idea before the context dies.</h2>
+            </div>
+            <button class="ghost-button" type="button" onclick="closeDrawer()">Close</button>
+        </div>
+        <form id="brief-form" class="drawer-form">
+            <label><span>Mission Title</span><input id="brief-title" placeholder="Why this topic can hijack attention"
+                    required></label>
+            <label><span>Angle</span><textarea id="brief-angle" rows="5"
+                    placeholder="The attack, tension, curiosity exploit."></textarea></label>
+            <label><span>Target Creators</span><input id="brief-creators"
+                    placeholder="Johnny Harris, MagnatesMedia"></label>
+            <label><span>Trend Window</span><input id="brief-trend-window" value="7d" placeholder="7d"></label>
+            <label><span>Goal</span><textarea id="brief-goal" rows="3"
+                    placeholder="What should the swarm hand back?"></textarea></label>
+            <label><span>Notes</span><textarea id="brief-notes" rows="3"
+                    placeholder="Tone, references, obsession, edge cases"></textarea></label>
+            <label><span>Constraints</span><input id="brief-constraints"
+                    placeholder="Hook in 15s, source-backed, no lecture mode"></label>
+            <button class="primary-button" type="submit">Ignite Run</button>
+        </form>
+    </aside>
+
+    <aside id="drawer-feedback" class="drawer hidden">
+        <div class="drawer-head">
+            <div>
+                <div class="micro-label">Feedback Engine</div>
+                <h2 class="drawer-title">Turn your edits into system memory.</h2>
+            </div>
+            <button class="ghost-button" type="button" onclick="closeDrawer()">Close</button>
+        </div>
+        <form id="feedback-form" class="drawer-form">
+            <label><span>What changed?</span><textarea id="feedback-change" rows="4"
+                    placeholder="I killed the intro because it explained instead of provoking."></textarea></label>
+            <label><span>What should persist?</span><textarea id="feedback-lesson" rows="4"
+                    placeholder="Lead with stakes, not exposition."></textarea></label>
+            <label><span>Channels</span><input id="feedback-channels" placeholder="Main YouTube, Geo Channel"></label>
+            <label><span>Systems</span><input id="feedback-systems"
+                    placeholder="writer-room, hook-engine, title-lab"></label>
+            <button class="secondary-button" type="submit">Lock Lesson</button>
+        </form>
+    </aside>
+
+    <aside id="drawer-bible" class="drawer hidden">
+        <div class="drawer-head">
+            <div>
+                <div class="micro-label">Doctrine Atelier</div>
+                <h2 class="drawer-title">Encode channel law, not vague preference.</h2>
+            </div>
+            <button class="ghost-button" type="button" onclick="closeDrawer()">Close</button>
+        </div>
+        <form id="channel-bible-form" class="drawer-form">
+            <label><span>Channel</span><input id="bible-name" placeholder="Main YouTube"></label>
+            <label><span>Thesis</span><textarea id="bible-thesis" rows="3"
+                    placeholder="What this channel does to the viewer's head."></textarea></label>
+            <label><span>Voice</span><input id="bible-voice" placeholder="Investigative, sly, precise"></label>
+            <label><span>Current Experiment</span><input id="bible-experiment"
+                    placeholder="Consequences before context"></label>
+            <label><span>Guardrails</span><input id="bible-guardrails"
+                    placeholder="No lecture mode, evidence trail, payoff by minute 2"></label>
+            <button class="primary-button" type="submit">Update Doctrine</button>
+        </form>
+        <form id="channel-bible-generate-form" class="drawer-form drawer-form-subtle">
+            <label><span>Generate from Creator Intel</span><input id="bible-source-creator"
+                    placeholder="Johnny Harris"></label>
+            <label><span>Output Channel Name</span><input id="bible-generated-name" placeholder="Geo Channel"></label>
+            <button class="secondary-button" type="submit">Generate Bible</button>
+        </form>
+    </aside>
+
+    <header class="topbar">
+        <div class="brand-block">
+            <div class="micro-label">Claw Bot / Personal Software / YouTube Automation</div>
+            <h1 class="brand-title">Creative Producer Brain</h1>
+            <p class="brand-subtitle">One workspace for ideation, swarm research, doctrine, and feedback-trained script
+                decisions.</p>
+        </div>
+        <nav class="view-switcher">
+            <button id="view-factory" class="view-pill" type="button" onclick="setView('factory')">Factory</button>
+            <button id="view-video" class="view-pill" type="button" onclick="setView('video')">Video Engine</button>
+            <button id="view-studio" class="view-pill active" type="button" onclick="setView('studio')">Studio</button>
+            <button id="view-doctrine" class="view-pill" type="button" onclick="setView('doctrine')">Doctrine</button>
+            <button id="view-memory" class="view-pill" type="button" onclick="setView('memory')">Memory</button>
+        </nav>
+        <div class="top-actions">
+            <button class="ghost-button" type="button" onclick="togglePalette(true)">Command</button>
+            <button class="ghost-button" type="button" onclick="runFactoryScan()">Scan Ecosystem</button>
+            <button class="secondary-button" type="button" onclick="triggerFactoryStart()">Launch Swarm</button>
+            <button class="primary-button" type="button" onclick="openDrawer('brief')">New Run</button>
+        </div>
+    </header>
+
+    <main class="shell">
+        <aside class="dock">
+            <section class="dock-card dock-spotlight">
+                <div class="micro-label">Search</div>
+                <input id="global-search" class="dock-search" placeholder="Search runs, doctrine, creators, hooks">
+                <div class="shortcut-row">
+                    <span class="shortcut-pill">Cmd/Ctrl + K</span>
+                    <span class="shortcut-pill">J / K Select</span>
+                    <span class="shortcut-pill">[ / ] Move</span>
+                </div>
+            </section>
+
+            <section class="dock-card stat-grid">
+                <article class="metric-card">
+                    <span class="metric-label">Open Runs</span>
+                    <strong id="open-runs" class="metric-value">0</strong>
+                </article>
+                <article class="metric-card">
+                    <span class="metric-label">Creator Intel</span>
+                    <strong id="creator-count" class="metric-value">0</strong>
+                </article>
+                <article class="metric-card">
+                    <span class="metric-label">Learned Rules</span>
+                    <strong id="memory-count" class="metric-value">0</strong>
+                </article>
+                <article class="metric-card">
+                    <span class="metric-label">Focus Lane</span>
+                    <strong id="active-lane" class="metric-value">Idea</strong>
+                </article>
+            </section>
+
+            <section class="dock-card">
+                <div class="section-head compact-head">
+                    <div>
+                        <div class="micro-label">Stage Filters</div>
+                        <h2 class="section-title">Flow Control</h2>
+                    </div>
+                </div>
+                <div id="stage-filter-row" class="stage-filter-row"></div>
+            </section>
+
+            <section class="dock-card action-stack">
+                <button class="action-link" type="button" onclick="openDrawer('feedback')">Capture Lesson</button>
+                <button class="action-link" type="button" onclick="openDrawer('bible')">Edit Doctrine</button>
+                <button class="action-link" type="button" onclick="advanceSelected()">Advance Selected</button>
+                <button class="action-link" type="button" onclick="copyWriterContext()">Copy Writer Context</button>
+            </section>
+
+            <section class="dock-card">
+                <div class="micro-label">Agent Chorus</div>
+                <div id="agent-roster" class="agent-list"></div>
+            </section>
+        </aside>
+
+        <section class="workspace">
+            <section id="view-panel-factory" class="view-panel">
+                <div class="factory-grid">
+                    <section class="hero-card factory-hero">
+                        <div class="hero-copy">
+                            <div class="micro-label">GCP Control Plane</div>
+                            <h2 class="section-title">Assembly Line</h2>
+                            <p class="factory-subtitle">Watch the creator brain move from ecosystem signal to cloud
+                                render without touching the Mac.</p>
+                            <div class="inline-actions">
+                                <button class="primary-button" type="button" onclick="runFactoryScan()">Scout Reddit +
+                                    GitHub</button>
+                                <button class="secondary-button" type="button" onclick="triggerRenderJob()">Trigger
+                                    Cloud Render</button>
+                                <button class="ghost-button" type="button" onclick="refreshFactoryState()">Refresh Cloud
+                                    State</button>
+                            </div>
+                        </div>
+                        <div class="factory-summary" id="factory-summary"></div>
+                    </section>
+
+                    <section class="content-card factory-span">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Run Composer</div>
+                                <h2 class="section-title">Spark To Cloud Run</h2>
+                            </div>
+                        </div>
+                        <form id="factory-launch-form" class="factory-launch-form">
+                            <div class="factory-form-grid">
+                                <label class="factory-field"><span>Run Title</span><input id="factory-run-title"
+                                        placeholder="A channel angle worth chasing" required></label>
+                                <label class="factory-field"><span>Channel</span><input id="factory-run-channel"
+                                        value="Main YouTube" placeholder="Main YouTube"></label>
+                                <label class="factory-field factory-field-wide"><span>Angle</span><textarea
+                                        id="factory-run-angle" rows="3"
+                                        placeholder="Why this matters, why now, where the tension lives"></textarea></label>
+                                <label class="factory-field"><span>Creator URL</span><input id="factory-run-creator-url"
+                                        placeholder="https://www.youtube.com/@creator"></label>
+                                <label class="factory-field"><span>Single Video URL</span><input
+                                        id="factory-run-video-url"
+                                        placeholder="https://www.youtube.com/watch?v="></label>
+                                <label class="factory-field"><span>Max Videos</span><input id="factory-run-max-videos"
+                                        type="number" min="1" max="20" value="10"></label>
+                                <label class="factory-field factory-field-wide"><span>Target Creators</span><input
+                                        id="factory-run-creators" placeholder="Johnny Harris, MagnatesMedia"></label>
+                                <label class="factory-field factory-field-wide"><span>Goal</span><input
+                                        id="factory-run-goal"
+                                        placeholder="What should this run hand back to the editor?"></label>
+                                <label class="factory-field factory-field-wide"><span>Notes</span><textarea
+                                        id="factory-run-notes" rows="3"
+                                        placeholder="Tone, edge, research pressure, constraints"></textarea></label>
+                            </div>
+                            <div class="inline-actions">
+                                <button class="primary-button" type="submit">Launch Cloud Pipeline</button>
+                                <button class="ghost-button" type="button" onclick="runFactoryScan()">Refresh Signal
+                                    Only</button>
+                            </div>
+                        </form>
+                    </section>
+
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Job Fleet</div>
+                                <h2 class="section-title">Worker Jobs</h2>
+                            </div>
+                        </div>
+                        <div id="factory-jobs" class="job-grid"></div>
+                    </section>
+
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Run Tracker</div>
+                                <h2 class="section-title">Cloud Runs</h2>
+                            </div>
+                        </div>
+                        <div id="factory-runs" class="run-grid"></div>
+                    </section>
+
+                    <section class="content-card factory-span">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Workflow Graph</div>
+                                <h2 class="section-title">Operator Canvas</h2>
+                            </div>
+                        </div>
+                        <div id="workflow-graph" class="workflow-graph"></div>
+                    </section>
+
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Live Executions</div>
+                                <h2 class="section-title">Cloud Run Jobs</h2>
+                            </div>
+                        </div>
+                        <div id="cloud-executions" class="execution-stack"></div>
+                    </section>
+
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Render Outputs</div>
+                                <h2 class="section-title">Artifact Vault</h2>
+                            </div>
+                        </div>
+                        <div id="render-outputs" class="output-stack"></div>
+                    </section>
+
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Community Signal</div>
+                                <h2 class="section-title">Reddit Scout</h2>
+                            </div>
+                        </div>
+                        <div id="community-signals" class="signal-stack"></div>
+                    </section>
+
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Repo Radar</div>
+                                <h2 class="section-title">GitHub Study</h2>
+                            </div>
+                        </div>
+                        <div id="community-repos" class="repo-grid"></div>
+                    </section>
+
+                    <section class="content-card factory-span">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Operator Directives</div>
+                                <h2 class="section-title">What To Build Next</h2>
+                            </div>
+                        </div>
+                        <div id="factory-recommendations" class="recommendation-grid"></div>
+                    </section>
+                </div>
+            </section>
+
+            <section id="view-panel-studio" class="view-panel active">
+                <div class="pulse-strip">
+                    <article class="pulse-card">
+                        <div class="micro-label">Now</div>
+                        <strong id="pulse-now" class="pulse-title">No active run</strong>
+                    </article>
+                    <article class="pulse-card">
+                        <div class="micro-label">Bottleneck</div>
+                        <strong id="pulse-bottleneck" class="pulse-title">No pressure</strong>
+                    </article>
+                    <article class="pulse-card pulse-card-hot">
+                        <div class="micro-label">Momentum</div>
+                        <strong id="pulse-momentum" class="pulse-title">Cold start</strong>
+                    </article>
+                </div>
+
+                <div class="workspace-grid">
+                    <section class="hero-card">
+                        <div class="hero-copy">
+                            <div class="micro-label">Current Brief</div>
+                            <div id="active-brief" class="brief-stage"></div>
+                        </div>
+                        <div class="preview-card">
+                            <div class="preview-head">
+                                <div>
+                                    <div class="micro-label">Live Output</div>
+                                    <h2 class="section-title">Preview Surface</h2>
+                                </div>
+                                <button class="ghost-button" type="button" onclick="copyWriterContext()">Copy
+                                    Prompt</button>
+                            </div>
+                            <div class="preview-frame">
+                                <img id="preview-canvas" alt="Preview">
+                            </div>
+                            <div class="preview-meta">
+                                <span id="scene-title">No live scene</span>
+                                <span id="scene-timed">00:00</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="focus-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Selected Run</div>
+                                <h2 class="section-title">Focus Deck</h2>
+                            </div>
+                            <div class="inline-actions">
+                                <button class="mini-button" type="button" onclick="advanceSelected()">Advance</button>
+                                <button class="mini-button" type="button" onclick="triggerFactoryStart()">Start
+                                    Swarm</button>
+                            </div>
+                        </div>
+                        <div id="focus-deck" class="focus-deck"></div>
+                    </section>
+
+                    <section class="river-card-shell">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Pipeline</div>
+                                <h2 class="section-title">Story River</h2>
+                            </div>
+                            <div id="task-count" class="count-chip">0 runs</div>
+                        </div>
+                        <div id="board" class="board-river"></div>
+                    </section>
+
+                    <section class="context-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Prompt Utility</div>
+                                <h2 class="section-title">Writer Context</h2>
+                            </div>
+                            <button class="ghost-button" type="button" onclick="copyWriterContext()">Copy</button>
+                        </div>
+                        <pre id="writer-context-preview" class="context-code"></pre>
+                    </section>
+                </div>
+            </section>
+
+            <section id="view-panel-doctrine" class="view-panel">
+                <div class="doctrine-grid">
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Taste System</div>
+                                <h2 class="section-title">Channel Bibles</h2>
+                            </div>
+                            <button class="ghost-button" type="button" onclick="openDrawer('bible')">Edit</button>
+                        </div>
+                        <div id="channel-bibles" class="bible-grid"></div>
+                    </section>
+
+                    <section class="content-card creator-intake-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Single Link Intake</div>
+                                <h2 class="section-title">Creator Ingestion</h2>
+                            </div>
+                        </div>
+                        <form id="creator-intake-form" class="inline-form">
+                            <label><span>Creator URL / Handle</span><input id="creator-intake-url"
+                                    placeholder="https://www.youtube.com/@JohnnyHarris or @JohnnyHarris"></label>
+                            <label><span>Optional Video URL</span><input id="creator-video-url"
+                                    placeholder="https://www.youtube.com/watch?v=..."></label>
+                            <label><span>Run Label</span><input id="creator-intake-label"
+                                    placeholder="Johnny Harris Intelligence Pull"></label>
+                            <div class="form-grid-two">
+                                <label><span>Keywords</span><input id="creator-keywords"
+                                        placeholder="war, geopolitics, maps"></label>
+                                <label><span>Max Videos</span><input id="creator-max-videos" type="number" min="1"
+                                        max="40" value="12"></label>
+                            </div>
+                            <button class="primary-button" type="submit">Ingest Creator Brain</button>
+                        </form>
+                    </section>
+
+                    <section class="content-card doctrine-span">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Reference Theft</div>
+                                <h2 class="section-title">Creator Intel</h2>
+                            </div>
+                        </div>
+                        <div id="creator-profiles" class="creator-grid"></div>
+                    </section>
+                </div>
+            </section>
+
+            <section id="view-panel-memory" class="view-panel">
+                <div class="memory-grid">
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">System Memory</div>
+                                <h2 class="section-title">Learned Rules</h2>
+                            </div>
+                        </div>
+                        <div id="learned-rules" class="rule-stack"></div>
+                    </section>
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Recent Human Edits</div>
+                                <h2 class="section-title">Feedback Timeline</h2>
+                            </div>
+                        </div>
+                        <div id="recent-edits" class="edit-stack"></div>
+                    </section>
+                    <section class="content-card">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Run Tracker</div>
+                                <h2 class="section-title">Recent Runs</h2>
+                            </div>
+                        </div>
+                        <div id="run-history" class="run-history"></div>
+                    </section>
+                    <section class="content-card content-card-dark">
+                        <div class="section-head">
+                            <div>
+                                <div class="micro-label">Internal Chatter</div>
+                                <h2 class="section-title">Logs</h2>
+                            </div>
+                        </div>
+                        <div id="logs" class="log-stream"></div>
+                    </section>
+                </div>
+            </section>
+
+            <section id="view-panel-video" class="view-panel">
+                <div class="studio-layout">
+
+                    <!-- ── LEFT SIDEBAR: Upload + Config ── -->
+                    <aside class="studio-sidebar">
+
+                        <div class="studio-card">
+                            <div class="micro-label">Audio Source</div>
+                            <h3 class="studio-section-title">Drop Your Voiceover</h3>
+                            <div id="drop-zone" class="drop-zone"
+                                ondragover="event.preventDefault(); this.classList.add('drop-hover')"
+                                ondragleave="this.classList.remove('drop-hover')"
+                                ondrop="handleAudioDrop(event)"
+                                onclick="document.getElementById('audio-file-input').click()">
+                                <div class="drop-icon">🎙</div>
+                                <div class="drop-filename" id="drop-filename">MP3 · WAV · M4A</div>
+                                <div class="drop-hint" id="drop-hint">Click or drag &amp; drop</div>
+                                <input type="file" id="audio-file-input" accept="audio/*" style="display:none"
+                                    onchange="handleAudioFile(this.files[0])">
+                            </div>
+                            <div id="audio-status" class="audio-upload-status" style="display:none"></div>
+                        </div>
+
+                        <div class="studio-card">
+                            <div class="micro-label">Topic</div>
+                            <h3 class="studio-section-title">What's This Video About?</h3>
+                            <input id="render-topic" class="studio-input"
+                                placeholder="e.g. BoJack Horseman Season 1" type="text">
+                            <div style="margin-top:10px">
+                                <div class="micro-label" style="margin-bottom:6px">Image Search Override</div>
+                                <input id="render-image-topic" class="studio-input"
+                                    placeholder="Optional: custom Pexels search term">
+                            </div>
+                        </div>
+
+                        <div class="studio-card">
+                            <div class="micro-label">Script (Optional)</div>
+                            <h3 class="studio-section-title">Paste Your Script</h3>
+                            <textarea id="render-script" class="studio-textarea"
+                                placeholder="Paste script here — or leave blank and the AI writes one."></textarea>
+                        </div>
+
+                        <div class="studio-card studio-options-card">
+                            <label class="toggle-row">
+                                <div>
+                                    <span class="toggle-label">Fast Mode</span>
+                                    <span class="micro-label" style="display:block;margin-top:2px">Skip vision QA (~5 min faster)</span>
+                                </div>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="render-fast">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </label>
+                            <div id="render-duration-row" class="duration-row" style="display:none">
+                                <span class="micro-label">Detected duration</span>
+                                <span id="render-duration-display" class="duration-badge">—</span>
+                            </div>
+                        </div>
+
+                        <button id="launch-btn" class="launch-button" onclick="launchRender()">
+                            <span id="launch-btn-text">Launch Render</span>
+                            <span class="launch-icon">→</span>
+                        </button>
+
+                    </aside>
+
+                    <!-- ── MAIN: Monitor + History ── -->
+                    <main class="studio-main">
+
+                        <!-- Pipeline stage bar -->
+                        <div class="pipeline-bar">
+                            <div class="ps-stage" id="ps-script">
+                                <div class="ps-dot"></div>
+                                <span class="ps-label">Script</span>
+                            </div>
+                            <div class="ps-line"></div>
+                            <div class="ps-stage" id="ps-research">
+                                <div class="ps-dot"></div>
+                                <span class="ps-label">Research</span>
+                            </div>
+                            <div class="ps-line"></div>
+                            <div class="ps-stage" id="ps-assets">
+                                <div class="ps-dot"></div>
+                                <span class="ps-label">Assets</span>
+                            </div>
+                            <div class="ps-line"></div>
+                            <div class="ps-stage" id="ps-render">
+                                <div class="ps-dot"></div>
+                                <span class="ps-label">Render</span>
+                            </div>
+                            <div class="ps-line"></div>
+                            <div class="ps-stage" id="ps-upload">
+                                <div class="ps-dot"></div>
+                                <span class="ps-label">Upload</span>
+                            </div>
+                        </div>
+
+                        <!-- Live monitor -->
+                        <div class="monitor-card">
+                            <div class="monitor-head">
+                                <div>
+                                    <div class="micro-label">Live Output</div>
+                                    <div class="monitor-exec-id" id="monitor-execution">No active job</div>
+                                </div>
+                                <div class="monitor-badge" id="monitor-badge">idle</div>
+                            </div>
+                            <div id="render-terminal" class="render-terminal">
+                                <div class="term-line term-sys">Waiting for job to start…</div>
+                            </div>
+                        </div>
+
+                        <!-- History -->
+                        <div class="history-section">
+                            <div class="section-head">
+                                <div>
+                                    <div class="micro-label">Past Renders</div>
+                                    <h2 class="section-title">History</h2>
+                                </div>
+                                <button class="ghost-button" onclick="loadRenderHistory()">↺ Refresh</button>
+                            </div>
+                            <div id="render-history-grid" class="render-history-grid">
+                                <div class="history-empty">No renders yet.</div>
+                            </div>
+                        </div>
+
+                    </main>
+                </div>
+            </section>
+        </section>
+
+        <aside class="inspector">
+            <section class="inspector-card">
+                <div class="micro-label">Inspector</div>
+                <h2 class="section-title">Selected Run Snapshot</h2>
+                <div id="inspector-summary" class="inspector-summary"></div>
+            </section>
+            <section class="inspector-card">
+                <div class="micro-label">Quick Memory</div>
+                <div id="inspector-memory" class="inspector-memory"></div>
+            </section>
+            <section class="inspector-card">
+                <div class="micro-label">Operator Moves</div>
+                <div class="inspector-actions">
+                    <button class="primary-button" type="button" onclick="triggerFactoryStart()">Launch Swarm</button>
+                    <button class="ghost-button" type="button" onclick="openDrawer('feedback')">Write Lesson</button>
+                    <button class="ghost-button" type="button" onclick="openDrawer('bible')">Tune Doctrine</button>
+                </div>
+                <div id="selection-telemetry" class="selection-telemetry"></div>
+            </section>
+        </aside>
+    </main>
+
+    <div id="toast-stack" class="toast-stack"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

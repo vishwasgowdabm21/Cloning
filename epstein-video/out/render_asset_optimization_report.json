@@ -1,0 +1,846 @@
+{
+  "status": "ok",
+  "optimizedCount": 84,
+  "items": [
+    {
+      "key": "ContextImage:little_saint_james.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/contextual/little_saint_james.jpg",
+      "width": 1920,
+      "height": 1345,
+      "sourceBytes": 412663,
+      "optimizedBytes": 372004,
+      "backgroundBytes": 27500
+    },
+    {
+      "key": "Image:editorial/caribbean_escape_night.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/generated/editorial/caribbean_escape_night.png",
+      "width": 1344,
+      "height": 768,
+      "sourceBytes": 179687,
+      "optimizedBytes": 147805,
+      "backgroundBytes": 23669
+    },
+    {
+      "key": "RedditDocument:0082eb13db.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0082eb13db.jpg",
+      "width": 4032,
+      "height": 3024,
+      "sourceBytes": 2799831,
+      "optimizedBytes": 574761,
+      "backgroundBytes": 31526
+    },
+    {
+      "key": "RedditDocument:0409a85ab9.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0409a85ab9.jpg",
+      "width": 1125,
+      "height": 985,
+      "sourceBytes": 91068,
+      "optimizedBytes": 100649,
+      "backgroundBytes": 34915
+    },
+    {
+      "key": "RedditDocument:0a38e1b101.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0a38e1b101.png",
+      "width": 2048,
+      "height": 1361,
+      "sourceBytes": 2555428,
+      "optimizedBytes": 260926,
+      "backgroundBytes": 48536
+    },
+    {
+      "key": "RedditDocument:0ad221a0a2.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0ad221a0a2.jpg",
+      "width": 960,
+      "height": 660,
+      "sourceBytes": 48051,
+      "optimizedBytes": 43576,
+      "backgroundBytes": 34425
+    },
+    {
+      "key": "ContextImage:jeffrey_epstein.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/contextual/jeffrey_epstein.png",
+      "width": 960,
+      "height": 1242,
+      "sourceBytes": 122852,
+      "optimizedBytes": 68696,
+      "backgroundBytes": 17767
+    },
+    {
+      "key": "RedditDocument:0d50172c16.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0d50172c16.jpeg",
+      "width": 1170,
+      "height": 1510,
+      "sourceBytes": 314578,
+      "optimizedBytes": 188162,
+      "backgroundBytes": 49522
+    },
+    {
+      "key": "RedditDocument:0d5425f795.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0d5425f795.jpg",
+      "width": 2048,
+      "height": 1365,
+      "sourceBytes": 421358,
+      "optimizedBytes": 465529,
+      "backgroundBytes": 56575
+    },
+    {
+      "key": "RedditDocument:0e610960cc.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0e610960cc.png",
+      "width": 1246,
+      "height": 622,
+      "sourceBytes": 1229576,
+      "optimizedBytes": 156088,
+      "backgroundBytes": 62783
+    },
+    {
+      "key": "RedditDocument:11ed181167.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/11ed181167.png",
+      "width": 1338,
+      "height": 1783,
+      "sourceBytes": 97481,
+      "optimizedBytes": 104020,
+      "backgroundBytes": 41139
+    },
+    {
+      "key": "ContextImage:learned_helplessness.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/contextual/learned_helplessness.png",
+      "width": 1084,
+      "height": 730,
+      "sourceBytes": 576312,
+      "optimizedBytes": 89312,
+      "backgroundBytes": 39102
+    },
+    {
+      "key": "RedditDocument:1569bcb863.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/1569bcb863.png",
+      "width": 1492,
+      "height": 606,
+      "sourceBytes": 120717,
+      "optimizedBytes": 90695,
+      "backgroundBytes": 23702
+    },
+    {
+      "key": "RedditDocument:16718d7a83.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/16718d7a83.jpg",
+      "width": 1180,
+      "height": 663,
+      "sourceBytes": 113851,
+      "optimizedBytes": 103411,
+      "backgroundBytes": 39392
+    },
+    {
+      "key": "RedditDocument:19d69e7895.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/19d69e7895.jpeg",
+      "width": 1080,
+      "height": 996,
+      "sourceBytes": 100602,
+      "optimizedBytes": 38756,
+      "backgroundBytes": 20929
+    },
+    {
+      "key": "RedditDocument:1a7996e4b0.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/1a7996e4b0.jpeg",
+      "width": 1714,
+      "height": 1264,
+      "sourceBytes": 389673,
+      "optimizedBytes": 281740,
+      "backgroundBytes": 47068
+    },
+    {
+      "key": "RedditDocument:1af80c5b6e.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/1af80c5b6e.jpg",
+      "width": 1043,
+      "height": 1973,
+      "sourceBytes": 483042,
+      "optimizedBytes": 257788,
+      "backgroundBytes": 35898
+    },
+    {
+      "key": "RedditDocument:1bd501b177.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/1bd501b177.jpg",
+      "width": 927,
+      "height": 624,
+      "sourceBytes": 27624,
+      "optimizedBytes": 31750,
+      "backgroundBytes": 31335
+    },
+    {
+      "key": "RedditDocument:1ccf9fb2bb.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/1ccf9fb2bb.jpeg",
+      "width": 2796,
+      "height": 1290,
+      "sourceBytes": 203091,
+      "optimizedBytes": 75544,
+      "backgroundBytes": 23057
+    },
+    {
+      "key": "RedditDocument:1cf7e32291.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/1cf7e32291.jpg",
+      "width": 1024,
+      "height": 720,
+      "sourceBytes": 118166,
+      "optimizedBytes": 124531,
+      "backgroundBytes": 45690
+    },
+    {
+      "key": "RedditDocument:2002a6882d.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/2002a6882d.jpg",
+      "width": 1800,
+      "height": 1362,
+      "sourceBytes": 448633,
+      "optimizedBytes": 335431,
+      "backgroundBytes": 48277
+    },
+    {
+      "key": "RedditDocument:240de7194a.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/240de7194a.png",
+      "width": 1600,
+      "height": 1980,
+      "sourceBytes": 946830,
+      "optimizedBytes": 313947,
+      "backgroundBytes": 39041
+    },
+    {
+      "key": "RedditDocument:274a534cca.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/274a534cca.jpg",
+      "width": 1200,
+      "height": 870,
+      "sourceBytes": 91134,
+      "optimizedBytes": 100890,
+      "backgroundBytes": 43112
+    },
+    {
+      "key": "RedditDocument:27726d7029.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/27726d7029.jpeg",
+      "width": 1114,
+      "height": 1520,
+      "sourceBytes": 278655,
+      "optimizedBytes": 168641,
+      "backgroundBytes": 33138
+    },
+    {
+      "key": "ContextImage:fbi_headquarters.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/contextual/fbi_headquarters.jpg",
+      "width": 6048,
+      "height": 4024,
+      "sourceBytes": 26177884,
+      "optimizedBytes": 362439,
+      "backgroundBytes": 56577
+    },
+    {
+      "key": "RedditDocument:27de8a6a6b.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/27de8a6a6b.jpeg",
+      "width": 1215,
+      "height": 887,
+      "sourceBytes": 272214,
+      "optimizedBytes": 146142,
+      "backgroundBytes": 31298
+    },
+    {
+      "key": "RedditDocument:27f1187da0.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/27f1187da0.jpg",
+      "width": 1080,
+      "height": 720,
+      "sourceBytes": 136260,
+      "optimizedBytes": 51597,
+      "backgroundBytes": 15016
+    },
+    {
+      "key": "RedditDocument:28a2082d89.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/28a2082d89.jpg",
+      "width": 935,
+      "height": 886,
+      "sourceBytes": 68621,
+      "optimizedBytes": 77567,
+      "backgroundBytes": 36693
+    },
+    {
+      "key": "RedditDocument:28acfaeec0.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/28acfaeec0.jpeg",
+      "width": 1080,
+      "height": 1350,
+      "sourceBytes": 305683,
+      "optimizedBytes": 184838,
+      "backgroundBytes": 51170
+    },
+    {
+      "key": "RedditDocument:2aaab0ef76.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/2aaab0ef76.jpeg",
+      "width": 1080,
+      "height": 1875,
+      "sourceBytes": 270486,
+      "optimizedBytes": 95226,
+      "backgroundBytes": 23244
+    },
+    {
+      "key": "RedditDocument:31b3e65fbb.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/31b3e65fbb.png",
+      "width": 930,
+      "height": 594,
+      "sourceBytes": 1294650,
+      "optimizedBytes": 133499,
+      "backgroundBytes": 50357
+    },
+    {
+      "key": "Image:editorial/fbi_hangup.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/generated/editorial/fbi_hangup.png",
+      "width": 1344,
+      "height": 768,
+      "sourceBytes": 195333,
+      "optimizedBytes": 161545,
+      "backgroundBytes": 29569
+    },
+    {
+      "key": "RedditDocument:33b6b69f03.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/33b6b69f03.jpg",
+      "width": 962,
+      "height": 1058,
+      "sourceBytes": 108107,
+      "optimizedBytes": 122381,
+      "backgroundBytes": 41771
+    },
+    {
+      "key": "RedditDocument:33ea88e62a.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/33ea88e62a.jpg",
+      "width": 928,
+      "height": 626,
+      "sourceBytes": 78371,
+      "optimizedBytes": 88632,
+      "backgroundBytes": 41233
+    },
+    {
+      "key": "RedditDocument:33f2a8d352.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/33f2a8d352.jpg",
+      "width": 2448,
+      "height": 3264,
+      "sourceBytes": 1019740,
+      "optimizedBytes": 521319,
+      "backgroundBytes": 48165
+    },
+    {
+      "key": "RedditDocument:3408d3eac9.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/3408d3eac9.png",
+      "width": 1240,
+      "height": 1840,
+      "sourceBytes": 2024175,
+      "optimizedBytes": 247990,
+      "backgroundBytes": 49467
+    },
+    {
+      "key": "RedditDocument:34b72f1ec2.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/34b72f1ec2.jpg",
+      "width": 1016,
+      "height": 1424,
+      "sourceBytes": 134395,
+      "optimizedBytes": 149227,
+      "backgroundBytes": 48639
+    },
+    {
+      "key": "RedditDocument:366df3a519.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/366df3a519.jpg",
+      "width": 2468,
+      "height": 1414,
+      "sourceBytes": 188885,
+      "optimizedBytes": 179423,
+      "backgroundBytes": 42829
+    },
+    {
+      "key": "RedditDocument:36c01dc94c.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/36c01dc94c.jpg",
+      "width": 5667,
+      "height": 8389,
+      "sourceBytes": 9224787,
+      "optimizedBytes": 254153,
+      "backgroundBytes": 42304
+    },
+    {
+      "key": "RedditDocument:3b245ef405.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/3b245ef405.png",
+      "width": 1080,
+      "height": 2424,
+      "sourceBytes": 353278,
+      "optimizedBytes": 191419,
+      "backgroundBytes": 38248
+    },
+    {
+      "key": "RedditDocument:3c734d2e77.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/3c734d2e77.png",
+      "width": 2213,
+      "height": 1846,
+      "sourceBytes": 7780243,
+      "optimizedBytes": 815538,
+      "backgroundBytes": 41549
+    },
+    {
+      "key": "RedditDocument:3dad3bb4a4.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/3dad3bb4a4.jpg",
+      "width": 1470,
+      "height": 828,
+      "sourceBytes": 84259,
+      "optimizedBytes": 96423,
+      "backgroundBytes": 51363
+    },
+    {
+      "key": "RedditDocument:3eaa588fcf.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/3eaa588fcf.jpeg",
+      "width": 1290,
+      "height": 2796,
+      "sourceBytes": 535284,
+      "optimizedBytes": 210259,
+      "backgroundBytes": 41012
+    },
+    {
+      "key": "RedditDocument:414700f69d.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/414700f69d.jpg",
+      "width": 2048,
+      "height": 1522,
+      "sourceBytes": 428977,
+      "optimizedBytes": 377927,
+      "backgroundBytes": 48512
+    },
+    {
+      "key": "RedditDocument:465c1bb1f7.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/465c1bb1f7.jpeg",
+      "width": 2400,
+      "height": 1365,
+      "sourceBytes": 389450,
+      "optimizedBytes": 224706,
+      "backgroundBytes": 49241
+    },
+    {
+      "key": "RedditDocument:48c3437307.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/48c3437307.jpeg",
+      "width": 1070,
+      "height": 1070,
+      "sourceBytes": 161342,
+      "optimizedBytes": 94609,
+      "backgroundBytes": 35212
+    },
+    {
+      "key": "RedditDocument:490ba1598c.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/490ba1598c.jpeg",
+      "width": 2360,
+      "height": 1151,
+      "sourceBytes": 331024,
+      "optimizedBytes": 174743,
+      "backgroundBytes": 47172
+    },
+    {
+      "key": "RedditDocument:499f8fba0c.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/499f8fba0c.jpg",
+      "width": 1366,
+      "height": 2048,
+      "sourceBytes": 1067416,
+      "optimizedBytes": 405643,
+      "backgroundBytes": 35635
+    },
+    {
+      "key": "RedditDocument:4b2353731a.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/4b2353731a.png",
+      "width": 960,
+      "height": 1440,
+      "sourceBytes": 2595923,
+      "optimizedBytes": 331051,
+      "backgroundBytes": 41198
+    },
+    {
+      "key": "RedditDocument:4b49748cc1.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/4b49748cc1.jpg",
+      "width": 1024,
+      "height": 690,
+      "sourceBytes": 95225,
+      "optimizedBytes": 100210,
+      "backgroundBytes": 32555
+    },
+    {
+      "key": "RedditDocument:4da5f1ce92.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/4da5f1ce92.jpg",
+      "width": 1020,
+      "height": 1897,
+      "sourceBytes": 168862,
+      "optimizedBytes": 177073,
+      "backgroundBytes": 41456
+    },
+    {
+      "key": "RedditDocument:54af3f5a09.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/54af3f5a09.png",
+      "width": 1058,
+      "height": 1390,
+      "sourceBytes": 337662,
+      "optimizedBytes": 109633,
+      "backgroundBytes": 32069
+    },
+    {
+      "key": "RedditDocument:55520d4886.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/55520d4886.jpg",
+      "width": 950,
+      "height": 1423,
+      "sourceBytes": 242658,
+      "optimizedBytes": 176288,
+      "backgroundBytes": 48525
+    },
+    {
+      "key": "RedditDocument:593542d983.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/593542d983.jpg",
+      "width": 978,
+      "height": 652,
+      "sourceBytes": 295004,
+      "optimizedBytes": 144090,
+      "backgroundBytes": 56615
+    },
+    {
+      "key": "RedditDocument:5a2d5978cb.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/5a2d5978cb.jpg",
+      "width": 4096,
+      "height": 3276,
+      "sourceBytes": 3771024,
+      "optimizedBytes": 302183,
+      "backgroundBytes": 56341
+    },
+    {
+      "key": "RedditDocument:5a455493c2.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/5a455493c2.jpeg",
+      "width": 1080,
+      "height": 2400,
+      "sourceBytes": 819607,
+      "optimizedBytes": 221695,
+      "backgroundBytes": 31996
+    },
+    {
+      "key": "RedditDocument:5dd3bf9531.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/5dd3bf9531.jpg",
+      "width": 1974,
+      "height": 1964,
+      "sourceBytes": 718250,
+      "optimizedBytes": 816728,
+      "backgroundBytes": 63773
+    },
+    {
+      "key": "RedditDocument:5f66d6d75a.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/5f66d6d75a.jpeg",
+      "width": 1440,
+      "height": 1092,
+      "sourceBytes": 149547,
+      "optimizedBytes": 145453,
+      "backgroundBytes": 54598
+    },
+    {
+      "key": "RedditDocument:5fbd8f9e10.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/5fbd8f9e10.jpg",
+      "width": 1500,
+      "height": 1322,
+      "sourceBytes": 448498,
+      "optimizedBytes": 273221,
+      "backgroundBytes": 53964
+    },
+    {
+      "key": "RedditDocument:6153cc647b.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/6153cc647b.png",
+      "width": 1022,
+      "height": 820,
+      "sourceBytes": 693104,
+      "optimizedBytes": 98650,
+      "backgroundBytes": 45017
+    },
+    {
+      "key": "RedditDocument:63a9c408e1.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/63a9c408e1.jpg",
+      "width": 1180,
+      "height": 664,
+      "sourceBytes": 180480,
+      "optimizedBytes": 160627,
+      "backgroundBytes": 44355
+    },
+    {
+      "key": "RedditDocument:67281d8386.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/67281d8386.jpg",
+      "width": 2800,
+      "height": 2800,
+      "sourceBytes": 589204,
+      "optimizedBytes": 447743,
+      "backgroundBytes": 46929
+    },
+    {
+      "key": "RedditDocument:6b38f06a5b.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/6b38f06a5b.jpeg",
+      "width": 1408,
+      "height": 768,
+      "sourceBytes": 373295,
+      "optimizedBytes": 189380,
+      "backgroundBytes": 53907
+    },
+    {
+      "key": "RedditDocument:6eacf604e4.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/6eacf604e4.jpeg",
+      "width": 2439,
+      "height": 1136,
+      "sourceBytes": 242411,
+      "optimizedBytes": 116083,
+      "backgroundBytes": 33102
+    },
+    {
+      "key": "RedditDocument:7077138203.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/7077138203.png",
+      "width": 1261,
+      "height": 1029,
+      "sourceBytes": 524503,
+      "optimizedBytes": 164060,
+      "backgroundBytes": 36952
+    },
+    {
+      "key": "RedditDocument:74f96d3277.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/74f96d3277.jpeg",
+      "width": 1280,
+      "height": 2772,
+      "sourceBytes": 312242,
+      "optimizedBytes": 88886,
+      "backgroundBytes": 33988
+    },
+    {
+      "key": "RedditDocument:756549cf36.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/756549cf36.jpeg",
+      "width": 1206,
+      "height": 2622,
+      "sourceBytes": 282491,
+      "optimizedBytes": 109814,
+      "backgroundBytes": 20320
+    },
+    {
+      "key": "RedditDocument:7806c0c685.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/7806c0c685.jpeg",
+      "width": 8160,
+      "height": 3768,
+      "sourceBytes": 10935186,
+      "optimizedBytes": 274923,
+      "backgroundBytes": 44191
+    },
+    {
+      "key": "RedditDocument:7a4d612ed8.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/7a4d612ed8.jpg",
+      "width": 1242,
+      "height": 1963,
+      "sourceBytes": 218373,
+      "optimizedBytes": 259143,
+      "backgroundBytes": 40371
+    },
+    {
+      "key": "RedditDocument:7bf5ff744b.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/7bf5ff744b.jpg",
+      "width": 2500,
+      "height": 1667,
+      "sourceBytes": 504540,
+      "optimizedBytes": 378154,
+      "backgroundBytes": 43178
+    },
+    {
+      "key": "RedditDocument:800b5998f6.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/800b5998f6.jpg",
+      "width": 1976,
+      "height": 846,
+      "sourceBytes": 214418,
+      "optimizedBytes": 240647,
+      "backgroundBytes": 58297
+    },
+    {
+      "key": "RedditDocument:80c737963f.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/80c737963f.png",
+      "width": 1009,
+      "height": 576,
+      "sourceBytes": 598910,
+      "optimizedBytes": 57738,
+      "backgroundBytes": 45975
+    },
+    {
+      "key": "RedditDocument:8649c662b4.png",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/8649c662b4.png",
+      "width": 1155,
+      "height": 1247,
+      "sourceBytes": 514379,
+      "optimizedBytes": 120917,
+      "backgroundBytes": 32227
+    },
+    {
+      "key": "RedditDocument:885e10f805.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/885e10f805.jpg",
+      "width": 1364,
+      "height": 2640,
+      "sourceBytes": 254620,
+      "optimizedBytes": 202624,
+      "backgroundBytes": 35101
+    },
+    {
+      "key": "RedditDocument:896ba3c0a6.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/896ba3c0a6.jpg",
+      "width": 1824,
+      "height": 3572,
+      "sourceBytes": 397663,
+      "optimizedBytes": 257479,
+      "backgroundBytes": 35354
+    },
+    {
+      "key": "RedditDocument:89b23bd4eb.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/89b23bd4eb.jpeg",
+      "width": 3024,
+      "height": 4032,
+      "sourceBytes": 2597461,
+      "optimizedBytes": 432343,
+      "backgroundBytes": 34074
+    },
+    {
+      "key": "RedditDocument:8feff6e6ff.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/8feff6e6ff.jpg",
+      "width": 2048,
+      "height": 2048,
+      "sourceBytes": 244303,
+      "optimizedBytes": 278280,
+      "backgroundBytes": 38514
+    },
+    {
+      "key": "RedditDocument:94a0a3efa6.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/94a0a3efa6.jpeg",
+      "width": 1920,
+      "height": 1200,
+      "sourceBytes": 142860,
+      "optimizedBytes": 132554,
+      "backgroundBytes": 31472
+    },
+    {
+      "key": "RedditDocument:978a9420b4.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/978a9420b4.jpg",
+      "width": 1125,
+      "height": 1384,
+      "sourceBytes": 153269,
+      "optimizedBytes": 168898,
+      "backgroundBytes": 33112
+    },
+    {
+      "key": "RedditDocument:9b3bd2b37a.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/9b3bd2b37a.jpg",
+      "width": 1170,
+      "height": 2102,
+      "sourceBytes": 158662,
+      "optimizedBytes": 168379,
+      "backgroundBytes": 35399
+    },
+    {
+      "key": "RedditDocument:9fdb2c2a4b.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/9fdb2c2a4b.jpg",
+      "width": 1242,
+      "height": 1108,
+      "sourceBytes": 100630,
+      "optimizedBytes": 102951,
+      "backgroundBytes": 25210
+    },
+    {
+      "key": "RedditDocument:a04aaa7cca.jpg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/a04aaa7cca.jpg",
+      "width": 1125,
+      "height": 779,
+      "sourceBytes": 89797,
+      "optimizedBytes": 100783,
+      "backgroundBytes": 46516
+    },
+    {
+      "key": "RedditDocument:a48343f219.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/a48343f219.jpeg",
+      "width": 1284,
+      "height": 1736,
+      "sourceBytes": 205643,
+      "optimizedBytes": 119492,
+      "backgroundBytes": 28332
+    },
+    {
+      "key": "RedditDocument:a8a8851752.jpeg",
+      "status": "ok",
+      "source": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/a8a8851752.jpeg",
+      "width": 1883,
+      "height": 1453,
+      "sourceBytes": 597977,
+      "optimizedBytes": 149856,
+      "backgroundBytes": 41754
+    }
+  ]
+}

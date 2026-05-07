@@ -1,0 +1,7 @@
+steps:
+  # Build the Lexicon Ingester image
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/$PROJECT_ID/lexicon-ingester:latest', '-f', 'name-map/Dockerfile.lexicon', 'name-map']
+
+images:
+  - 'gcr.io/$PROJECT_ID/lexicon-ingester:latest'

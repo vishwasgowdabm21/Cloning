@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "checked_count": 7,
+  "failures": [],
+  "warnings": [
+    {
+      "timestamp_sec": 52.0,
+      "type": "RedditDocument",
+      "src": "0ad221a0a2.jpg",
+      "role": "document",
+      "status": "warn",
+      "metrics": {
+        "path": "/Users/akshaye/Documents/Claw Bot/epstein-video/public/assets/reddit/0ad221a0a2.jpg",
+        "width": 960,
+        "height": 660,
+        "aspect_ratio": 1.4545,
+        "file_size_bytes": 48051,
+        "mean_luma": 66.77,
+        "gray_variance": 2507.89,
+        "edge_mean": 7.65,
+        "edge_variance": 1168.1
+      },
+      "failures": [],
+      "warnings": [
+        "file size 48051 bytes is below 50000"
+      ]
+    }
+  ]
+}

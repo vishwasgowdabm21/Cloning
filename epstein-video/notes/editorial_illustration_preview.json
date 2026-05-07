@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "caribbean_escape_night",
+    "asset": "editorial/caribbean_escape_night.png",
+    "headline": "She tried the water.",
+    "subtext": "A restrained, non-graphic opening illustration for attempted escape.",
+    "kicker": "Narrated Reconstruction",
+    "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. Calm Caribbean shoreline at dusk, distant lone teenage silhouette near the water, moonlit sea, respectful distance, isolation and uncertainty, documentary reconstruction, no facial detail, no text."
+  },
+  {
+    "slug": "fbi_hangup",
+    "asset": "editorial/fbi_hangup.png",
+    "headline": "The call ended. The machine kept going.",
+    "subtext": "Use a stylized bureaucratic image instead of another unrelated screenshot.",
+    "kicker": "Institutional Failure",
+    "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. A lonely desk phone and anonymous federal office corridor, fluorescent light, paperwork, institutional indifference, cold shadows, no text."
+  }
+]

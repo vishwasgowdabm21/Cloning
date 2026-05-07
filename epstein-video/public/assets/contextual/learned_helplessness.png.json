@@ -1,0 +1,53 @@
+{
+  "slug": "learned_helplessness",
+  "query": "learned helplessness experiment",
+  "kind": "concept",
+  "role": "document",
+  "match": [
+    "learned helplessness",
+    "inescapable trauma",
+    "escape fails",
+    "dogs",
+    "cage",
+    "shocks"
+  ],
+  "max_uses": 2,
+  "notes": "",
+  "avoid": [],
+  "provider": "openverse",
+  "title": "Shuttle Box Dog Orange",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Shuttle_Box_Dog_Orange.png",
+  "landing_url": "https://commons.wikimedia.org/w/index.php?curid=77570421",
+  "license": "by",
+  "attribution": "\"Shuttle Box Dog Orange\" by Rose M. Spielman, PhD is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+  "file_name": "learned_helplessness.png",
+  "pre_score": 49.09,
+  "final_score": 89.09,
+  "quality": {
+    "status": "ok",
+    "role": "document",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_m5akjlz9/learned_helplessness_3.png",
+      "width": 1084,
+      "height": 730,
+      "aspect_ratio": 1.4849,
+      "file_size_bytes": 576312,
+      "mean_luma": 203.68,
+      "gray_variance": 3303.68,
+      "edge_mean": 11.33,
+      "edge_variance": 1624.98
+    },
+    "failures": [],
+    "warnings": []
+  },
+  "vision_review": {
+    "notes": "**Image Analysis**\n\n* **usable**: true\n* **subject**: The image depicts a dog in a shuttle box, which is a device used to study learned helplessness. The dog is shown attempting to escape from the box by jumping over a barrier, but it is unclear whether the dog is successful or not.\n* **match_strength**: strong\n* **documentary_fit**: 90\n* **text_heavy**: low\n* **poster_scan_risk**: low\n* **low_tru",
+    "score_adjustment": 0.0
+  },
+  "selection_reason": {
+    "pre_score": 49.09,
+    "duplicate_penalty": 0.0,
+    "quality_status": "ok",
+    "vision_score_adjustment": 0.0
+  }
+}

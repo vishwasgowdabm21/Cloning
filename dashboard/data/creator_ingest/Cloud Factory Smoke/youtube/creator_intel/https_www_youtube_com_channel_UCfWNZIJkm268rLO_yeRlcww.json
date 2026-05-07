@@ -1,0 +1,262 @@
+{
+  "creator": "https://www.youtube.com/channel/UCfWNZIJkm268rLO_yeRlcww",
+  "videos_analyzed": 2,
+  "transcript_count": 2,
+  "avg_title_length": 68.5,
+  "question_title_ratio": 0.0,
+  "number_title_ratio": 0.5,
+  "colon_title_ratio": 0.0,
+  "all_caps_title_ratio": 0.0,
+  "avg_transcript_words": 2926.5,
+  "top_title_words": [
+    [
+      "just",
+      2
+    ],
+    [
+      "did",
+      2
+    ],
+    [
+      "something",
+      2
+    ],
+    [
+      "iran",
+      2
+    ],
+    [
+      "israel",
+      1
+    ],
+    [
+      "out",
+      1
+    ],
+    [
+      "this",
+      1
+    ],
+    [
+      "world",
+      1
+    ],
+    [
+      "entire",
+      1
+    ],
+    [
+      "leadership",
+      1
+    ],
+    [
+      "evaporated",
+      1
+    ],
+    [
+      "stealth",
+      1
+    ],
+    [
+      "bombers",
+      1
+    ],
+    [
+      "huge",
+      1
+    ]
+  ],
+  "top_title_phrases": [
+    [
+      "just did",
+      2
+    ],
+    [
+      "did something",
+      2
+    ],
+    [
+      "just did something",
+      2
+    ],
+    [
+      "israel just",
+      1
+    ],
+    [
+      "something out",
+      1
+    ],
+    [
+      "out this",
+      1
+    ],
+    [
+      "this world",
+      1
+    ],
+    [
+      "world iran",
+      1
+    ],
+    [
+      "iran entire",
+      1
+    ],
+    [
+      "entire leadership",
+      1
+    ],
+    [
+      "leadership evaporated",
+      1
+    ],
+    [
+      "israel just did",
+      1
+    ],
+    [
+      "did something out",
+      1
+    ],
+    [
+      "something out this",
+      1
+    ],
+    [
+      "out this world",
+      1
+    ],
+    [
+      "this world iran",
+      1
+    ],
+    [
+      "world iran entire",
+      1
+    ],
+    [
+      "iran entire leadership",
+      1
+    ],
+    [
+      "entire leadership evaporated",
+      1
+    ],
+    [
+      "stealth bombers",
+      1
+    ]
+  ],
+  "top_description_tokens": [
+    [
+      "free",
+      4
+    ],
+    [
+      "https",
+      4
+    ],
+    [
+      "substack",
+      4
+    ],
+    [
+      "watch",
+      2
+    ],
+    [
+      "censor",
+      2
+    ],
+    [
+      "videos",
+      2
+    ],
+    [
+      "basicsinsider",
+      2
+    ],
+    [
+      "join",
+      2
+    ],
+    [
+      "geopolitical",
+      2
+    ],
+    [
+      "analysis",
+      2
+    ],
+    [
+      "businessbasics1",
+      2
+    ],
+    [
+      "sign",
+      2
+    ],
+    [
+      "daily",
+      2
+    ],
+    [
+      "geopolitics",
+      2
+    ],
+    [
+      "newsletter",
+      2
+    ]
+  ],
+  "top_tags": [],
+  "sample_hooks": [
+    "Israel just killed 50 Iranian leaders in a single strike. They were hiding in a bunker that was directly under the compound where Hamina died. Their thinking was simple. They believed that no one would expect them to ret",
+    "American bombers are destroying Iran's missile stockpiles and destroying the factories that are making the missiles. That means Iran is losing what they have right now and they're losing the ability to build more. This i"
+  ],
+  "videos": [
+    {
+      "type": "youtube_transcript",
+      "video_id": "433WpBbtZek",
+      "title": "Israel Just Did Something so OUT OF THIS WORLD… Iran’s Entire Leadership EVAPORATED",
+      "url": "https://youtube.com/watch?v=433WpBbtZek",
+      "description": "Watch Censor-Free Videos: https://basicsinsider.com/\n\nJoin our substack for Geopolitical analysis: https://substack.com/@businessbasics1\n\nSign up for our FREE Daily Geopolitics Newsletter:...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/channel/UCfWNZIJkm268rLO_yeRlcww",
+      "published": "8 hours ago",
+      "views": "299,419 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 17785,
+      "file": "/Users/akshaye/Documents/Claw Bot/dashboard/data/creator_ingest/Cloud Factory Smoke/youtube/Israel Just Did Something so OUT OF THIS WORLD… Iran’s Entire Leadership EVAPORA.txt",
+      "method": "yt-dlp",
+      "preview": "Israel just killed 50 Iranian leaders in\na single strike. They were hiding in a\nbunker that was directly under the\ncompound where Hamina died. Their\nthinking was simple. They believed that\nno one would expect them to return to\nwhere the war started. Unfortunately,\nthey were wrong and they paid dearly for\nthat mistake. 50 officials dead in 50\nseconds. Here's the clip of the strike\nthat the Israeli ",
+      "transcript_word_count": 3117,
+      "_timestamp": "2026-03-07T14:33:36.352101",
+      "_agent": "youtube"
+    },
+    {
+      "type": "youtube_transcript",
+      "video_id": "knLZOVh3jWs",
+      "title": "US B-2 Stealth Bombers Just Did Something HUGE to Iran",
+      "url": "https://youtube.com/watch?v=knLZOVh3jWs",
+      "description": "Watch Censor-Free Videos: https://basicsinsider.com/\n\nJoin our substack for Geopolitical analysis: https://substack.com/@businessbasics1\n\nSign up for our FREE Daily Geopolitics Newsletter:...",
+      "channel": "",
+      "channel_url": "https://www.youtube.com/channel/UCfWNZIJkm268rLO_yeRlcww",
+      "published": "12 hours ago",
+      "views": "167,426 views",
+      "view_count": null,
+      "duration": null,
+      "tags": [],
+      "chars": 16203,
+      "file": "/Users/akshaye/Documents/Claw Bot/dashboard/data/creator_ingest/Cloud Factory Smoke/youtube/US B-2 Stealth Bombers Just Did Something HUGE to Iran.txt",
+      "method": "yt-dlp",
+      "preview": "American\nbombers are destroying Iran's missile\nstockpiles and destroying the factories\nthat are making the missiles. That means\nIran is losing what they have right now\nand they're losing the ability to build\nmore. This is exactly why the B2 Spirit\nhas become Iran's worst nightmare. Let\nme show you. But first, let's hear from\nCentral Command's Admiral Cooper on\nexactly how much damage these bombers",
+      "transcript_word_count": 2736,
+      "_timestamp": "2026-03-07T14:33:39.302119",
+      "_agent": "youtube"
+    }
+  ]
+}

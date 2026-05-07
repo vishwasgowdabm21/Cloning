@@ -1,0 +1,202 @@
+[
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/36865365/pexels-photo-36865365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "6558b19df963.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/6558b19df963.jpeg",
+    "size_bytes": 406733,
+    "hash": "6558b19df963",
+    "_timestamp": "2026-04-08T18:27:51.697643",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/15374089/pexels-photo-15374089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "d19673803a6b.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/d19673803a6b.jpeg",
+    "size_bytes": 262867,
+    "hash": "d19673803a6b",
+    "_timestamp": "2026-04-08T18:27:51.856926",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/12624391/pexels-photo-12624391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "f3df2c5ba9d7.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/f3df2c5ba9d7.jpeg",
+    "size_bytes": 223414,
+    "hash": "f3df2c5ba9d7",
+    "_timestamp": "2026-04-08T18:27:51.884405",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/28860364/pexels-photo-28860364.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "f3b719d7906c.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/f3b719d7906c.jpeg",
+    "size_bytes": 240957,
+    "hash": "f3b719d7906c",
+    "_timestamp": "2026-04-08T18:27:52.227815",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/32192795/pexels-photo-32192795.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "1d7e8a357805.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/1d7e8a357805.jpeg",
+    "size_bytes": 160617,
+    "hash": "1d7e8a357805",
+    "_timestamp": "2026-04-08T18:27:52.251202",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/35069718/pexels-photo-35069718.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "59401bd08b25.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/59401bd08b25.jpeg",
+    "size_bytes": 135602,
+    "hash": "59401bd08b25",
+    "_timestamp": "2026-04-08T18:27:52.322211",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/32890262/pexels-photo-32890262.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "61fae9721b69.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/61fae9721b69.jpeg",
+    "size_bytes": 236916,
+    "hash": "61fae9721b69",
+    "_timestamp": "2026-04-08T18:27:52.487439",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/29948587/pexels-photo-29948587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "beeab7b63a86.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/beeab7b63a86.jpeg",
+    "size_bytes": 187889,
+    "hash": "beeab7b63a86",
+    "_timestamp": "2026-04-08T18:27:52.648683",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/28451445/pexels-photo-28451445.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "fe9ad850872a.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/fe9ad850872a.jpeg",
+    "size_bytes": 322273,
+    "hash": "fe9ad850872a",
+    "_timestamp": "2026-04-08T18:27:52.706320",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/12110295/pexels-photo-12110295.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "39d31e1b9a8a.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/39d31e1b9a8a.jpeg",
+    "size_bytes": 131611,
+    "hash": "39d31e1b9a8a",
+    "_timestamp": "2026-04-08T18:27:52.943637",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/11542289/pexels-photo-11542289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "dbb98e298ff6.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/dbb98e298ff6.jpeg",
+    "size_bytes": 257804,
+    "hash": "dbb98e298ff6",
+    "_timestamp": "2026-04-08T18:27:53.275936",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/18862924/pexels-photo-18862924.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "b8917aef33cc.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/b8917aef33cc.jpeg",
+    "size_bytes": 233051,
+    "hash": "b8917aef33cc",
+    "_timestamp": "2026-04-08T18:27:53.455846",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/14864938/pexels-photo-14864938.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "3efc12c31905.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/3efc12c31905.jpeg",
+    "size_bytes": 287523,
+    "hash": "3efc12c31905",
+    "_timestamp": "2026-04-08T18:27:53.486590",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/2761866/pexels-photo-2761866.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "cbddb1670634.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/cbddb1670634.jpeg",
+    "size_bytes": 182161,
+    "hash": "cbddb1670634",
+    "_timestamp": "2026-04-08T18:27:53.529071",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/19685642/pexels-photo-19685642.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "f8af8b89deb3.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/f8af8b89deb3.jpeg",
+    "size_bytes": 211019,
+    "hash": "f8af8b89deb3",
+    "_timestamp": "2026-04-08T18:27:53.552734",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/16632531/pexels-photo-16632531.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "05101ea5f7e1.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/05101ea5f7e1.jpeg",
+    "size_bytes": 569956,
+    "hash": "05101ea5f7e1",
+    "_timestamp": "2026-04-08T18:27:53.758508",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/34025818/pexels-photo-34025818.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "47aba4f10ac3.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/47aba4f10ac3.jpeg",
+    "size_bytes": 208778,
+    "hash": "47aba4f10ac3",
+    "_timestamp": "2026-04-08T18:27:54.199546",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/10832999/pexels-photo-10832999.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "e9e1d58d0b41.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/e9e1d58d0b41.jpeg",
+    "size_bytes": 211890,
+    "hash": "e9e1d58d0b41",
+    "_timestamp": "2026-04-08T18:27:54.536434",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/36552071/pexels-photo-36552071.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "73077a586705.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/73077a586705.jpeg",
+    "size_bytes": 404041,
+    "hash": "73077a586705",
+    "_timestamp": "2026-04-08T18:27:54.787051",
+    "_agent": "image"
+  },
+  {
+    "type": "image",
+    "source_url": "https://images.pexels.com/photos/13206269/pexels-photo-13206269.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "filename": "aa16728193a8.jpeg",
+    "filepath": "/Users/akshaye/Documents/Claw Bot/research-agents/output/BoJack Horseman/image/images/aa16728193a8.jpeg",
+    "size_bytes": 208625,
+    "hash": "aa16728193a8",
+    "_timestamp": "2026-04-08T18:27:55.062989",
+    "_agent": "image"
+  }
+]

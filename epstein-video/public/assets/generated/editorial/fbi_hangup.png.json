@@ -1,0 +1,8 @@
+{
+  "asset": "editorial/fbi_hangup.png",
+  "prompt": "16:9 restrained documentary illustration, graphite pencil and ink wash, muted sepia and ash-gray palette, natural paper grain, cinematic shadows, editorial realism, non-graphic, tasteful, no text. A lonely desk phone and anonymous federal office corridor, fluorescent light, paperwork, institutional indifference, cold shadows, no text.",
+  "headline": "The call ended. The machine kept going.",
+  "subtext": "Use a stylized bureaucratic image instead of another unrelated screenshot.",
+  "kicker": "Institutional Failure",
+  "endpoint": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-schnell"
+}

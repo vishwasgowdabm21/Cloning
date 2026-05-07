@@ -1,0 +1,78 @@
+{
+  "topic": "BoJack Horseman",
+  "enabled_agents": [
+    "reddit",
+    "youtube",
+    "image"
+  ],
+  "enabled_analysis": [
+    "vision",
+    "analyst",
+    "script_writer"
+  ],
+  "timeout_seconds": 600,
+  "run_analyst": true,
+  "subreddits": [
+    "BoJackHorseman",
+    "netflix",
+    "television",
+    "TrueOffMyChest",
+    "CharacterRant"
+  ],
+  "max_posts_per_sub": 30,
+  "sort_by": "relevance",
+  "time_filter": "all",
+  "include_comments": true,
+  "max_comments_per_post": 10,
+  "urls": [
+    "https://en.wikipedia.org/wiki/BoJack_Horseman",
+    "https://en.wikipedia.org/wiki/BoJack_Horseman_(character)"
+  ],
+  "search_queries": [
+    "BoJack Horseman depression analysis explained",
+    "BoJack Horseman why it matters psychological breakdown",
+    "BoJack Horseman most impactful episodes explained",
+    "BoJack Horseman ending meaning",
+    "BoJack Horseman character arc trauma"
+  ],
+  "max_search_results": 10,
+  "max_page_chars": 15000,
+  "youtube_channels": [
+    "https://www.youtube.com/@nerdwriter1",
+    "https://www.youtube.com/@SnapeCritic"
+  ],
+  "youtube_videos": [],
+  "max_videos_per_channel": 20,
+  "youtube_keywords": [
+    "bojack horseman analysis",
+    "bojack horseman explained",
+    "bojack horseman depression",
+    "bojack horseman ending",
+    "bojack horseman why it matters",
+    "bojack horseman best moments",
+    "bojack horseman character breakdown"
+  ],
+  "youtube_sub_lang": "en",
+  "image_urls": [],
+  "image_scrape_pages": [],
+  "search_images": true,
+  "max_images": 20,
+  "email_search_terms": [],
+  "email_folders": [
+    "INBOX"
+  ],
+  "max_emails": 0,
+  "email_days_back": 90,
+  "vision_model": "meta/llama-3.2-90b-vision-instruct",
+  "vision_analyze_downloaded": true,
+  "analyst_chunk_chars": 12000,
+  "analyst_prompt": "Focus on: BoJack's psychological arc, the show's exploration of depression and trauma, key character relationships, the most emotionally resonant episodes, and what makes the show's storytelling so impactful and unique for animation.",
+  "script_research_model": "meta/llama-3.3-70b-instruct",
+  "script_creative_model": "meta/llama-3.3-70b-instruct",
+  "script_reasoning_model": "meta/llama-3.3-70b-instruct",
+  "script_word_count": 4500,
+  "script_style": "cinematic video essay",
+  "script_tone": "reflective, emotionally intelligent, sharp, literary, deeply human",
+  "script_brief": "A cinematic video essay about BoJack Horseman \u2014 the animated show that changed how we talk about depression, self-destruction, and the lies we tell ourselves. Explore why BoJack resonates so deeply, dissect the most powerful moments and episodes, analyze the show's unique narrative techniques, and articulate what it says about fame, trauma, and healing. Target audience: young adults who loved the show and want to understand why it hit so hard.",
+  "script_request_timeout_sec": 180
+}

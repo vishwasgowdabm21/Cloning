@@ -1,0 +1,422 @@
+[
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/e40dbe1a3fd4.jpeg",
+    "filename": "e40dbe1a3fd4.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523435",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/42d57e9cdaba.jpeg",
+    "filename": "42d57e9cdaba.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523449",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/e15ab3a04403.jpeg",
+    "filename": "e15ab3a04403.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523459",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/5f0de4683d00.jpeg",
+    "filename": "5f0de4683d00.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523468",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/39c6c07182b1.jpeg",
+    "filename": "39c6c07182b1.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523477",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/0f2b7525bcb6.jpeg",
+    "filename": "0f2b7525bcb6.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523486",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/4497caa58e34.jpeg",
+    "filename": "4497caa58e34.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523495",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/ad9bc88214b6.jpeg",
+    "filename": "ad9bc88214b6.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523504",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/576707a89981.jpeg",
+    "filename": "576707a89981.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523512",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/4ae5c5947e03.jpeg",
+    "filename": "4ae5c5947e03.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523521",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/ec06acd0035b.jpeg",
+    "filename": "ec06acd0035b.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523530",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/74b7cf681fc5.jpeg",
+    "filename": "74b7cf681fc5.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523538",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/444d9e13c557.jpeg",
+    "filename": "444d9e13c557.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523547",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/9acc457bf69b.jpg",
+    "filename": "9acc457bf69b.jpg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523556",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/4536bc585ad5.jpeg",
+    "filename": "4536bc585ad5.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523564",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/cf84a82a0926.jpeg",
+    "filename": "cf84a82a0926.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523573",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/d30a8f6a06ab.jpeg",
+    "filename": "d30a8f6a06ab.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523582",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/89a0da741103.jpeg",
+    "filename": "89a0da741103.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523590",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/dbd28bb1c84c.jpeg",
+    "filename": "dbd28bb1c84c.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523599",
+    "_agent": "vision"
+  },
+  {
+    "type": "image_analysis",
+    "image_path": "/Users/akshaye/Documents/Claw Bot/projects/bojack_horseman_the_performance_29e6b1/assets/horse depression loneliness empty room Hollywood/image/images/dbb20081f55e.jpeg",
+    "filename": "dbb20081f55e.jpeg",
+    "analysis": "",
+    "structured": {
+      "documentary_score": 5,
+      "evidence_value": "medium",
+      "clutter": "low",
+      "human_presence": "unknown",
+      "usable": true
+    },
+    "caption": "",
+    "tags": [],
+    "best_use": "background",
+    "documentary_score": 5,
+    "evidence_value": "medium",
+    "usable": true,
+    "_timestamp": "2026-03-27T12:41:31.523608",
+    "_agent": "vision"
+  }
+]

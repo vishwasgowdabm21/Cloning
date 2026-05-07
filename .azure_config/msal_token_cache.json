@@ -1,0 +1,63 @@
+{
+    "AccessToken": {
+        "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad-login.microsoftonline.com-accesstoken-04b07795-8ddb-461a-bbee-02f9e1bf7b46-4cc68eaa-6de1-405c-864c-4527719bc0e1-https://management.core.windows.net//.default https://management.core.windows.net//user_impersonation": {
+            "credential_type": "AccessToken",
+            "secret": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6InNNMV95QXhWOEdWNHlOLUI2ajJ4em1pazVBbyIsImtpZCI6InNNMV95QXhWOEdWNHlOLUI2ajJ4em1pazVBbyJ9.eyJhdWQiOiJodHRwczovL21hbmFnZW1lbnQuY29yZS53aW5kb3dzLm5ldC8iLCJpc3MiOiJodHRwczovL3N0cy53aW5kb3dzLm5ldC80Y2M2OGVhYS02ZGUxLTQwNWMtODY0Yy00NTI3NzE5YmMwZTEvIiwiaWF0IjoxNzcyNTY1MzQ0LCJuYmYiOjE3NzI1NjUzNDQsImV4cCI6MTc3MjU3MDc2MiwiYWNyIjoiMSIsImFjcnMiOlsicDEiXSwiYWlvIjoiQVpRQWEvOGJBQUFBQjh6Z3hnS1ZnbUU3RHFDbElmM3ZXNDVuZk42OVptRCtTMGRDUllWMkRrSGdvTTRPQjVHUzluWHVGUmpSS0kyTStOMEUwbHYzbG8zL2l1dnQxN1l0c293N1JlT0hoemE0c0svaFFGR1NNdjQvL0hxOG9lU3M3K2FnTXVCZk9mdTR3UjV2cWJxdk5hODFQck5rNS9qdTZvOWdDNjZVOEZ5cUFHZVd0TVVISjFNYWxZYVk0Wno1K3RCeE5jSHQ0MTVzIiwiYWx0c2VjaWQiOiIxOmxpdmUuY29tOjAwMDM0MDAyQTNGRTYwMTgiLCJhbXIiOlsicHdkIiwibWZhIl0sImFwcGlkIjoiMDRiMDc3OTUtOGRkYi00NjFhLWJiZWUtMDJmOWUxYmY3YjQ2IiwiYXBwaWRhY3IiOiIwIiwiZW1haWwiOiJha3NoYXlAZmluZnVuLmNsdWIiLCJmYW1pbHlfbmFtZSI6IkJhZGlnZXIiLCJnaXZlbl9uYW1lIjoiQWtzaGF5IiwiZ3JvdXBzIjpbIjk1ODE5YWNjLWJkZGUtNDg4Ny04MjFlLTFlY2Y1ODBhNjZhYSJdLCJpZHAiOiJsaXZlLmNvbSIsImlkdHlwIjoidXNlciIsImlwYWRkciI6IjI0MDE6NDkwMDoxY2I4OjRjYWM6NTgzMzo3YzEwOmQxMWI6MTVlZSIsIm5hbWUiOiJBa3NoYXkgQmFkaWdlciIsIm9pZCI6ImU2OGVlYTUxLWNjZGUtNGVmOS1hNDVlLTI3ODRiZDUwMTJlNiIsInB1aWQiOiIxMDAzMjAwNTlFQ0MxOTQ1IiwicmgiOiIxLkFiNEFxbzdHVE9GdFhFQ0dURVVuY1p2QTRVWklmM2tBdXRkUHVrUGF3ZmoyTUJNQUFGZS1BQS4iLCJzY3AiOiJ1c2VyX2ltcGVyc29uYXRpb24iLCJzaWQiOiIwMDJlNDNkYS0zOTMxLTM2NWUtZDgzOC1jNjUwNjQ5OTNmZGEiLCJzdWIiOiJwSVFoREItNHkyWGRnMklYMDdIcmx5MHF3X2JNenkwa2tDQ1BtY2ZNcVhvIiwidGlkIjoiNGNjNjhlYWEtNmRlMS00MDVjLTg2NGMtNDUyNzcxOWJjMGUxIiwidW5pcXVlX25hbWUiOiJsaXZlLmNvbSNha3NoYXlAZmluZnVuLmNsdWIiLCJ1dGkiOiJWUG5qRW1wUF9FYUw1a05OcjI4dEFBIiwidmVyIjoiMS4wIiwid2lkcyI6WyI2MmU5MDM5NC02OWY1LTQyMzctOTE5MC0wMTIxNzcxNDVlMTAiLCJiNzlmYmY0ZC0zZWY5LTQ2ODktODE0My03NmIxOTRlODU1MDkiXSwieG1zX2FjdF9mY3QiOiIzIDUiLCJ4bXNfZWRvdiI6dHJ1ZSwieG1zX2Z0ZCI6IkEtWm05OVoxNHZpdkdzRU9nUFpsaFdLYm9pWlY5ZHI1NElNczBxU2ZCMU1CWVhOcFlYTnZkWFJvWldGemRDMWtjMjF6IiwieG1zX2lkcmVsIjoiNiAxIiwieG1zX3N1Yl9mY3QiOiIzIDE2IiwieG1zX3RjZHQiOjE3NzI1NDAwNzl9.aEGxuoqHGejSwu-lhktnRCPLoP8CvmY9ir6wH4iRjXkQv6MMYyifXBOQz6dKGAaRbIoWhmIUtXaVj_cHXeSqcZbDjOm6YELSNE4dICDfXYnmn4aOoFaz9-OBWnnEx61xgPagKki-hgPsHEhWtLIvNE1Tzd4e9li4CUBU6KVRzjdboXdquzklT_If5hZ1MbNJF3xJv5cbl7tA8ChhM_G-eBGD2gZWWhioYOlEbg_3q9fenJOV13z-PKm3lVRoIwZaDr0ipbxoVx5jLqOlH1NvKKbk8Xok2pkG4BMr1UDj5a7xdeD4B0QM2nWT2bJ-KDVYoiel3Cd7t9fs83jH9Op20w",
+            "home_account_id": "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad",
+            "environment": "login.microsoftonline.com",
+            "client_id": "04b07795-8ddb-461a-bbee-02f9e1bf7b46",
+            "target": "https://management.core.windows.net//.default https://management.core.windows.net//user_impersonation",
+            "realm": "4cc68eaa-6de1-405c-864c-4527719bc0e1",
+            "token_type": "Bearer",
+            "cached_at": "1772565646",
+            "expires_on": "1772570763",
+            "extended_expires_on": "1772570763"
+        }
+    },
+    "Account": {
+        "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad-login.microsoftonline.com-organizations": {
+            "home_account_id": "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad",
+            "environment": "login.microsoftonline.com",
+            "realm": "organizations",
+            "local_account_id": "PaXtnHVsVFJcCkY1YeBCdJcK0769PajwZh44okwKI-U",
+            "username": "akshay@finfun.club",
+            "authority_type": "MSSTS",
+            "account_source": "authorization_code"
+        }
+    },
+    "IdToken": {
+        "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad-login.microsoftonline.com-idtoken-04b07795-8ddb-461a-bbee-02f9e1bf7b46-organizations-": {
+            "credential_type": "IdToken",
+            "secret": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6InNNMV95QXhWOEdWNHlOLUI2ajJ4em1pazVBbyJ9.eyJhdWQiOiIwNGIwNzc5NS04ZGRiLTQ2MWEtYmJlZS0wMmY5ZTFiZjdiNDYiLCJpc3MiOiJodHRwczovL2xvZ2luLm1pY3Jvc29mdG9ubGluZS5jb20vZjhjZGVmMzEtYTMxZS00YjRhLTkzZTQtNWY1NzFlOTEyNTVhL3YyLjAiLCJpYXQiOjE3NzI1NDMxMTEsIm5iZiI6MTc3MjU0MzExMSwiZXhwIjoxNzcyNTQ3MDExLCJhaW8iOiJBY1FBTy84YkFBQUFBWVNGK20reGIralU3RGt5dTFXcy85eFhidHJKUEREWk9xQ2hJSmthMXJjNXBvZWxRRzdrTWdHOWhMMUNQTXhCd0pselNmakZJbDIvNzRMVFZuVy9zbzgwSUFDNjZZblFLamhWbEczMmI1RVZvSjRNem43OHZMQzVOVEZ4T1ZGSERsOHFKRlo1b24vWkVEdDJObXJMcFhNRTdObW1jc1JDdHNzendZQWNnUEErM1UvdHZyUFlGL2xDaWZ6bzhjZG90d0ZRUklZMnJqTFAwQStRMXlmRE8va1h3ZURtbXZMS3FKcFRKSkxhOGFXRmFOdE5zRzRsYy9BUjBqYTA0ekNIIiwiaWRwIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvOTE4ODA0MGQtNmM2Ny00YzViLWIxMTItMzZhMzA0YjY2ZGFkLyIsImlkdHlwIjoidXNlciIsIm5vbmNlIjoiMGY4ZGNlYTdhNzU2NTUzZDkyOTFhMWNhMzBkNTdlYjI4MGI3YjE4MWMzNjVjMDdiYTg4NTE4Y2I5ZTU2NTA5YiIsInByZWZlcnJlZF91c2VybmFtZSI6ImFrc2hheUBmaW5mdW4uY2x1YiIsInJoIjoiMS5BYjRBTWVfTi1CNmpTa3VUNUY5WEhwRWxXcFYzc0FUYmpScEd1LTRDLWVHX2UwWUFBT2ktQUEuIiwic2lkIjoiMDAyZTQzZGEtMzkzMS0zNjVlLWQ4MzgtYzY1MDY0OTkzZmRhIiwic3ViIjoiUGFYdG5IVnNWRkpjQ2tZMVllQkNkSmNLMDc2OVBhandaaDQ0b2t3S0ktVSIsInRpZCI6ImY4Y2RlZjMxLWEzMWUtNGI0YS05M2U0LTVmNTcxZTkxMjU1YSIsInV0aSI6IjU3c0N0eUdxZUUtcGQ4d001SXNiQUEiLCJ2ZXIiOiIyLjAiLCJ4bXNfaWRyZWwiOiIyIDE1In0.VYAE9FtOCeW74CgPN6Y0alyE6POqnlL-704P8XN77By_4FY32idwqnqaDKp5ZWPDWHaWLzpZlfthgeSQqpf4RoYZ-8jmGPC3UtWo6XaESt83s8SY7cjtEyc1kua57oVPENsPog-amArKNDtxNGnYKnyB8clQGC5pXDBqlSN_fNr1VwU2HQZbm7T6f19KOb7xGS0fVlYQLkRFedGINFY7vdNziqB99WZFJbklCXNcw3zNVUrApLpupN9QYBawm2yHXTztfyNBdoTobUKyL9Su6OkYplT0x_tEqU8WuF5djQX07lMzBo6i9uYriEGknYKUOi5kYhtT5XdamcnUpR-J8Q",
+            "home_account_id": "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad",
+            "environment": "login.microsoftonline.com",
+            "realm": "organizations",
+            "client_id": "04b07795-8ddb-461a-bbee-02f9e1bf7b46"
+        },
+        "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad-login.microsoftonline.com-idtoken-04b07795-8ddb-461a-bbee-02f9e1bf7b46-4cc68eaa-6de1-405c-864c-4527719bc0e1-": {
+            "credential_type": "IdToken",
+            "secret": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6InNNMV95QXhWOEdWNHlOLUI2ajJ4em1pazVBbyJ9.eyJhdWQiOiIwNGIwNzc5NS04ZGRiLTQ2MWEtYmJlZS0wMmY5ZTFiZjdiNDYiLCJpc3MiOiJodHRwczovL2xvZ2luLm1pY3Jvc29mdG9ubGluZS5jb20vNGNjNjhlYWEtNmRlMS00MDVjLTg2NGMtNDUyNzcxOWJjMGUxL3YyLjAiLCJpYXQiOjE3NzI1NjUzNDQsIm5iZiI6MTc3MjU2NTM0NCwiZXhwIjoxNzcyNTY5MjQ0LCJhaW8iOiJBY1FBTy84YkFBQUFLTFhVUUs0aEpTRWFGTXRoWHprR083bng1M2pFdk5USTNmWitZTnFTanBMZzRhMWxtZkxJNmpZVjRtcFZlRVVtRFlRMTFrS001RGg5UkhOR2ljUlJFS29aTE5mV2pCc0FzYkdScTBUbkFWL0JPTzg2VGN4em1wMkJCb1RtUHVwMHBIeUhCM3NKT2U5ZnVBei91WVlJQThiU3NsYzVDY3o2VHZLMzAwdWdHODcvTWNLVDZEQ2pmQkZCcUFuK0RNcDd2LzUzQ1JmQ3F2cXFqRDNudGZNNGNCTm9HUS9pZ2Z6WFYrbVdUWSs2UCtNbUI0K1VISnBnM0JxSkpOWHNaQ2hxIiwiaWRwIjoiaHR0cHM6Ly9zdHMud2luZG93cy5uZXQvOTE4ODA0MGQtNmM2Ny00YzViLWIxMTItMzZhMzA0YjY2ZGFkLyIsImlkdHlwIjoidXNlciIsIm5hbWUiOiJBa3NoYXkgQmFkaWdlciIsIm5vbmNlIjoiMGY4ZGNlYTdhNzU2NTUzZDkyOTFhMWNhMzBkNTdlYjI4MGI3YjE4MWMzNjVjMDdiYTg4NTE4Y2I5ZTU2NTA5YiIsIm9pZCI6ImU2OGVlYTUxLWNjZGUtNGVmOS1hNDVlLTI3ODRiZDUwMTJlNiIsInByZWZlcnJlZF91c2VybmFtZSI6ImFrc2hheUBmaW5mdW4uY2x1YiIsInB1aWQiOiIxMDAzMjAwNTlFQ0MxOTQ1IiwicmgiOiIxLkFiNEFxbzdHVE9GdFhFQ0dURVVuY1p2QTRaVjNzQVRialJwR3UtNEMtZUdfZTBZQUFGZS1BQS4iLCJzaWQiOiIwMDJlNDNkYS0zOTMxLTM2NWUtZDgzOC1jNjUwNjQ5OTNmZGEiLCJzdWIiOiJQYVh0bkhWc1ZGSmNDa1kxWWVCQ2RKY0swNzY5UGFqd1poNDRva3dLSS1VIiwidGlkIjoiNGNjNjhlYWEtNmRlMS00MDVjLTg2NGMtNDUyNzcxOWJjMGUxIiwidXRpIjoiVlBuakVtcFBfRWFMNWtOTnIyOHRBQSIsInZlciI6IjIuMCIsInhtc19pZHJlbCI6IjI4IDEifQ.n0VYp0s7QozYBmwlspEkXWvwaIrdUAMBgNf9KWehe3k4MZT-qBnCh_-34SDHWJVHohRRrxMt8dQqh-yo4ahO5bM0CwLO_Fh6GUsbPNGt1AiS1sn-eD3xIaTwPLpWWyucn0gM60a8p9UPejIg3Z1pIEUr0Y2HknY8Mm5b7_O8FaugwD8E9CzjRd5MhwONEtexqAQ48jx8VNRSQ_T9TF_c-gZ2t41ifRMFLPC7MFkVrjCcBafD9CmtffdWjX6NZ3dl0VOC57zHaAKIFFTg5dzmswB5cdXcglLofBn_31Pcm3TZCQ2lqep5XQ_2aJ86oWJUyTAG4ecC8FBBwMIlTTx7qg",
+            "home_account_id": "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad",
+            "environment": "login.microsoftonline.com",
+            "realm": "4cc68eaa-6de1-405c-864c-4527719bc0e1",
+            "client_id": "04b07795-8ddb-461a-bbee-02f9e1bf7b46"
+        }
+    },
+    "RefreshToken": {
+        "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad-login.microsoftonline.com-refreshtoken-04b07795-8ddb-461a-bbee-02f9e1bf7b46--https://management.core.windows.net//.default https://management.core.windows.net//user_impersonation": {
+            "credential_type": "RefreshToken",
+            "secret": "1.Ab4Aqo7GTOFtXECGTEUncZvA4ZV3sATbjRpGu-4C-eG_e0YAAFe-AA.BQABAwIAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwIAAAAAAHz5W-dV-Uqb6HP5cSPiowf52sixSB-hktB643AmV9F9LHXVbeDgTdEwk27EoAx8uLhYZs6nx0kb4NSMKlM0IoUUVl0MeQDGYlG00hxiUTPKtBVEMUXlXhmRgXNsM-AbgdDufKPHL6AaJLs-q3378Ev4BzcrZJG0vPXkA0c48MVtVryGOG1iDw_uypPV_2qxWkkT_R9qgbS3b5qH4PvGQrjRljI2vRMp9F6BL73NsscZz_pPlekd8gNd6_JMbbRwBRbezDJ1w72Sm18lOgprYkvpfA4_uZZNCsP1ERO5Os4XsUkJgiLuqtNJvGJYuHrVdNRY1pUHsf4rrlXA6V-hUyEGzW68GtOykFsx_jtmcyF9KOGf_62HWkLlDS_3EnLLX6-0Wjy15DCfXPD31MyvnM7NfuArloZ4oS3Ixbw7PKoQXVE8sqfIxCzo0dakPqfKxfm6FPyiPPvVrokFKIqBfsySxC21q4Vs_azNwUPSgfQ6KLQvcLw6imBMdLdm3e6R6d0gMz5F2uMlo7nDXqojl-5apvnPcMU5mx9mRaUFwPPCvHQDQ-Osl7W0j9BzfzVZyTgmAs1LiucF6x6lMu-lu6S2lskua_bVmk88048rhh8t10ekzKlMw9aEsGv3VSxPtOz7c1XYUMRcc9-rdp3w_DUiiJaRomvQMDntDQCeCJK4QrioMPnRBGn9ta7r4-Pavp_9dCDqxdA2FMIV8XhbbVRpPWBI2EEL_mLdVgY5-yqo_b7hK2UgRwDPICvG1SRdfW1fqjq607IF1tqy4bIoXwFsnc6_lM5-Q3TVcy44xEI5FKQTDg93n1cXJTNLXRhjunhOVhC0sc8ua0JmJZT78q2G7NoLjFnrN6sqNIAw4loRsjSBhybzviRi-ne64lHyOS4vmoG64iydmJvAClquF7JvM8xRUcBUEImR6gl48ZOfHMnO72d2cZ9_mw-dagjukpHZTW4WG-Efam-Iq3zuG8M4ITQYsGk8mXk5pdgWMF-WoI9ZB50i5ZYzq-x3IymRKJ9uHZtcCpqWrEjc-RuDISmWJYZwCIQKAkfPuW5FeAa9eFylmOYWLQMthzcL7fgUHwljUcgA6txOjt6EQXWpDa2SKQDWxnJW_kryj8fFnJP4Zd77UlBnrp9vo8OtgeXMyYNZRi05drU5rgqwPQj_meGv_DkbFxjAliQqwldJA2wNI79qh3P_atUvK1MKM0U6uvHEeNd0i-DXONdWpr_1v89DAbmwHqcrZ4YNcad7iYFkFd2iZnJ5HHxhKViLojXTh7Cvpa5fxLyOzp80k5TW5TMtqOTFJmgxUERgrHfav9L0mkEYu4MGZflUb6-HmOvwvhuL2p_19uvuXDpLAXDjW5sX7a4ef75Dn4Qpbg3UxVmqltGsrISV1LTIGLqdnaPVNsJuQvFBTWYNMburT2vYCXWjjl-DyMsrrcD0FayxuSS2IVSlbyw-BSlBhkfLSGx3ui4_Sk97YO6P73X1AB8DaQpCPwEfCdDg9ZerEzvTYysL5EXUJK3P1vaiBMsgD1etqTOCT8yEPD33in7cfeeGdJ3ZJq2alvcKiJi5LxzDTVE6LiMTLcZZNruCmbUiTL0pDY4e69H85QaaYwA5tgMHelwdri9qtf4F7Jl_z8jx_e25nN4hq2p3At3J4MxRlmv6kNn4pfWEsiCo-_XvcPQdDddjVzCDrxzHlzddu4jT1tKxO8XePijUenPB2httU_RiezPKSzpxf8E6B5HdCZ4du_Iqj-zoa0At_5FpT_TveYrbYntvCMLpm3a7qkOpdhNVZBPmoG4sfoCnSd-f8S3JbhTLd-RLFoWG2N5kyzGDrhmCUXI9p_wHVqxs3uwd7kN32pSDh6hd6jplKFqgr9joajWPtDfMNrF0k6Iu4Hg7ckJZqYuXkOE7oSM_xM7aIJ2OGLKqAICir8Ni5X4AtUXByrIl6VOdFtQH",
+            "home_account_id": "00000000-0000-0000-276c-c4752493ab86.9188040d-6c67-4c5b-b112-36a304b66dad",
+            "environment": "login.microsoftonline.com",
+            "client_id": "04b07795-8ddb-461a-bbee-02f9e1bf7b46",
+            "target": "https://management.core.windows.net//.default https://management.core.windows.net//user_impersonation",
+            "last_modification_time": "1772565646"
+        }
+    },
+    "AppMetadata": {
+        "appmetadata-login.microsoftonline.com-04b07795-8ddb-461a-bbee-02f9e1bf7b46": {
+            "client_id": "04b07795-8ddb-461a-bbee-02f9e1bf7b46",
+            "environment": "login.microsoftonline.com"
+        }
+    }
+}

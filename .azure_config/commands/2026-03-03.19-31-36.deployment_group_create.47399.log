@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 47399 | 2026-03-03 19:31:36,127 | INFO | az_command_data_logger | command args: deployment group create --resource-group {} --template-file {} --parameters {} --name {}
+CMD-LOG-LINE-BEGIN 47399 | 2026-03-03 19:32:44,561 | INFO | az_command_data_logger | exit code: 0

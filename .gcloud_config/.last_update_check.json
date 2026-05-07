@@ -1,0 +1,1 @@
+{"last_update_check_time": 1776032343.192363, "last_update_check_revision": 20260403133411, "notifications": [{"id": "default", "condition": {"check_components": true}, "trigger": {"frequency": 86400}, "notification": {}}], "last_nag_times": {"default": 1776032343.192419}}

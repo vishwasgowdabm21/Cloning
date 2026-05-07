@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 67050 | 2026-03-03 19:52:21,881 | INFO | az_command_data_logger | command args: network public-ip list -g {} --output {}
+CMD-LOG-LINE-BEGIN 67050 | 2026-03-03 19:52:23,112 | INFO | az_command_data_logger | exit code: 0

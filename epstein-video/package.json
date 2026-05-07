@@ -1,0 +1,34 @@
+{
+  "name": "epstein-video",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "remotion preview src/index.ts",
+    "prepare": "../.venv/bin/python prepare_epstein_run.py",
+    "prepare:reuse": "../.venv/bin/python prepare_epstein_run.py --reuse-existing-timestamps",
+    "plan:assets": "../.venv/bin/python editorial_asset_planner.py",
+    "optimize:assets": "python3 optimize_render_assets.py",
+    "fetch:contextual": "../.venv/bin/python open_source_asset_broker.py --script-path input/current_script.txt",
+    "generate:illustrations": "../.venv/bin/python generate_editorial_illustrations.py",
+    "audit:assets": "../.venv/bin/python audit_assets.py",
+    "build": "remotion render src/index.ts EpsteinPsychologyVideo out/video.mp4 --concurrency=2",
+    "smoke": "remotion render src/index.ts EpsteinPsychologyVideo out/smoke.mp4 --frames=0-600 --concurrency=2",
+    "validate": "../.venv/bin/python validate_render.py",
+    "smoke:checked": "remotion render src/index.ts EpsteinPsychologyVideo out/smoke.mp4 --frames=0-600 --concurrency=2 && ../.venv/bin/python validate_render.py --video out/smoke.mp4 --report out/smoke_validation_report.json --min-duration-sec 15",
+    "build:checked": "remotion render src/index.ts EpsteinPsychologyVideo out/video.mp4 --concurrency=2 && ../.venv/bin/python validate_render.py",
+    "preview:checked": "../.venv/bin/python audit_assets.py --max-timestamp-sec 60 --report out/preview_asset_audit.json && remotion render src/index.ts EpsteinPsychologyVideo out/preview_1min.mp4 --frames=0-1799 --concurrency=2 && ../.venv/bin/python validate_render.py --video out/preview_1min.mp4 --report out/preview_validation_report.json --min-duration-sec 50",
+    "preview:fast": "../.venv/bin/python fast_preview_render.py --output out/preview_1min_fast.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.260",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "remotion": "^4.0.260"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^4.9.5"
+  }
+}

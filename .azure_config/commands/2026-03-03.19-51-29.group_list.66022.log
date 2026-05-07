@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 66022 | 2026-03-03 19:51:29,321 | INFO | az_command_data_logger | command args: group list --output {}
+CMD-LOG-LINE-BEGIN 66022 | 2026-03-03 19:51:30,523 | INFO | az_command_data_logger | exit code: 0

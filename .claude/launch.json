@@ -1,0 +1,39 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mobster-video (Remotion Studio)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "cwd": "mobster-video"
+    },
+    {
+      "name": "bojack-video (Remotion Studio)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "cwd": "bojack-video"
+    },
+    {
+      "name": "epstein-video (Remotion Preview)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start"],
+      "port": 3000,
+      "cwd": "epstein-video"
+    },
+    {
+      "name": "pc-dashboard (Flask)",
+      "runtimeExecutable": ".venv/bin/python3",
+      "runtimeArgs": ["pc_dashboard.py"],
+      "port": 4000
+    },
+    {
+      "name": "name-map (Next.js)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "cwd": "name-map"
+    }
+  ]
+}

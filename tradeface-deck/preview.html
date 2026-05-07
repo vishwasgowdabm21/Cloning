@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tradeface — Creative Concepts | Preview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --bg: #FAFAFA;
+      --black: #1A1A1A;
+      --gray: #6B6B6B;
+      --light-gray: #D0D0D0;
+      --v-light-gray: #F0F0F0;
+      --accent: #C8A04A;
+      --tag-bg: #F5F0E6;
+      --tag-text: #8B7730;
+      --card-border: #E8E8E8;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #111;
+      font-family: 'Inter', 'Calibri', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      color: var(--black);
+      overflow-x: hidden;
+    }
+
+    .controls {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(17,17,17,0.92);
+      backdrop-filter: blur(12px);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .controls-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .controls-left .brand {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      color: var(--accent);
+      font-size: 14px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .controls-left .sep {
+      color: rgba(255,255,255,0.2);
+      font-size: 18px;
+    }
+
+    .controls-left .title {
+      color: rgba(255,255,255,0.6);
+      font-size: 13px;
+    }
+
+    .slide-counter {
+      color: rgba(255,255,255,0.5);
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .slide-counter .current {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 6px;
+    }
+
+    .nav-btn {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.6);
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      transition: all 0.2s;
+    }
+
+    .nav-btn:hover {
+      background: rgba(200,160,74,0.2);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .slides-container {
+      margin-top: 80px;
+      padding: 40px 20px 60px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .slide {
+      width: 960px;
+      height: 540px;
+      background: var(--white);
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.05);
+      flex-shrink: 0;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .slide:hover {
+      transform: scale(1.005);
+      box-shadow: 0 12px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(200,160,74,0.15);
+    }
+
+    .slide-number {
+      position: absolute;
+      left: -48px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: rgba(255,255,255,0.15);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      writing-mode: vertical-lr;
+      text-orientation: mixed;
+    }
+
+    .slide-wrapper {
+      position: relative;
+    }
+
+    /* ===== COMMON TYPOGRAPHY ===== */
+    .heading-font { font-family: 'Outfit', 'Arial', sans-serif; }
+    .body-font { font-family: 'Inter', 'Calibri', sans-serif; }
+
+    .label-sm {
+      font-family: 'Outfit', sans-serif;
+      font-size: 10px;
+      color: var(--gray);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .section-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 9px;
+      color: var(--accent);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .accent-line {
+      width: 100px;
+      height: 2.5px;
+      background: var(--accent);
+    }
+
+    .accent-line-wide {
+      height: 1px;
+      background: var(--light-gray);
+    }
+
+    .divider-v {
+      width: 1px;
+      background: var(--light-gray);
+    }
+
+    /* ===== SLIDE 1: TITLE ===== */
+    .s1-content {
+      padding: 0 76px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .s1-brand {
+      font-size: 12px;
+      letter-spacing: 6px;
+      color: var(--gray);
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 8px;
+    }
+
+    .s1-title {
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--black);
+      font-family: 'Outfit', sans-serif;
+      margin-bottom: 16px;
+    }
+
+    .s1-subtitle {
+      font-size: 14px;
+      color: var(--gray);
+      margin-top: 16px;
+    }
+
+    .s1-footer {
+      font-size: 11px;
+      color: var(--light-gray);
+      margin-top: 48px;
+    }
+
+    /* ===== SLIDE 2: ASSET PLAN ===== */
+    .s2-header { padding: 30px 76px 0; }
+    .s2-header h2 {
+      font-size: 32px;
+      font-weight: 700;
+      font-family: 'Outfit', sans-serif;
+      color: var(--black);
+    }
+    .s2-sub {
+      font-size: 13px;
+      color: var(--gray);
+      margin-top: 10px;
+    }
+    .s2-cards {
+      display: flex;
+      gap: 16px;
+      padding: 20px 46px 0;
+    }
+    .s2-card {
+      flex: 1;
+      border: 1px solid var(--card-border);
+      border-top: 3.5px solid var(--accent);
+      background: var(--white);
+      padding: 20px;
+      min-height: 260px;
+    }
+    .s2-card h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--black);
+    }
+    .s2-card .card-sub {
+      font-size: 12px;
+      color: var(--accent);
+      font-style: italic;
+      margin-top: 4px;
+    }
+    .s2-card .card-divider {
+      height: 1px;
+      background: var(--light-gray);
+      margin: 12px 0;
+    }
+    .s2-card ul {
+      list-style: none;
+      padding: 0;
+    }
+    .s2-card ul li {
+      font-size: 11px;
+      color: var(--gray);
+      line-height: 1.8;
+    }
+    .s2-footer {
+      position: absolute;
+      bottom: 16px;
+      left: 76px;
+      font-size: 10px;
+      color: var(--light-gray);
+      font-style: italic;
+    }
+
+    /* ===== CONCEPT SLIDES (3, 5, 7) ===== */
+    .concept-header {
+      padding: 22px 76px 0;
+    }
+    .concept-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 10px;
+      color: var(--gray);
+      letter-spacing: 4px;
+    }
+    .concept-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .concept-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--black);
+    }
+    .concept-title-sub {
+      font-size: 16px;
+      color: var(--gray);
+      font-style: italic;
+    }
+    .concept-meta {
+      font-size: 11px;
+      color: var(--accent);
+      margin-top: 6px;
+    }
+    .concept-body {
+      display: flex;
+      padding: 0 76px;
+      margin-top: 14px;
+      gap: 0;
+      height: 320px;
+    }
+    .concept-col {
+      flex: 1;
+      padding-right: 24px;
+    }
+    .concept-col:last-child {
+      padding-left: 24px;
+      padding-right: 0;
+      border-left: 1px solid var(--light-gray);
+    }
+    .concept-col h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 9px;
+      color: var(--accent);
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+    .concept-col p {
+      font-size: 12px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+    .concept-col .format-block {
+      margin-bottom: 10px;
+    }
+    .concept-col .format-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--black);
+      margin-bottom: 2px;
+    }
+    .concept-col .format-text {
+      font-size: 11px;
+      color: var(--gray);
+      line-height: 1.5;
+    }
+    .concept-bottom-note {
+      position: absolute;
+      bottom: 12px;
+      left: 76px;
+      right: 76px;
+      border-top: 1px solid var(--light-gray);
+      padding-top: 8px;
+      font-size: 10px;
+      color: var(--gray);
+    }
+    .concept-bottom-note strong {
+      color: var(--black);
+    }
+
+    /* ===== SLIDE 4: SCENE GRID ===== */
+    .s4-header {
+      padding: 22px 76px 0;
+    }
+    .s4-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      color: var(--black);
+    }
+    .s4-title span {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 700;
+    }
+    .s4-sub {
+      font-size: 12px;
+      color: var(--gray);
+      font-style: italic;
+      margin-top: 6px;
+    }
+    .scene-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 14px 54px 0;
+    }
+    .scene-card {
+      background: var(--v-light-gray);
+      border: 0.5px solid var(--card-border);
+      padding: 14px 16px;
+    }
+    .scene-card .month {
+      font-family: 'Outfit', sans-serif;
+      font-size: 9px;
+      color: var(--accent);
+      letter-spacing: 2px;
+    }
+    .scene-card .items {
+      font-size: 11px;
+      color: var(--black);
+      margin-top: 6px;
+    }
+    .scene-card .action {
+      font-size: 8px;
+      color: var(--light-gray);
+      font-style: italic;
+      margin-top: 10px;
+    }
+    .s4-arc {
+      padding: 0 76px;
+      margin-top: 12px;
+      border-top: 1px solid var(--light-gray);
+      padding-top: 10px;
+    }
+    .s4-arc p {
+      font-size: 11px;
+      color: var(--gray);
+      line-height: 1.5;
+    }
+    .s4-arc strong { color: var(--black); }
+    .s4-arc em { color: var(--accent); }
+    .s4-arc .dim { color: var(--light-gray); }
+    .s4-cuts {
+      padding: 6px 76px 0;
+      font-size: 10px;
+      color: var(--gray);
+    }
+    .s4-cuts strong { color: var(--black); }
+
+    /* ===== SLIDE 6: SEQUENCE BEATS ===== */
+    .s6-header {
+      padding: 16px 76px 0;
+    }
+    .s6-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      color: var(--black);
+    }
+    .s6-title span {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 700;
+    }
+    .beats-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 10px 46px 0;
+    }
+    .beat-card {
+      background: var(--v-light-gray);
+      border: 0.5px solid var(--card-border);
+      display: flex;
+      align-items: flex-start;
+      padding: 10px 16px;
+      gap: 14px;
+      min-height: 68px;
+    }
+    .beat-time {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 8px;
+      padding: 4px 10px;
+      flex-shrink: 0;
+      font-weight: 500;
+      min-width: 54px;
+      text-align: center;
+      margin-top: 2px;
+    }
+    .beat-content { flex: 1; }
+    .beat-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--black);
+      letter-spacing: 1px;
+    }
+    .beat-desc {
+      font-size: 9px;
+      color: var(--gray);
+      line-height: 1.4;
+      margin-top: 4px;
+    }
+
+    /* ===== SLIDE 8: TESTIMONIALS ===== */
+    .s8-header {
+      padding: 30px 76px 0;
+    }
+    .s8-header h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--black);
+    }
+    .s8-sub {
+      font-size: 12px;
+      color: var(--gray);
+      margin-top: 8px;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 16px 46px 0;
+    }
+    .test-card {
+      background: var(--v-light-gray);
+      border: 0.5px solid var(--card-border);
+      padding: 14px 18px;
+    }
+    .test-tag {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-family: 'Outfit', sans-serif;
+      font-size: 7px;
+      letter-spacing: 2px;
+      padding: 4px 14px;
+      display: inline-block;
+    }
+    .test-quote {
+      font-size: 11px;
+      color: var(--gray);
+      font-style: italic;
+      line-height: 1.5;
+      margin-top: 10px;
+    }
+    .s8-footer {
+      position: absolute;
+      bottom: 16px;
+      left: 76px;
+      font-size: 10px;
+      color: var(--gray);
+    }
+    .s8-footer strong { color: var(--black); }
+
+    /* ===== SLIDE 9: TIMELINE ===== */
+    .s9-header {
+      padding: 30px 76px 0;
+    }
+    .s9-header h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--black);
+    }
+    .timeline {
+      padding: 16px 46px 0;
+    }
+    .timeline-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .timeline-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 120px;
+      flex-shrink: 0;
+    }
+    .timeline-date {
+      background: var(--v-light-gray);
+      border: 0.5px solid var(--card-border);
+      padding: 8px 12px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 8px;
+      color: var(--accent);
+      letter-spacing: 2px;
+      text-align: center;
+      width: 100%;
+    }
+    .timeline-connector {
+      width: 3px;
+      height: 16px;
+      background: var(--light-gray);
+    }
+    .timeline-right {
+      padding-top: 4px;
+    }
+    .timeline-task {
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--black);
+    }
+    .timeline-detail {
+      font-size: 11px;
+      color: var(--gray);
+      margin-top: 2px;
+    }
+    .s9-cta {
+      position: absolute;
+      bottom: 16px;
+      left: 46px;
+      right: 46px;
+      background: var(--tag-bg);
+      padding: 10px 20px;
+      font-size: 10px;
+      color: var(--gray);
+    }
+    .s9-cta strong { color: var(--black); }
+
+    /* ===== PROGRESS BAR ===== */
+    .progress-bar {
+      display: flex;
+      gap: 3px;
+      align-items: center;
+    }
+    .progress-dot {
+      width: 24px;
+      height: 3px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .progress-dot.active {
+      background: var(--accent);
+    }
+    .progress-dot:hover {
+      background: rgba(200,160,74,0.5);
+    }
+
+    /* KEY HINT */
+    .key-hint {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(17,17,17,0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 10px 16px;
+      border-radius: 8px;
+      color: rgba(255,255,255,0.35);
+      font-size: 11px;
+      z-index: 100;
+    }
+    .key-hint kbd {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin: 0 2px;
+      color: rgba(255,255,255,0.5);
+      font-family: monospace;
+      font-size: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="controls">
+    <div class="controls-left">
+      <span class="brand">TRADEFACE</span>
+      <span class="sep">|</span>
+      <span class="title">Creative Concepts Deck</span>
+    </div>
+    <div class="progress-bar" id="progressBar"></div>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <span class="slide-counter"><span class="current" id="currentSlide">1</span> / <span id="totalSlides">9</span></span>
+      <div class="nav-buttons">
+        <button class="nav-btn" onclick="prevSlide()">←</button>
+        <button class="nav-btn" onclick="nextSlide()">→</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="slides-container" id="slidesContainer">
+
+    <!-- SLIDE 1: TITLE -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 01</div>
+      <div class="slide" id="slide-1">
+        <div class="s1-content">
+          <div class="s1-brand">TRADEFACE</div>
+          <div class="s1-title">Creative Concepts</div>
+          <div class="accent-line"></div>
+          <div class="s1-subtitle">From 25+ customer interviews to campaign direction</div>
+          <div class="s1-footer">Pixora  •  February 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: THE ASSET PLAN -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 02</div>
+      <div class="slide" id="slide-2">
+        <div class="s2-header">
+          <h2>The Asset Plan</h2>
+          <div class="accent-line" style="margin-top:8px;"></div>
+          <p class="s2-sub">Three asset groups. Two scripted concepts (pick one). Testimonials already shot.</p>
+        </div>
+        <div class="s2-cards">
+          <div class="s2-card">
+            <h3>Brand Film</h3>
+            <div class="card-sub">"Houdu"</div>
+            <div class="card-divider"></div>
+            <ul>
+              <li>30-sec emotional film</li>
+              <li>NK accent narrator</li>
+              <li>One counter, one camera</li>
+              <li>Shareable, brand-building</li>
+            </ul>
+          </div>
+          <div class="s2-card">
+            <h3>OR: The Big Swing</h3>
+            <div class="card-sub">"The Plan"</div>
+            <div class="card-divider"></div>
+            <ul>
+              <li>30-45 sec comic film</li>
+              <li>Quick-cut chaos energy</li>
+              <li>Needs more production</li>
+              <li>Viral / WhatsApp-forward potential</li>
+            </ul>
+          </div>
+          <div class="s2-card">
+            <h3>Already Done</h3>
+            <div class="card-sub">Real Voices</div>
+            <div class="card-divider"></div>
+            <ul>
+              <li>4-5 testimonial cuts</li>
+              <li>Shot during field research</li>
+              <li>1 USP per customer</li>
+              <li>Performance / retargeting</li>
+            </ul>
+          </div>
+        </div>
+        <div class="s2-footer">Pick one scripted concept. Testimonials run regardless.</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: CONCEPT 1 — HOUDU -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 03</div>
+      <div class="slide" id="slide-3">
+        <div class="concept-header">
+          <div class="concept-label">CONCEPT 1</div>
+          <div class="concept-title-row">
+            <div class="concept-title">Houdu</div>
+            <div class="concept-title-sub">(ಹೌದು — Yes)</div>
+          </div>
+          <div class="concept-meta">30 seconds  •  Kannada  •  North Karnataka narrator  •  Brand film</div>
+          <div class="accent-line-wide" style="margin-top:10px;"></div>
+        </div>
+        <div class="concept-body">
+          <div class="concept-col">
+            <h4>THE INSIGHT</h4>
+            <p>Kirana stores are the invisible backbone of every Indian life event — births, deaths, weddings, festivals, daily meals. They don't know Toyota's 'just-in-time', but they've practiced it for generations. When Ganesha comes, they stock puja items. When Ramzan arrives, dates appear. This isn't commerce. It's culture.</p>
+            <p style="margin-top:14px;">Tradeface makes sure they never have to say no to any of it.</p>
+          </div>
+          <div class="concept-col">
+            <h4>THE FORMAT</h4>
+            <div class="format-block">
+              <div class="format-label">Visual</div>
+              <div class="format-text">Single top-down camera on a Kirana counter. Two pairs of hands exchanging items. No faces. No multiple locations.</div>
+            </div>
+            <div class="format-block">
+              <div class="format-label">Audio</div>
+              <div class="format-text">Warm North Karnataka accent narrator. The story lives in the voice. Trust signal hits subconsciously — they listen before they judge.</div>
+            </div>
+            <div class="format-block">
+              <div class="format-label">Production</div>
+              <div class="format-text">One location. One counter. One camera. NK narrator recorded separately. Single shoot day.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: HOUDU — SCENE PROGRESSION -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 04</div>
+      <div class="slide" id="slide-4">
+        <div class="s4-header">
+          <div class="s4-title"><span>Houdu</span>  —  Scene Progression</div>
+          <div class="s4-sub">Same counter. Same two hands. The items tell a story of 12 months.</div>
+          <div class="accent-line-wide" style="margin-top:8px;"></div>
+        </div>
+        <div class="scene-grid">
+          <div class="scene-card">
+            <div class="month">SANKRANTI</div>
+            <div class="items">Ellu-Bella, Sugarcane, Peanuts</div>
+            <div class="action">↔ hands exchange across counter</div>
+          </div>
+          <div class="scene-card">
+            <div class="month">RAMZAN</div>
+            <div class="items">Dates, Dry fruits, Vermicelli</div>
+            <div class="action">↔ hands exchange across counter</div>
+          </div>
+          <div class="scene-card">
+            <div class="month">UGADI</div>
+            <div class="items">Neem flowers, Jaggery, Raw mango</div>
+            <div class="action">↔ hands exchange across counter</div>
+          </div>
+          <div class="scene-card">
+            <div class="month">WEDDING SEASON</div>
+            <div class="items">20 kg Rice, 10 kg Dal, Bulk oil</div>
+            <div class="action">↔ hands exchange across counter</div>
+          </div>
+          <div class="scene-card">
+            <div class="month">GANESH CHATURTHI</div>
+            <div class="items">Modak ingredients, Coconut, Flowers</div>
+            <div class="action">↔ hands exchange across counter</div>
+          </div>
+          <div class="scene-card">
+            <div class="month">EVERYDAY</div>
+            <div class="items">Atta, Sugar, Tea powder, Soap</div>
+            <div class="action">↔ hands exchange across counter</div>
+          </div>
+        </div>
+        <div class="s4-arc">
+          <p><strong>The arc:</strong> Items change. Seasons change. The counter stays. The hands stay. NK narrator carries the warmth throughout. End on Tradeface logo + <em>"Houdu. Yavaglu."</em> <span class="dim">(Yes. Always.)</span></p>
+        </div>
+        <div class="s4-cuts">
+          <p><strong>Cut-downs:</strong> Each season becomes a standalone 10-second ad. Wedding season cut, Ganesh cut, Everyday cut. Same visual language, individual deployment on Meta.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: CONCEPT 2 — THE PLAN -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 05</div>
+      <div class="slide" id="slide-5">
+        <div class="concept-header">
+          <div class="concept-label">CONCEPT 2</div>
+          <div class="concept-title-row">
+            <div class="concept-title">The Plan</div>
+          </div>
+          <div class="concept-meta">30-45 seconds  •  Kannada  •  Comedy / Chaos  •  The ambitious piece</div>
+          <div class="accent-line-wide" style="margin-top:10px;"></div>
+        </div>
+        <div class="concept-body">
+          <div class="concept-col">
+            <h4>THE INSIGHT</h4>
+            <p>Every Kirana owner has lived the 4 AM RMC trip. Bike ride, negotiation, loading, auto back. When a customer places a big order, the mental planning starts instantly — a whole logistics operation in their head. The comedy is in the gap between how complicated the old way is and how absurdly simple the new way is.</p>
+            <p style="margin-top:14px;">One tap vs. one odyssey.</p>
+          </div>
+          <div class="concept-col">
+            <h4>THE FORMAT</h4>
+            <div class="format-block">
+              <div class="format-label">Visual</div>
+              <div class="format-text">Shaun-of-the-Dead style quick cuts. Two guys in a shop debating an elaborate RMC plan. A customer is waiting outside — forgotten — while they spiral. Comedy of escalation.</div>
+            </div>
+            <div class="format-block">
+              <div class="format-label">Tone</div>
+              <div class="format-text">The planning IS the joke. The punchline is the phone. The forgotten customer IS the tension.</div>
+            </div>
+            <div class="format-block">
+              <div class="format-label">Production</div>
+              <div class="format-text">More setups than Houdu. Quick-cut montage + 2-3 exterior shots for dream sequence. Too good to do poorly — needs proper execution.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: THE PLAN — SEQUENCE -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 06</div>
+      <div class="slide" id="slide-6">
+        <div class="s6-header">
+          <div class="s6-title"><span>The Plan</span>  —  The Sequence</div>
+          <div class="accent-line-wide" style="margin-top:6px;"></div>
+        </div>
+        <div class="beats-list">
+          <div class="beat-card">
+            <div class="beat-time">0–8s</div>
+            <div class="beat-content">
+              <div class="beat-label">THE ORDER</div>
+              <div class="beat-desc">Kirana shop. Two guys sitting. Customer #1 walks in: "Bhaiyya, tomorrow my daughter's birthday — 10 kg rice, 5 kg sugar, 3L oil, atta, dal..." Long, complex order. Leaves.</div>
+            </div>
+          </div>
+          <div class="beat-card">
+            <div class="beat-time">8–15s</div>
+            <div class="beat-content">
+              <div class="beat-label">THE FIRST PLAN</div>
+              <div class="beat-desc">Guy 1 starts planning aloud. Fast cuts flash on screen: "4 AM wake up. Bike to Yeshwantpur. Rice from Seema. Oil from Raju..." Montage of each step. Very Shaun of the Dead. Meanwhile — Customer #2 walks up outside, waits at the counter. Nobody notices.</div>
+            </div>
+          </div>
+          <div class="beat-card">
+            <div class="beat-time">15–22s</div>
+            <div class="beat-content">
+              <div class="beat-label">THE COMPLICATION</div>
+              <div class="beat-desc">Customer #2 shouts: "Ramesh! 20 kg Basmati for my son's wedding too!" Plan falls apart. Guy 1 revises the whole plan — new stops, new montage, more chaos. Customer #2 is still standing there. Forgotten. Getting visibly irritated.</div>
+            </div>
+          </div>
+          <div class="beat-card">
+            <div class="beat-time">22–30s</div>
+            <div class="beat-content">
+              <div class="beat-label">THE BREAK</div>
+              <div class="beat-desc">Customer #2 finally snaps: "Are you two done?" Breaks the spiral. Pulls out his own phone. "Just use this." Shows Tradeface. He's also a Kirana guy — he's here because the app doesn't work on Sundays. Beat. Punchline lands.</div>
+            </div>
+          </div>
+          <div class="beat-card">
+            <div class="beat-time">30–35s</div>
+            <div class="beat-content">
+              <div class="beat-label">THE TAG</div>
+              <div class="beat-desc">Evening. Same shop. Tradeface delivery arrives. Everything accounted for. Guy 1 still processing what happened. Logo. Tagline.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 7: CONCEPT 3 — 10 MINUTES -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 07</div>
+      <div class="slide" id="slide-7">
+        <div class="concept-header">
+          <div class="concept-label">CONCEPT 3</div>
+          <div class="concept-title-row">
+            <div class="concept-title">10 Minutes</div>
+          </div>
+          <div class="concept-meta">30 seconds  •  Kannada / Hindi  •  Comedy  •  Crossover potential beyond Kirana</div>
+          <div class="accent-line-wide" style="margin-top:10px;"></div>
+        </div>
+        <div class="concept-body">
+          <div class="concept-col">
+            <h4>THE INSIGHT</h4>
+            <p>Every Kirana owner we interviewed is angry about quick commerce. "How can they deliver one coriander leaf in 10 minutes? How is milk 26 rupees?" But here's the twist — they USE these apps at home. As consumers, they love the convenience. As business owners, they're stuck in the old world.</p>
+            <p style="margin-top:14px;">The irony is the joke. The solution is Tradeface.</p>
+          </div>
+          <div class="concept-col">
+            <h4>THE SEQUENCE</h4>
+            <div class="format-block">
+              <div class="format-label">Scene 1: Home</div>
+              <div class="format-text">Kirana guy on his couch. Orders milk on Blinkit. Ding — delivered. 10 minutes. He smiles. Life is good.</div>
+            </div>
+            <div class="format-block">
+              <div class="format-label">Scene 2: Shop, 4 AM</div>
+              <div class="format-text">Same guy. Dark. Cold. Riding bike to RMC. Negotiating. Loading bags. Sweating in auto. 3 hours later — back at shop, exhausted.</div>
+            </div>
+            <div class="format-block">
+              <div class="format-label">Scene 3: The Flip</div>
+              <div class="format-text">Split screen or cut: his Blinkit notification vs. his 4 AM alarm. Tradeface appears. Orders from his shop. Gets it same day. Now both lives have convenience.</div>
+            </div>
+          </div>
+        </div>
+        <div class="concept-bottom-note">
+          <strong>Why this crosses over:</strong> Anyone who uses Blinkit/Swiggy gets the joke. Kirana owners share it because it validates their frustration. Non-Kirana audiences share it because the irony is universal. Doesn't attack quick commerce — just highlights the gap.
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 8: TESTIMONIALS -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 08</div>
+      <div class="slide" id="slide-8">
+        <div class="s8-header">
+          <h2>Already In The Can</h2>
+          <div class="accent-line" style="margin-top:8px;"></div>
+          <p class="s8-sub">4-5 real customer testimonials shot during field research. No additional cost.</p>
+        </div>
+        <div class="testimonial-grid">
+          <div class="test-card">
+            <div class="test-tag">SAME-DAY DELIVERY</div>
+            <div class="test-quote">"I stopped going to RMC entirely. I order in the morning, it's here by evening."</div>
+          </div>
+          <div class="test-card">
+            <div class="test-tag">CC RELATIONSHIP</div>
+            <div class="test-quote">"He calls me when prices drop. He knows my inventory better than I do."</div>
+          </div>
+          <div class="test-card">
+            <div class="test-tag">NEVER CLOSE SHOP</div>
+            <div class="test-quote">"I don't have to shut my shop to go buy stock anymore. That changes everything."</div>
+          </div>
+          <div class="test-card">
+            <div class="test-tag">EMERGENCY RELIABILITY</div>
+            <div class="test-quote">"Customer needs 15 bags for a wedding tomorrow — Tradeface is the only app I trust."</div>
+          </div>
+        </div>
+        <div class="s8-footer"><strong>Usage:</strong> Meta retargeting, landing page social proof, WhatsApp forwards via CC network. Each clip = one reason to trust Tradeface.</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 9: WHAT'S NEXT -->
+    <div class="slide-wrapper">
+      <div class="slide-number">SLIDE 09</div>
+      <div class="slide" id="slide-9">
+        <div class="s9-header">
+          <h2>What's Next</h2>
+          <div class="accent-line" style="margin-top:8px;"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step">
+            <div class="timeline-left">
+              <div class="timeline-date">THIS WEEK</div>
+              <div class="timeline-connector"></div>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-task">Pick your concept</div>
+              <div class="timeline-detail">Choose Houdu, The Plan, or 10 Minutes. We script the one you pick.</div>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-left">
+              <div class="timeline-date">NEXT 3-4 DAYS</div>
+              <div class="timeline-connector"></div>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-task">Script + shot list</div>
+              <div class="timeline-detail">Full script with narration, scene directions, and production plan.</div>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-left">
+              <div class="timeline-date">WEEK 3</div>
+              <div class="timeline-connector"></div>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-task">Pre-production</div>
+              <div class="timeline-detail">Location, narrator casting (NK accent), props, crew booking.</div>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-left">
+              <div class="timeline-date">WEEK 3-4</div>
+              <div class="timeline-connector"></div>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-task">Shoot + edit</div>
+              <div class="timeline-detail">One shoot day for the chosen concept. Testimonial edits happen in parallel.</div>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <div class="timeline-left">
+              <div class="timeline-date">PARALLEL</div>
+            </div>
+            <div class="timeline-right">
+              <div class="timeline-task">Testimonial cuts go live</div>
+              <div class="timeline-detail">4-5 clips deployed on Meta while scripted concept is in production.</div>
+            </div>
+          </div>
+        </div>
+        <div class="s9-cta">
+          <strong>We need from you:</strong> Concept pick  •  NK narrator lead (if you have one)  •  Pin-code data for targeting
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="key-hint">
+    <kbd>←</kbd> <kbd>→</kbd> to navigate  •  Click slide number to jump
+  </div>
+
+  <script>
+    const totalSlides = 9;
+    let currentSlide = 1;
+
+    // Build progress bar
+    const progressBar = document.getElementById('progressBar');
+    for (let i = 1; i <= totalSlides; i++) {
+      const dot = document.createElement('div');
+      dot.className = 'progress-dot' + (i === 1 ? ' active' : '');
+      dot.dataset.slide = i;
+      dot.onclick = () => goToSlide(i);
+      progressBar.appendChild(dot);
+    }
+
+    function updateUI() {
+      document.getElementById('currentSlide').textContent = currentSlide;
+      document.querySelectorAll('.progress-dot').forEach((dot, i) => {
+        dot.classList.toggle('active', i + 1 === currentSlide);
+      });
+      const target = document.getElementById('slide-' + currentSlide);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    function nextSlide() {
+      if (currentSlide < totalSlides) {
+        currentSlide++;
+        updateUI();
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 1) {
+        currentSlide--;
+        updateUI();
+      }
+    }
+
+    function goToSlide(n) {
+      currentSlide = n;
+      updateUI();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+        e.preventDefault();
+        nextSlide();
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        prevSlide();
+      }
+    });
+
+    // Scroll spy
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          const num = parseInt(id.split('-')[1]);
+          if (num) {
+            currentSlide = num;
+            document.getElementById('currentSlide').textContent = currentSlide;
+            document.querySelectorAll('.progress-dot').forEach((dot, i) => {
+              dot.classList.toggle('active', i + 1 === currentSlide);
+            });
+          }
+        }
+      });
+    }, { threshold: 0.5 });
+
+    for (let i = 1; i <= totalSlides; i++) {
+      const el = document.getElementById('slide-' + i);
+      if (el) observer.observe(el);
+    }
+  </script>
+</body>
+</html>

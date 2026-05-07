@@ -1,0 +1,296 @@
+#!/usr/bin/env python3
+"""
+claw — Make a video. That's it.
+
+  ./claw "BoJack Horseman"
+  ./claw "BoJack Horseman" ~/Downloads/voiceover.mp3
+  ./claw "FTX Collapse" ~/Downloads/ftx.mp3 --fast
+  ./claw "climate change" "" 120
+  ./claw setup    ← first-time cloud setup
+  ./claw deploy   ← (re)build and deploy the cloud image
+  ./claw status   ← see what's rendering and what's done
+"""
+
+import os
+import re
+import sys
+import subprocess
+import json
+from pathlib import Path
+
+DIR = Path(__file__).resolve().parent
+os.chdir(DIR)
+
+GCLOUD_CONFIG = str(DIR / ".gcloud_config")
+PROJECT_ID    = "cogent-genre-488914-u2"
+REGION        = "us-central1"
+RENDER_BUCKET = f"{PROJECT_ID}-renders"
+
+
+def run(cmd, capture=False, check=True):
+    env = {**os.environ, "CLOUDSDK_CONFIG": GCLOUD_CONFIG}
+    if capture:
+        return subprocess.run(cmd, capture_output=True, text=True, env=env, check=check)
+    return subprocess.run(cmd, env=env, check=check)
+
+
+def detect_duration(audio_path: str) -> int:
+    """Auto-detect audio duration in seconds using ffprobe."""
+    try:
+        r = subprocess.run(
+            ["ffprobe", "-v", "quiet", "-print_format", "json", "-show_format", audio_path],
+            capture_output=True, text=True, check=True
+        )
+        info = json.loads(r.stdout)
+        return int(float(info["format"]["duration"]))
+    except Exception:
+        pass
+    # Fallback: mutagen
+    try:
+        import mutagen
+        f = mutagen.File(audio_path)
+        return int(f.info.length)
+    except Exception:
+        pass
+    return 60  # default if nothing works
+
+
+def slugify(text: str) -> str:
+    import hashlib
+    slug = re.sub(r"[^a-z0-9 ]", "", text.lower().strip())
+    slug = re.sub(r"\s+", "_", slug)[:40]
+    return f"{slug}_{hashlib.md5(text.encode()).hexdigest()[:6]}"
+
+
+def upload_audio(local_path: str, slug: str) -> str:
+    blob = f"audio/{slug}_{Path(local_path).name}"
+    gcs  = f"gs://{RENDER_BUCKET}/{blob}"
+    print(f"  uploading audio → {gcs}")
+    run(["gcloud", "storage", "cp", local_path, gcs, "--project", PROJECT_ID])
+    return gcs
+
+
+def trigger(topic, duration, audio_gcs="", image_topic="", fast=False, script_path=""):
+    import urllib.parse
+
+    slug        = slugify(topic)
+    output_file = f"{slug}.mp4"
+    env_vars = {
+        "TOPIC":         topic,
+        "DURATION":      str(duration),
+        "OUTPUT_FILE":   output_file,
+        "RENDER_BUCKET": RENDER_BUCKET,
+        "FAST":          "1" if fast else "0",
+    }
+    if audio_gcs:
+        env_vars["AUDIO_GCS_URL"] = audio_gcs
+    if image_topic:
+        env_vars["IMAGE_TOPIC"] = image_topic
+    if script_path and Path(script_path).exists():
+        env_vars["SCRIPT_TEXT"] = urllib.parse.quote_plus(
+            Path(script_path).read_text(encoding="utf-8")
+        )
+
+    env_str = ",".join(f"{k}={v}" for k, v in env_vars.items())
+    result = run(
+        ["gcloud", "run", "jobs", "execute", "clawbot-render-job",
+         "--region", REGION, "--project", PROJECT_ID,
+         "--update-env-vars", env_str,
+         "--format", "value(metadata.name)"],
+        capture=True
+    )
+    execution = result.stdout.strip()
+    return execution, output_file
+
+
+def stream_logs(execution: str):
+    """Stream Cloud Run Job logs to terminal using JSON format (handles both textPayload and jsonPayload)."""
+    import time, json as _json
+    from datetime import datetime
+
+    log_filter = (
+        f'resource.type="cloud_run_job" '
+        f'labels."run.googleapis.com/execution_name"="{execution}"'
+    )
+    seen = set()
+    print(f"\n  streaming logs (Ctrl+C to detach — job keeps running):\n")
+    print(f"  [waiting for container to start...]", flush=True)
+
+    while True:
+        try:
+            # Use JSON format so we can handle textPayload AND jsonPayload.message
+            r = run(
+                ["gcloud", "logging", "read", log_filter,
+                 "--freshness", "2h", "--order", "asc", "--limit", "200",
+                 "--format", "json",
+                 "--project", PROJECT_ID],
+                capture=True, check=False
+            )
+            entries = []
+            try:
+                entries = _json.loads(r.stdout or "[]")
+            except Exception:
+                pass
+
+            for entry in entries:
+                ts = entry.get("timestamp", "")
+                # Cloud Run Jobs can log as textPayload or jsonPayload.message
+                msg = (entry.get("textPayload")
+                       or entry.get("jsonPayload", {}).get("message", "")
+                       or entry.get("jsonPayload", {}).get("msg", "")
+                       or "").strip()
+                if not msg:
+                    continue
+                key = ts + msg[:40]
+                if key not in seen:
+                    seen.add(key)
+                    try:
+                        t = datetime.fromisoformat(ts.replace("Z", "+00:00")).strftime("%H:%M:%S")
+                    except Exception:
+                        t = ts[:8]
+                    print(f"  [{t}] {msg}", flush=True)
+
+            # Check status
+            sr = run(
+                ["gcloud", "run", "jobs", "executions", "describe", execution,
+                 "--region", REGION, "--project", PROJECT_ID,
+                 "--format", "value(status.conditions[0].type,status.conditions[0].status)"],
+                capture=True, check=False
+            )
+            out = sr.stdout.strip().lower()
+            if "complete\ttrue" in out or "succeeded" in out:
+                return "done"
+            if "failed" in out:
+                return "failed"
+        except KeyboardInterrupt:
+            return "detached"
+        except Exception:
+            pass
+        time.sleep(5)
+
+
+def download(output_file: str):
+    gcs   = f"gs://{RENDER_BUCKET}/{output_file}"
+    local = DIR / "renders" / output_file
+    local.parent.mkdir(exist_ok=True)
+    print(f"\n  downloading → {local}")
+    run(["gcloud", "storage", "cp", gcs, str(local), "--project", PROJECT_ID])
+    size = local.stat().st_size / 1_048_576
+    print(f"  ✅ saved: {local} ({size:.0f} MB)")
+    return str(local)
+
+
+def cmd_status():
+    r = run(
+        ["gcloud", "run", "jobs", "executions", "list",
+         "--job", "clawbot-render-job", "--region", REGION, "--project", PROJECT_ID,
+         "--limit", "5", "--format",
+         "table(metadata.name:label=EXECUTION,status.conditions[0].type:label=STATUS,metadata.creationTimestamp:label=STARTED)"],
+        capture=True, check=False
+    )
+    print(r.stdout or "No executions found.")
+
+
+def cmd_setup():
+    run(["bash", str(DIR / "setup_cloud.sh")])
+
+
+def cmd_deploy():
+    run(["bash", str(DIR / "deploy_clawbot_job.sh")])
+
+
+def parse_args():
+    args = sys.argv[1:]
+    if not args:
+        print(__doc__)
+        sys.exit(0)
+
+    # Subcommands
+    if args[0] in ("setup",):
+        cmd_setup(); sys.exit(0)
+    if args[0] in ("deploy",):
+        cmd_deploy(); sys.exit(0)
+    if args[0] in ("status",):
+        cmd_status(); sys.exit(0)
+
+    # Positional: topic [audio] [duration]
+    topic       = ""
+    audio       = ""
+    duration    = None
+    image_topic = ""
+    fast        = False
+    script_path = ""
+
+    positional = []
+    i = 0
+    while i < len(args):
+        a = args[i]
+        if a == "--fast":
+            fast = True
+        elif a == "--image-topic" and i + 1 < len(args):
+            i += 1; image_topic = args[i]
+        elif a == "--script" and i + 1 < len(args):
+            i += 1; script_path = args[i]
+        elif a == "--duration" and i + 1 < len(args):
+            i += 1; duration = int(args[i])
+        elif not a.startswith("--"):
+            positional.append(a)
+        i += 1
+
+    if positional:      topic    = positional[0]
+    if len(positional) > 1: audio = positional[1]
+    if len(positional) > 2 and duration is None: duration = int(positional[2])
+
+    return topic, audio, duration, image_topic, fast, script_path
+
+
+def main():
+    topic, audio, duration, image_topic, fast, script_path = parse_args()
+
+    if not topic:
+        print("Usage: ./claw \"Topic\" [audio.mp3] [duration]")
+        sys.exit(1)
+
+    # Auto-detect duration from audio
+    if audio and Path(audio).exists() and duration is None:
+        duration = detect_duration(audio)
+        print(f"  detected duration: {duration}s ({duration//60}m{duration%60}s)")
+    elif duration is None:
+        duration = 60
+
+    slug = slugify(topic)
+
+    print(f"\n  claw → \"{topic}\"  {duration}s")
+    if audio:
+        print(f"         audio: {Path(audio).name}")
+    print()
+
+    # Upload audio
+    audio_gcs = ""
+    if audio and Path(audio).exists():
+        audio_gcs = upload_audio(audio, slug)
+
+    # Fire the job
+    print(f"  triggering cloud render...")
+    execution, output_file = trigger(topic, duration, audio_gcs, image_topic, fast, script_path)
+    print(f"  job started: {execution}\n")
+
+    # Stream logs right here in the terminal
+    status = stream_logs(execution)
+
+    if status == "detached":
+        print(f"\n  detached. output will appear at:")
+        print(f"  gs://{RENDER_BUCKET}/{output_file}")
+        print(f"\n  to download later:")
+        print(f"  gcloud storage cp gs://{RENDER_BUCKET}/{output_file} ./renders/")
+        return
+
+    if status == "done":
+        download(output_file)
+    else:
+        print(f"\n  job failed. run 'gcloud logging read' to inspect.")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

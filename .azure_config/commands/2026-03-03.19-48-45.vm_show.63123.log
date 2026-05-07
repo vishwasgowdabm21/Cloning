@@ -1,0 +1,2 @@
+CMD-LOG-LINE-BEGIN 63123 | 2026-03-03 19:48:45,785 | INFO | az_command_data_logger | command args: vm show -g {} -n {} -d --query {} -o {}
+CMD-LOG-LINE-BEGIN 63123 | 2026-03-03 19:48:48,122 | INFO | az_command_data_logger | exit code: 0

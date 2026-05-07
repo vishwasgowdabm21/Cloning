@@ -1,0 +1,9 @@
+{
+  "workflow": {
+    "prompt": "{{PROMPT}}",
+    "negative_prompt": "{{NEGATIVE_PROMPT}}",
+    "seed": "{{SEED}}",
+    "duration_seconds": "{{DURATION_SECONDS}}",
+    "reference_image": "{{REFERENCE_IMAGE}}"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "martin_seligman",
+  "query": "Martin Seligman",
+  "kind": "person",
+  "role": "portrait",
+  "match": [
+    "seligman"
+  ],
+  "max_uses": 1,
+  "notes": "",
+  "avoid": [],
+  "provider": "wikimedia",
+  "title": "File:Martin Seligman Philadelphia 2009.jpg",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Martin_Seligman_Philadelphia_2009.jpg/500px-Martin_Seligman_Philadelphia_2009.jpg",
+  "landing_url": "https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg",
+  "license": "wikimedia-commons",
+  "attribution": "File:Martin Seligman Philadelphia 2009.jpg",
+  "file_name": "martin_seligman.jpg",
+  "pre_score": 58.82,
+  "final_score": -61.18,
+  "quality": {
+    "status": "failed",
+    "role": "portrait",
+    "metrics": {
+      "path": "/private/var/folders/dt/s9x2mgg917bggzv5rr4_v_s40000gn/T/epstein_broker_tg8aegr_/martin_seligman_2.jpg",
+      "width": 500,
+      "height": 467,
+      "aspect_ratio": 1.0707,
+      "file_size_bytes": 38224,
+      "mean_luma": 88.93,
+      "gray_variance": 2489.32,
+      "edge_mean": 9.58,
+      "edge_variance": 535.83
+    },
+    "failures": [
+      "width 500px is below 720px",
+      "height 467px is below 720px",
+      "short edge 467px is below 650px"
+    ],
+    "warnings": [
+      "file size 38224 bytes is below 70000"
+    ]
+  },
+  "vision_review": {},
+  "selection_reason": {
+    "pre_score": 58.82,
+    "duplicate_penalty": 0.0,
+    "quality_status": "failed",
+    "vision_score_adjustment": 0.0
+  }
+}

@@ -1,0 +1,25 @@
+# Dockerfile for GCP Cloud Run Brain
+# Runs the Telegram webhook server powered by NVIDIA NIM
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y \
+    ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install brain dependencies
+COPY requirements_brain.txt .
+RUN pip install --no-cache-dir -r requirements_brain.txt
+
+# Copy the brain server
+COPY brain_server.py .
+COPY research-agents/video_studio /app/research-agents/video_studio
+# COPY research-agents/output/bojack/bojack_timeline_index.json /app/research-agents/output/bojack/bojack_timeline_index.json
+
+# Cloud Run injects PORT=8080
+ENV PORT=8080
+EXPOSE 8080
+
+# Run the FastAPI webhook server
+CMD ["python", "brain_server.py"]
